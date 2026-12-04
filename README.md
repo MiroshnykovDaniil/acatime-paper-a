@@ -51,6 +51,11 @@ Full reproduction scripts: `evidence/code/reproduce_itc_60s.sh`,
 All timing numbers in the paper were measured on macOS / Apple Silicon / 1 thread /
 AC power / `lowpowermode=0`.
 
+## Citation / DOI
+
+- Code release: GitHub `MiroshnykovDaniil/acatime-paper-a` tag `v1.0-paper-a` — https://github.com/MiroshnykovDaniil/acatime-paper-a/releases/tag/v1.0-paper-a
+- Evidence package (this `evidence/` directory): Zenodo **DOI 10.5281/zenodo.24831898** — https://doi.org/10.5281/zenodo.24831898 (CC BY 4.0)
+
 ## License
 
 Code: see repository license of the upstream AcaTime project.

@@ -1,4 +1,8 @@
-# Paper A evidence package — "The AcaTime Genetic Algorithm: Design, Engineering, and Faculty-Scale Evaluation"
+# Paper A evidence package
+
+**DOI: 10.5281/zenodo.24831898** (https://doi.org/10.5281/zenodo.24831898) — minted via the
+GitHub release `v1.0-paper-a` of https://github.com/MiroshnykovDaniil/acatime-paper-a
+(data/results under CC BY 4.0, see `LICENSE.txt`). — "The AcaTime Genetic Algorithm: Design, Engineering, and Faculty-Scale Evaluation"
 
 Open data + code accompanying Paper A (Bulletin of Taras Shevchenko National University of Kyiv,
 Physical and Mathematical Sciences). This package contains **only** the artifacts behind Paper A.
