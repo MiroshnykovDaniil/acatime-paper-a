@@ -1,0 +1,1481 @@
+groups=830 slots=7485 classrooms=0 maxPairs=4
+days=98
+scripts compiled in 1.3s (scheduleEst=6 slotValueEst=2 unitary=5 validators=0)
+running genetic ...
+[13:45:31] info: itc[0] Початок розрахунку. Кількість ітерацій: 1. Кількість паралельних обчислень: 1
+[13:45:32] info: itc[0] alg-6b157bc5-8a3c-4da0-bdc0-792ee71189c8: werird System.Collections.Generic.List`1[AcaTime.ScheduleCommon.Models.Calc.ScheduleSlotDTO]
+[13:45:32] info: itc[0] alg-6b157bc5-8a3c-4da0-bdc0-792ee71189c8: Schedule points 152440
+[13:45:32] info: itc[0] alg-6b157bc5-8a3c-4da0-bdc0-792ee71189c8 (start:4ms next slot:190ms candidateDomains:83ms ValidateAssignment:6ms assign:2ms ApplySynchronizedDomainPattern:64ms ForwardCheck:443ms RestoreRejectedDomains:1ms unassign:0ms total estimation:32ms finish True:1ms All:831ms)
+[13:45:32] info: itc[0] Завершено розрахунку. Кількість успішних результатів: 1, Найкращий результат: 152440
+[13:45:32] info: itc[0] Population seeds: 1/1, мінімальний score гілки 129574
+[13:45:32] info: itc[0] Початок розрахунку. Кількість гілок: 1. Кількість ітерацій: 1. Кількість паралельних обчислень: 1
+[13:45:32] info: itc[0] Genetic lane: population-best, стартовий score 152440
+[13:45:32] info: itc[0] CheapEval: правило 108 'Штраф за вікна між парами для студентів' -> сімейство 'studentGroup', клітинок 2493
+[13:45:32] info: itc[0] CheapEval: правило 101 'Бонус за вільні дні викладачів' -> сімейство 'teacher', клітинок 4483
+[13:45:33] info: itc[0] CheapEval: правило 107 'Штраф за більше 3 пар в день' -> сімейство 'studentGroup', клітинок 2501
+[13:45:33] info: itc[0] CheapEval: правило 100 'Бонус за вільний день для студентів' -> сімейство 'studentGroup', клітинок 2501
+[13:45:33] info: itc[0] CheapEval: правило 109 'Штраф за вікна у розкладі викладачів' -> сімейство 'teacher', клітинок 4500
+[13:45:33] info: itc[0] CheapEval: правило 110 'Штраф коли група не повністю зайнята на парі' -> сімейство 'subgroupVariant', клітинок 186
+[13:45:33] info: itc[0] CheapEval: готово за 965мс; 108=studentGroup, 101=teacher, 107=studentGroup, 100=studentGroup, 109=teacher, 110=subgroupVariant
+[13:45:33] info: itc[0] ПОЧАТОК ГЕН АЛГОРИТМУ. КІЛЬКІСТЬ ІТЕРАЦІЙ 100000
+[13:45:33] info: itc[0] Chain-relocate додано до пошуку (directed): 152440 -> 154430
+[13:45:33] info: itc[0] OP:0 time:111ms reward:1990 attempts:1 totalReward:1990
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №0 МАЄМО: 154430 | АБО 1990 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:33] info: itc[0] OP:1 time:2ms reward:0 attempts:1 totalReward:0
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №1 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:33] info: itc[0] OP:2 time:42ms reward:0 attempts:1 totalReward:0
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №2 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:33] info: itc[0] OP:3 time:4ms reward:0 attempts:1 totalReward:0
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №3 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:33] info: itc[0] OP:4 time:3ms reward:0 attempts:1 totalReward:0
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №4 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:33] info: itc[0] Destroy-repair без покращення або втрата перевищена: 154430 -> 154430
+[13:45:33] info: itc[0] OP:5 time:40ms reward:0 attempts:1 totalReward:0
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №5 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:33] info: itc[0] OP:6 time:60ms reward:0 attempts:1 totalReward:0
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №6 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:33] info: itc[0] OP:7 time:60ms reward:0 attempts:1 totalReward:0
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №7 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:33] info: itc[0] OP:8 time:13ms reward:0 attempts:1 totalReward:0
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №8 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:33] info: itc[0] OP:9 time:3ms reward:0 attempts:1 totalReward:0
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №9 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:33] info: itc[0] OP:10 time:0ms reward:0 attempts:1 totalReward:0
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №10 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:33] info: itc[0] OP:11 time:51ms reward:0 attempts:1 totalReward:0
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №11 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:33] info: itc[0] OP:12 time:59ms reward:0 attempts:1 totalReward:0
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №12 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:33] info: itc[0] ILS: епізод 1: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:33] warn: itc[0] CheapEval: правило 110 'Штраф коли група не повністю зайнята на парі' втратило декомпозицію (cheap=-29180, full=-29160) — відкат на повну оцінку
+[13:45:33] info: itc[0] OP:0 time:88ms reward:0 attempts:2 totalReward:1990
+[13:45:33] info: itc[0] ПІСЛЯ МУТ. №13 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:34] info: itc[0] OP:0 time:129ms reward:0 attempts:3 totalReward:1990
+[13:45:34] info: itc[0] ПІСЛЯ МУТ. №14 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:34] info: itc[0] OP:0 time:88ms reward:0 attempts:4 totalReward:1990
+[13:45:34] info: itc[0] ПІСЛЯ МУТ. №15 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:34] info: itc[0] OP:0 time:119ms reward:0 attempts:5 totalReward:1990
+[13:45:34] info: itc[0] ПІСЛЯ МУТ. №16 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:34] info: itc[0] OP:0 time:123ms reward:0 attempts:6 totalReward:1990
+[13:45:34] info: itc[0] ПІСЛЯ МУТ. №17 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:34] info: itc[0] OP:1 time:6ms reward:0 attempts:2 totalReward:0
+[13:45:34] info: itc[0] ПІСЛЯ МУТ. №18 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:34] info: itc[0] OP:0 time:102ms reward:0 attempts:7 totalReward:1990
+[13:45:34] info: itc[0] ПІСЛЯ МУТ. №19 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:34] info: itc[0] OP:2 time:42ms reward:0 attempts:2 totalReward:0
+[13:45:34] info: itc[0] ПІСЛЯ МУТ. №20 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:34] info: itc[0] OP:3 time:18ms reward:0 attempts:2 totalReward:0
+[13:45:34] info: itc[0] ПІСЛЯ МУТ. №21 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:34] info: itc[0] OP:4 time:4ms reward:0 attempts:2 totalReward:0
+[13:45:34] info: itc[0] ПІСЛЯ МУТ. №22 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:34] info: itc[0] Destroy-repair без покращення або втрата перевищена: 154430 -> 128040
+[13:45:34] info: itc[0] OP:5 time:40ms reward:0 attempts:2 totalReward:0
+[13:45:34] info: itc[0] ПІСЛЯ МУТ. №23 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:34] info: itc[0] OP:0 time:106ms reward:0 attempts:8 totalReward:1990
+[13:45:34] info: itc[0] ПІСЛЯ МУТ. №24 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:34] info: itc[0] ILS: епізод 2: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:34] info: itc[0] OP:6 time:117ms reward:0 attempts:2 totalReward:0
+[13:45:34] info: itc[0] ПІСЛЯ МУТ. №25 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:34] info: itc[0] OP:7 time:88ms reward:0 attempts:2 totalReward:0
+[13:45:34] info: itc[0] ПІСЛЯ МУТ. №26 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:35] info: itc[0] OP:8 time:31ms reward:0 attempts:2 totalReward:0
+[13:45:35] info: itc[0] ПІСЛЯ МУТ. №27 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:35] info: itc[0] OP:9 time:23ms reward:0 attempts:2 totalReward:0
+[13:45:35] info: itc[0] ПІСЛЯ МУТ. №28 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:35] info: itc[0] OP:0 time:102ms reward:0 attempts:9 totalReward:1990
+[13:45:35] info: itc[0] ПІСЛЯ МУТ. №29 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:35] info: itc[0] OP:10 time:8ms reward:0 attempts:2 totalReward:0
+[13:45:35] info: itc[0] ПІСЛЯ МУТ. №30 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:35] info: itc[0] OP:11 time:130ms reward:0 attempts:2 totalReward:0
+[13:45:35] info: itc[0] ПІСЛЯ МУТ. №31 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:35] info: itc[0] OP:12 time:96ms reward:0 attempts:2 totalReward:0
+[13:45:35] info: itc[0] ПІСЛЯ МУТ. №32 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:35] info: itc[0] OP:0 time:144ms reward:0 attempts:10 totalReward:1990
+[13:45:35] info: itc[0] ПІСЛЯ МУТ. №33 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:35] info: itc[0] OP:0 time:74ms reward:0 attempts:11 totalReward:1990
+[13:45:35] info: itc[0] ПІСЛЯ МУТ. №34 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:35] info: itc[0] OP:0 time:95ms reward:0 attempts:12 totalReward:1990
+[13:45:35] info: itc[0] ПІСЛЯ МУТ. №35 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:35] info: itc[0] OP:0 time:101ms reward:0 attempts:13 totalReward:1990
+[13:45:35] info: itc[0] ПІСЛЯ МУТ. №36 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:35] info: itc[0] ILS: епізод 3: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:35] info: itc[0] OP:0 time:105ms reward:0 attempts:14 totalReward:1990
+[13:45:35] info: itc[0] ПІСЛЯ МУТ. №37 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:0 time:91ms reward:0 attempts:15 totalReward:1990
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №38 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:0 time:114ms reward:0 attempts:16 totalReward:1990
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №39 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:1 time:0ms reward:0 attempts:3 totalReward:0
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №40 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:2 time:29ms reward:0 attempts:3 totalReward:0
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №41 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:3 time:22ms reward:0 attempts:3 totalReward:0
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №42 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:0 time:117ms reward:0 attempts:17 totalReward:1990
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №43 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:4 time:1ms reward:0 attempts:3 totalReward:0
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №44 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:5 time:38ms reward:0 attempts:3 totalReward:0
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №45 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:6 time:121ms reward:0 attempts:3 totalReward:0
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №46 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:0 time:102ms reward:0 attempts:18 totalReward:1990
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №47 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:7 time:108ms reward:0 attempts:3 totalReward:0
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №48 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] ILS: епізод 4: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:36] info: itc[0] OP:8 time:30ms reward:0 attempts:3 totalReward:0
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №49 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:9 time:26ms reward:0 attempts:3 totalReward:0
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №50 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:0 time:89ms reward:0 attempts:19 totalReward:1990
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №51 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:10 time:7ms reward:0 attempts:3 totalReward:0
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №52 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:36] info: itc[0] OP:11 time:67ms reward:0 attempts:3 totalReward:0
+[13:45:36] info: itc[0] ПІСЛЯ МУТ. №53 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:37] info: itc[0] OP:12 time:71ms reward:0 attempts:3 totalReward:0
+[13:45:37] info: itc[0] ПІСЛЯ МУТ. №54 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:37] info: itc[0] OP:0 time:114ms reward:0 attempts:20 totalReward:1990
+[13:45:37] info: itc[0] ПІСЛЯ МУТ. №55 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:37] info: itc[0] OP:0 time:116ms reward:0 attempts:21 totalReward:1990
+[13:45:37] info: itc[0] ПІСЛЯ МУТ. №56 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:37] info: itc[0] OP:0 time:95ms reward:0 attempts:22 totalReward:1990
+[13:45:37] info: itc[0] ПІСЛЯ МУТ. №57 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:37] info: itc[0] OP:0 time:139ms reward:0 attempts:23 totalReward:1990
+[13:45:37] info: itc[0] ПІСЛЯ МУТ. №58 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:37] info: itc[0] OP:0 time:184ms reward:0 attempts:24 totalReward:1990
+[13:45:37] info: itc[0] ПІСЛЯ МУТ. №59 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:37] info: itc[0] OP:0 time:113ms reward:0 attempts:25 totalReward:1990
+[13:45:37] info: itc[0] ПІСЛЯ МУТ. №60 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:37] info: itc[0] ILS: епізод 5: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:37] info: itc[0] OP:0 time:128ms reward:0 attempts:26 totalReward:1990
+[13:45:37] info: itc[0] ПІСЛЯ МУТ. №61 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:0 time:190ms reward:0 attempts:27 totalReward:1990
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №62 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:1 time:0ms reward:0 attempts:4 totalReward:0
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №63 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:0 time:101ms reward:0 attempts:28 totalReward:1990
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №64 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:2 time:36ms reward:0 attempts:4 totalReward:0
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №65 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:3 time:24ms reward:0 attempts:4 totalReward:0
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №66 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:4 time:0ms reward:0 attempts:4 totalReward:0
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №67 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:0 time:134ms reward:0 attempts:29 totalReward:1990
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №68 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:5 time:37ms reward:0 attempts:4 totalReward:0
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №69 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:6 time:61ms reward:0 attempts:4 totalReward:0
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №70 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:0 time:87ms reward:0 attempts:30 totalReward:1990
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №71 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:7 time:95ms reward:0 attempts:4 totalReward:0
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №72 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] ILS: епізод 6: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:38] info: itc[0] OP:8 time:30ms reward:0 attempts:4 totalReward:0
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №73 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:0 time:89ms reward:0 attempts:31 totalReward:1990
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №74 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:9 time:61ms reward:0 attempts:4 totalReward:0
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №75 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:38] info: itc[0] OP:10 time:9ms reward:0 attempts:4 totalReward:0
+[13:45:38] info: itc[0] ПІСЛЯ МУТ. №76 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:39] info: itc[0] OP:11 time:84ms reward:0 attempts:4 totalReward:0
+[13:45:39] info: itc[0] ПІСЛЯ МУТ. №77 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:39] info: itc[0] OP:0 time:91ms reward:0 attempts:32 totalReward:1990
+[13:45:39] info: itc[0] ПІСЛЯ МУТ. №78 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:39] info: itc[0] OP:12 time:68ms reward:0 attempts:4 totalReward:0
+[13:45:39] info: itc[0] ПІСЛЯ МУТ. №79 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:39] info: itc[0] OP:0 time:65ms reward:0 attempts:33 totalReward:1990
+[13:45:39] info: itc[0] ПІСЛЯ МУТ. №80 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:39] info: itc[0] OP:0 time:100ms reward:0 attempts:34 totalReward:1990
+[13:45:39] info: itc[0] ПІСЛЯ МУТ. №81 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:39] info: itc[0] OP:0 time:132ms reward:0 attempts:35 totalReward:1990
+[13:45:39] info: itc[0] ПІСЛЯ МУТ. №82 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:39] info: itc[0] OP:0 time:192ms reward:0 attempts:36 totalReward:1990
+[13:45:39] info: itc[0] ПІСЛЯ МУТ. №83 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:39] info: itc[0] OP:0 time:149ms reward:0 attempts:37 totalReward:1990
+[13:45:39] info: itc[0] ПІСЛЯ МУТ. №84 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:39] info: itc[0] ILS: епізод 7: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:39] info: itc[0] OP:0 time:77ms reward:0 attempts:38 totalReward:1990
+[13:45:39] info: itc[0] ПІСЛЯ МУТ. №85 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:40] info: itc[0] OP:0 time:112ms reward:0 attempts:39 totalReward:1990
+[13:45:40] info: itc[0] ПІСЛЯ МУТ. №86 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:40] info: itc[0] OP:0 time:146ms reward:0 attempts:40 totalReward:1990
+[13:45:40] info: itc[0] ПІСЛЯ МУТ. №87 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:40] info: itc[0] OP:0 time:63ms reward:0 attempts:41 totalReward:1990
+[13:45:40] info: itc[0] ПІСЛЯ МУТ. №88 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:40] info: itc[0] OP:1 time:2ms reward:0 attempts:5 totalReward:0
+[13:45:40] info: itc[0] ПІСЛЯ МУТ. №89 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:40] info: itc[0] OP:0 time:104ms reward:0 attempts:42 totalReward:1990
+[13:45:40] info: itc[0] ПІСЛЯ МУТ. №90 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:40] info: itc[0] OP:2 time:32ms reward:0 attempts:5 totalReward:0
+[13:45:40] info: itc[0] ПІСЛЯ МУТ. №91 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:40] info: itc[0] OP:3 time:16ms reward:0 attempts:5 totalReward:0
+[13:45:40] info: itc[0] ПІСЛЯ МУТ. №92 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:40] info: itc[0] OP:0 time:108ms reward:0 attempts:43 totalReward:1990
+[13:45:40] info: itc[0] ПІСЛЯ МУТ. №93 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:40] info: itc[0] OP:4 time:1ms reward:0 attempts:5 totalReward:0
+[13:45:40] info: itc[0] ПІСЛЯ МУТ. №94 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:40] info: itc[0] OP:5 time:32ms reward:0 attempts:5 totalReward:0
+[13:45:40] info: itc[0] ПІСЛЯ МУТ. №95 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:40] info: itc[0] OP:0 time:180ms reward:0 attempts:44 totalReward:1990
+[13:45:40] info: itc[0] ПІСЛЯ МУТ. №96 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:40] info: itc[0] ILS: епізод 8: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:40] info: itc[0] OP:6 time:128ms reward:0 attempts:5 totalReward:0
+[13:45:40] info: itc[0] ПІСЛЯ МУТ. №97 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:41] info: itc[0] OP:7 time:113ms reward:0 attempts:5 totalReward:0
+[13:45:41] info: itc[0] ПІСЛЯ МУТ. №98 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:41] info: itc[0] OP:0 time:147ms reward:0 attempts:45 totalReward:1990
+[13:45:41] info: itc[0] ПІСЛЯ МУТ. №99 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:41] info: itc[0] OP:8 time:30ms reward:0 attempts:5 totalReward:0
+[13:45:41] info: itc[0] ПІСЛЯ МУТ. №100 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:41] info: itc[0] OP:9 time:42ms reward:0 attempts:5 totalReward:0
+[13:45:41] info: itc[0] ПІСЛЯ МУТ. №101 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:41] info: itc[0] OP:0 time:105ms reward:0 attempts:46 totalReward:1990
+[13:45:41] info: itc[0] ПІСЛЯ МУТ. №102 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:41] info: itc[0] OP:10 time:8ms reward:0 attempts:5 totalReward:0
+[13:45:41] info: itc[0] ПІСЛЯ МУТ. №103 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:41] info: itc[0] OP:11 time:156ms reward:0 attempts:5 totalReward:0
+[13:45:41] info: itc[0] ПІСЛЯ МУТ. №104 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:41] info: itc[0] OP:12 time:206ms reward:0 attempts:5 totalReward:0
+[13:45:41] info: itc[0] ПІСЛЯ МУТ. №105 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:41] info: itc[0] OP:0 time:154ms reward:0 attempts:47 totalReward:1990
+[13:45:41] info: itc[0] ПІСЛЯ МУТ. №106 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:42] info: itc[0] OP:0 time:80ms reward:0 attempts:48 totalReward:1990
+[13:45:42] info: itc[0] ПІСЛЯ МУТ. №107 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:42] info: itc[0] OP:0 time:121ms reward:0 attempts:49 totalReward:1990
+[13:45:42] info: itc[0] ПІСЛЯ МУТ. №108 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:42] info: itc[0] ILS: епізод 9: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:42] info: itc[0] OP:0 time:102ms reward:0 attempts:50 totalReward:1990
+[13:45:42] info: itc[0] ПІСЛЯ МУТ. №109 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:42] info: itc[0] OP:0 time:137ms reward:0 attempts:51 totalReward:1990
+[13:45:42] info: itc[0] ПІСЛЯ МУТ. №110 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:42] info: itc[0] OP:0 time:116ms reward:0 attempts:52 totalReward:1990
+[13:45:42] info: itc[0] ПІСЛЯ МУТ. №111 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:42] info: itc[0] OP:0 time:119ms reward:0 attempts:53 totalReward:1990
+[13:45:42] info: itc[0] ПІСЛЯ МУТ. №112 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:42] info: itc[0] OP:0 time:39ms reward:0 attempts:54 totalReward:1990
+[13:45:42] info: itc[0] ПІСЛЯ МУТ. №113 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:42] info: itc[0] OP:0 time:66ms reward:0 attempts:55 totalReward:1990
+[13:45:42] info: itc[0] ПІСЛЯ МУТ. №114 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:42] info: itc[0] OP:0 time:98ms reward:0 attempts:56 totalReward:1990
+[13:45:42] info: itc[0] ПІСЛЯ МУТ. №115 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:42] info: itc[0] OP:0 time:87ms reward:0 attempts:57 totalReward:1990
+[13:45:42] info: itc[0] ПІСЛЯ МУТ. №116 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:42] info: itc[0] OP:1 time:1ms reward:0 attempts:6 totalReward:0
+[13:45:42] info: itc[0] ПІСЛЯ МУТ. №117 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:43] info: itc[0] OP:0 time:90ms reward:0 attempts:58 totalReward:1990
+[13:45:43] info: itc[0] ПІСЛЯ МУТ. №118 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:43] info: itc[0] OP:2 time:18ms reward:0 attempts:6 totalReward:0
+[13:45:43] info: itc[0] ПІСЛЯ МУТ. №119 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:43] info: itc[0] OP:3 time:23ms reward:0 attempts:6 totalReward:0
+[13:45:43] info: itc[0] ПІСЛЯ МУТ. №120 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:43] info: itc[0] ILS: епізод 10: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:43] info: itc[0] OP:0 time:132ms reward:0 attempts:59 totalReward:1990
+[13:45:43] info: itc[0] ПІСЛЯ МУТ. №121 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:43] info: itc[0] OP:4 time:2ms reward:0 attempts:6 totalReward:0
+[13:45:43] info: itc[0] ПІСЛЯ МУТ. №122 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:43] info: itc[0] OP:5 time:38ms reward:0 attempts:6 totalReward:0
+[13:45:43] info: itc[0] ПІСЛЯ МУТ. №123 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:43] info: itc[0] OP:0 time:181ms reward:0 attempts:60 totalReward:1990
+[13:45:43] info: itc[0] ПІСЛЯ МУТ. №124 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:43] info: itc[0] OP:6 time:170ms reward:0 attempts:6 totalReward:0
+[13:45:43] info: itc[0] ПІСЛЯ МУТ. №125 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:43] info: itc[0] OP:7 time:85ms reward:0 attempts:6 totalReward:0
+[13:45:43] info: itc[0] ПІСЛЯ МУТ. №126 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:43] info: itc[0] OP:0 time:113ms reward:0 attempts:61 totalReward:1990
+[13:45:43] info: itc[0] ПІСЛЯ МУТ. №127 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:43] info: itc[0] OP:8 time:30ms reward:0 attempts:6 totalReward:0
+[13:45:43] info: itc[0] ПІСЛЯ МУТ. №128 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:43] info: itc[0] OP:0 time:121ms reward:0 attempts:62 totalReward:1990
+[13:45:43] info: itc[0] ПІСЛЯ МУТ. №129 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:44] info: itc[0] OP:9 time:27ms reward:0 attempts:6 totalReward:0
+[13:45:44] info: itc[0] ПІСЛЯ МУТ. №130 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:44] info: itc[0] OP:10 time:8ms reward:0 attempts:6 totalReward:0
+[13:45:44] info: itc[0] ПІСЛЯ МУТ. №131 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:44] info: itc[0] OP:0 time:116ms reward:0 attempts:63 totalReward:1990
+[13:45:44] info: itc[0] ПІСЛЯ МУТ. №132 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:44] info: itc[0] ILS: епізод 11: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:44] info: itc[0] OP:11 time:113ms reward:0 attempts:6 totalReward:0
+[13:45:44] info: itc[0] ПІСЛЯ МУТ. №133 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:44] info: itc[0] OP:12 time:85ms reward:0 attempts:6 totalReward:0
+[13:45:44] info: itc[0] ПІСЛЯ МУТ. №134 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:44] info: itc[0] OP:0 time:70ms reward:0 attempts:64 totalReward:1990
+[13:45:44] info: itc[0] ПІСЛЯ МУТ. №135 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:44] info: itc[0] OP:0 time:95ms reward:0 attempts:65 totalReward:1990
+[13:45:44] info: itc[0] ПІСЛЯ МУТ. №136 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:44] info: itc[0] OP:0 time:117ms reward:0 attempts:66 totalReward:1990
+[13:45:44] info: itc[0] ПІСЛЯ МУТ. №137 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:44] info: itc[0] OP:0 time:96ms reward:0 attempts:67 totalReward:1990
+[13:45:44] info: itc[0] ПІСЛЯ МУТ. №138 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:44] info: itc[0] OP:0 time:94ms reward:0 attempts:68 totalReward:1990
+[13:45:44] info: itc[0] ПІСЛЯ МУТ. №139 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:44] info: itc[0] OP:0 time:116ms reward:0 attempts:69 totalReward:1990
+[13:45:44] info: itc[0] ПІСЛЯ МУТ. №140 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] OP:0 time:88ms reward:0 attempts:70 totalReward:1990
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №141 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] OP:0 time:81ms reward:0 attempts:71 totalReward:1990
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №142 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] OP:0 time:82ms reward:0 attempts:72 totalReward:1990
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №143 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] OP:0 time:107ms reward:0 attempts:73 totalReward:1990
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №144 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] ILS: епізод 12: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:45] info: itc[0] OP:0 time:158ms reward:0 attempts:74 totalReward:1990
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №145 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] OP:0 time:143ms reward:0 attempts:75 totalReward:1990
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №146 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] OP:1 time:1ms reward:0 attempts:7 totalReward:0
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №147 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] OP:0 time:92ms reward:0 attempts:76 totalReward:1990
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №148 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] OP:2 time:13ms reward:0 attempts:7 totalReward:0
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №149 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] OP:0 time:82ms reward:0 attempts:77 totalReward:1990
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №150 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] OP:3 time:22ms reward:0 attempts:7 totalReward:0
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №151 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] OP:4 time:3ms reward:0 attempts:7 totalReward:0
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №152 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] OP:0 time:70ms reward:0 attempts:78 totalReward:1990
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №153 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:45] info: itc[0] OP:5 time:33ms reward:0 attempts:7 totalReward:0
+[13:45:45] info: itc[0] ПІСЛЯ МУТ. №154 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:46] info: itc[0] OP:6 time:70ms reward:0 attempts:7 totalReward:0
+[13:45:46] info: itc[0] ПІСЛЯ МУТ. №155 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:46] info: itc[0] OP:0 time:115ms reward:0 attempts:79 totalReward:1990
+[13:45:46] info: itc[0] ПІСЛЯ МУТ. №156 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:46] info: itc[0] ILS: епізод 13: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:46] info: itc[0] OP:7 time:126ms reward:0 attempts:7 totalReward:0
+[13:45:46] info: itc[0] ПІСЛЯ МУТ. №157 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:46] info: itc[0] OP:0 time:76ms reward:0 attempts:80 totalReward:1990
+[13:45:46] info: itc[0] ПІСЛЯ МУТ. №158 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:46] info: itc[0] OP:8 time:30ms reward:0 attempts:7 totalReward:0
+[13:45:46] info: itc[0] ПІСЛЯ МУТ. №159 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:46] info: itc[0] OP:9 time:24ms reward:0 attempts:7 totalReward:0
+[13:45:46] info: itc[0] ПІСЛЯ МУТ. №160 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:46] info: itc[0] OP:0 time:113ms reward:0 attempts:81 totalReward:1990
+[13:45:46] info: itc[0] ПІСЛЯ МУТ. №161 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:46] info: itc[0] OP:10 time:7ms reward:0 attempts:7 totalReward:0
+[13:45:46] info: itc[0] ПІСЛЯ МУТ. №162 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:46] info: itc[0] OP:11 time:131ms reward:0 attempts:7 totalReward:0
+[13:45:46] info: itc[0] ПІСЛЯ МУТ. №163 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:46] info: itc[0] OP:0 time:145ms reward:0 attempts:82 totalReward:1990
+[13:45:46] info: itc[0] ПІСЛЯ МУТ. №164 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:46] info: itc[0] OP:12 time:90ms reward:0 attempts:7 totalReward:0
+[13:45:46] info: itc[0] ПІСЛЯ МУТ. №165 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:47] info: itc[0] OP:0 time:86ms reward:0 attempts:83 totalReward:1990
+[13:45:47] info: itc[0] ПІСЛЯ МУТ. №166 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:47] info: itc[0] OP:0 time:118ms reward:0 attempts:84 totalReward:1990
+[13:45:47] info: itc[0] ПІСЛЯ МУТ. №167 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:47] info: itc[0] OP:0 time:97ms reward:0 attempts:85 totalReward:1990
+[13:45:47] info: itc[0] ПІСЛЯ МУТ. №168 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:47] info: itc[0] ILS: епізод 14: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:47] info: itc[0] OP:0 time:137ms reward:0 attempts:86 totalReward:1990
+[13:45:47] info: itc[0] ПІСЛЯ МУТ. №169 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:47] info: itc[0] OP:0 time:108ms reward:0 attempts:87 totalReward:1990
+[13:45:47] info: itc[0] ПІСЛЯ МУТ. №170 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:47] info: itc[0] OP:0 time:56ms reward:0 attempts:88 totalReward:1990
+[13:45:47] info: itc[0] ПІСЛЯ МУТ. №171 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:47] info: itc[0] OP:0 time:87ms reward:0 attempts:89 totalReward:1990
+[13:45:47] info: itc[0] ПІСЛЯ МУТ. №172 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:47] info: itc[0] OP:0 time:71ms reward:0 attempts:90 totalReward:1990
+[13:45:47] info: itc[0] ПІСЛЯ МУТ. №173 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:47] info: itc[0] OP:0 time:94ms reward:0 attempts:91 totalReward:1990
+[13:45:47] info: itc[0] ПІСЛЯ МУТ. №174 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:47] info: itc[0] OP:0 time:108ms reward:0 attempts:92 totalReward:1990
+[13:45:47] info: itc[0] ПІСЛЯ МУТ. №175 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:0 time:98ms reward:0 attempts:93 totalReward:1990
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №176 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:0 time:61ms reward:0 attempts:94 totalReward:1990
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №177 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:0 time:94ms reward:0 attempts:95 totalReward:1990
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №178 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:0 time:95ms reward:0 attempts:96 totalReward:1990
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №179 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:1 time:7ms reward:0 attempts:8 totalReward:0
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №180 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] ILS: епізод 15: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:48] info: itc[0] OP:2 time:30ms reward:0 attempts:8 totalReward:0
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №181 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:0 time:50ms reward:0 attempts:97 totalReward:1990
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №182 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:3 time:19ms reward:0 attempts:8 totalReward:0
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №183 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:0 time:96ms reward:0 attempts:98 totalReward:1990
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №184 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:4 time:0ms reward:0 attempts:8 totalReward:0
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №185 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:5 time:86ms reward:0 attempts:8 totalReward:0
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №186 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:0 time:63ms reward:0 attempts:99 totalReward:1990
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №187 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:6 time:103ms reward:0 attempts:8 totalReward:0
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №188 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:0 time:92ms reward:0 attempts:100 totalReward:1990
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №189 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:48] info: itc[0] OP:7 time:55ms reward:0 attempts:8 totalReward:0
+[13:45:48] info: itc[0] ПІСЛЯ МУТ. №190 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:49] info: itc[0] OP:8 time:31ms reward:0 attempts:8 totalReward:0
+[13:45:49] info: itc[0] ПІСЛЯ МУТ. №191 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:49] info: itc[0] OP:0 time:101ms reward:0 attempts:101 totalReward:1990
+[13:45:49] info: itc[0] ПІСЛЯ МУТ. №192 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:49] info: itc[0] ILS: епізод 16: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:49] info: itc[0] OP:9 time:35ms reward:0 attempts:8 totalReward:0
+[13:45:49] info: itc[0] ПІСЛЯ МУТ. №193 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:49] info: itc[0] OP:0 time:60ms reward:0 attempts:102 totalReward:1990
+[13:45:49] info: itc[0] ПІСЛЯ МУТ. №194 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:49] info: itc[0] OP:10 time:10ms reward:0 attempts:8 totalReward:0
+[13:45:49] info: itc[0] ПІСЛЯ МУТ. №195 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:49] info: itc[0] OP:11 time:96ms reward:0 attempts:8 totalReward:0
+[13:45:49] info: itc[0] ПІСЛЯ МУТ. №196 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:49] info: itc[0] OP:0 time:59ms reward:0 attempts:103 totalReward:1990
+[13:45:49] info: itc[0] ПІСЛЯ МУТ. №197 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:49] info: itc[0] OP:12 time:111ms reward:0 attempts:8 totalReward:0
+[13:45:49] info: itc[0] ПІСЛЯ МУТ. №198 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:49] info: itc[0] OP:0 time:92ms reward:0 attempts:104 totalReward:1990
+[13:45:49] info: itc[0] ПІСЛЯ МУТ. №199 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:49] info: itc[0] OP:0 time:94ms reward:0 attempts:105 totalReward:1990
+[13:45:49] info: itc[0] ПІСЛЯ МУТ. №200 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:49] info: itc[0] OP:0 time:90ms reward:0 attempts:106 totalReward:1990
+[13:45:49] info: itc[0] ПІСЛЯ МУТ. №201 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:49] info: itc[0] OP:0 time:103ms reward:0 attempts:107 totalReward:1990
+[13:45:49] info: itc[0] ПІСЛЯ МУТ. №202 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:50] info: itc[0] OP:0 time:113ms reward:0 attempts:108 totalReward:1990
+[13:45:50] info: itc[0] ПІСЛЯ МУТ. №203 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:50] info: itc[0] OP:0 time:152ms reward:0 attempts:109 totalReward:1990
+[13:45:50] info: itc[0] ПІСЛЯ МУТ. №204 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:50] info: itc[0] ILS: епізод 17: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:50] info: itc[0] OP:0 time:101ms reward:0 attempts:110 totalReward:1990
+[13:45:50] info: itc[0] ПІСЛЯ МУТ. №205 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:50] info: itc[0] OP:0 time:112ms reward:0 attempts:111 totalReward:1990
+[13:45:50] info: itc[0] ПІСЛЯ МУТ. №206 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:50] info: itc[0] OP:0 time:81ms reward:0 attempts:112 totalReward:1990
+[13:45:50] info: itc[0] ПІСЛЯ МУТ. №207 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:50] info: itc[0] OP:0 time:81ms reward:0 attempts:113 totalReward:1990
+[13:45:50] info: itc[0] ПІСЛЯ МУТ. №208 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:50] info: itc[0] OP:0 time:103ms reward:0 attempts:114 totalReward:1990
+[13:45:50] info: itc[0] ПІСЛЯ МУТ. №209 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:50] info: itc[0] OP:0 time:37ms reward:0 attempts:115 totalReward:1990
+[13:45:50] info: itc[0] ПІСЛЯ МУТ. №210 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:50] info: itc[0] OP:0 time:77ms reward:0 attempts:116 totalReward:1990
+[13:45:50] info: itc[0] ПІСЛЯ МУТ. №211 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:50] info: itc[0] OP:0 time:112ms reward:0 attempts:117 totalReward:1990
+[13:45:50] info: itc[0] ПІСЛЯ МУТ. №212 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:51] info: itc[0] OP:0 time:112ms reward:0 attempts:118 totalReward:1990
+[13:45:51] info: itc[0] ПІСЛЯ МУТ. №213 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:51] info: itc[0] OP:1 time:0ms reward:0 attempts:9 totalReward:0
+[13:45:51] info: itc[0] ПІСЛЯ МУТ. №214 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:51] info: itc[0] OP:0 time:87ms reward:0 attempts:119 totalReward:1990
+[13:45:51] info: itc[0] ПІСЛЯ МУТ. №215 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:51] info: itc[0] OP:2 time:118ms reward:0 attempts:9 totalReward:0
+[13:45:51] info: itc[0] ПІСЛЯ МУТ. №216 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:51] info: itc[0] ILS: епізод 18: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:51] info: itc[0] OP:0 time:149ms reward:0 attempts:120 totalReward:1990
+[13:45:51] info: itc[0] ПІСЛЯ МУТ. №217 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:51] info: itc[0] OP:3 time:16ms reward:0 attempts:9 totalReward:0
+[13:45:51] info: itc[0] ПІСЛЯ МУТ. №218 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:51] info: itc[0] OP:4 time:3ms reward:0 attempts:9 totalReward:0
+[13:45:51] info: itc[0] ПІСЛЯ МУТ. №219 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:51] info: itc[0] OP:0 time:107ms reward:0 attempts:121 totalReward:1990
+[13:45:51] info: itc[0] ПІСЛЯ МУТ. №220 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:51] info: itc[0] OP:5 time:30ms reward:0 attempts:9 totalReward:0
+[13:45:51] info: itc[0] ПІСЛЯ МУТ. №221 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:51] info: itc[0] OP:0 time:97ms reward:0 attempts:122 totalReward:1990
+[13:45:51] info: itc[0] ПІСЛЯ МУТ. №222 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:51] info: itc[0] OP:6 time:92ms reward:0 attempts:9 totalReward:0
+[13:45:51] info: itc[0] ПІСЛЯ МУТ. №223 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:51] info: itc[0] OP:7 time:129ms reward:0 attempts:9 totalReward:0
+[13:45:51] info: itc[0] ПІСЛЯ МУТ. №224 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] OP:0 time:88ms reward:0 attempts:123 totalReward:1990
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №225 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] OP:8 time:27ms reward:0 attempts:9 totalReward:0
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №226 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] OP:0 time:95ms reward:0 attempts:124 totalReward:1990
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №227 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] OP:9 time:24ms reward:0 attempts:9 totalReward:0
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №228 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] ILS: епізод 19: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:52] info: itc[0] OP:0 time:72ms reward:0 attempts:125 totalReward:1990
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №229 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] OP:10 time:9ms reward:0 attempts:9 totalReward:0
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №230 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] OP:11 time:71ms reward:0 attempts:9 totalReward:0
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №231 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] OP:0 time:77ms reward:0 attempts:126 totalReward:1990
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №232 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] OP:12 time:58ms reward:0 attempts:9 totalReward:0
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №233 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] OP:0 time:107ms reward:0 attempts:127 totalReward:1990
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №234 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] OP:0 time:107ms reward:0 attempts:128 totalReward:1990
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №235 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] OP:0 time:82ms reward:0 attempts:129 totalReward:1990
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №236 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] OP:0 time:133ms reward:0 attempts:130 totalReward:1990
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №237 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:52] info: itc[0] OP:0 time:63ms reward:0 attempts:131 totalReward:1990
+[13:45:52] info: itc[0] ПІСЛЯ МУТ. №238 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:53] info: itc[0] OP:0 time:75ms reward:0 attempts:132 totalReward:1990
+[13:45:53] info: itc[0] ПІСЛЯ МУТ. №239 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:53] info: itc[0] OP:0 time:116ms reward:0 attempts:133 totalReward:1990
+[13:45:53] info: itc[0] ПІСЛЯ МУТ. №240 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:53] info: itc[0] ILS: епізод 20: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:53] info: itc[0] OP:0 time:93ms reward:0 attempts:134 totalReward:1990
+[13:45:53] info: itc[0] ПІСЛЯ МУТ. №241 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:53] info: itc[0] OP:0 time:103ms reward:0 attempts:135 totalReward:1990
+[13:45:53] info: itc[0] ПІСЛЯ МУТ. №242 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:53] info: itc[0] OP:0 time:92ms reward:0 attempts:136 totalReward:1990
+[13:45:53] info: itc[0] ПІСЛЯ МУТ. №243 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:53] info: itc[0] OP:0 time:84ms reward:0 attempts:137 totalReward:1990
+[13:45:53] info: itc[0] ПІСЛЯ МУТ. №244 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:53] info: itc[0] OP:0 time:156ms reward:0 attempts:138 totalReward:1990
+[13:45:53] info: itc[0] ПІСЛЯ МУТ. №245 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:53] info: itc[0] OP:0 time:93ms reward:0 attempts:139 totalReward:1990
+[13:45:53] info: itc[0] ПІСЛЯ МУТ. №246 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:53] info: itc[0] OP:0 time:97ms reward:0 attempts:140 totalReward:1990
+[13:45:53] info: itc[0] ПІСЛЯ МУТ. №247 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] OP:0 time:125ms reward:0 attempts:141 totalReward:1990
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №248 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] OP:0 time:50ms reward:0 attempts:142 totalReward:1990
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №249 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] OP:0 time:132ms reward:0 attempts:143 totalReward:1990
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №250 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] OP:1 time:4ms reward:0 attempts:10 totalReward:0
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №251 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] OP:0 time:79ms reward:0 attempts:144 totalReward:1990
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №252 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] ILS: епізод 21: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:54] info: itc[0] OP:2 time:89ms reward:0 attempts:10 totalReward:0
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №253 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] OP:3 time:17ms reward:0 attempts:10 totalReward:0
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №254 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] OP:0 time:94ms reward:0 attempts:145 totalReward:1990
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №255 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] OP:4 time:1ms reward:0 attempts:10 totalReward:0
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №256 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] OP:0 time:105ms reward:0 attempts:146 totalReward:1990
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №257 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] OP:5 time:37ms reward:0 attempts:10 totalReward:0
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №258 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] OP:0 time:68ms reward:0 attempts:147 totalReward:1990
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №259 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] OP:6 time:91ms reward:0 attempts:10 totalReward:0
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №260 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:54] info: itc[0] OP:7 time:105ms reward:0 attempts:10 totalReward:0
+[13:45:54] info: itc[0] ПІСЛЯ МУТ. №261 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:55] info: itc[0] OP:0 time:126ms reward:0 attempts:148 totalReward:1990
+[13:45:55] info: itc[0] ПІСЛЯ МУТ. №262 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:55] info: itc[0] OP:8 time:22ms reward:0 attempts:10 totalReward:0
+[13:45:55] info: itc[0] ПІСЛЯ МУТ. №263 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:55] info: itc[0] OP:0 time:136ms reward:0 attempts:149 totalReward:1990
+[13:45:55] info: itc[0] ПІСЛЯ МУТ. №264 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:55] info: itc[0] ILS: епізод 22: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:55] info: itc[0] OP:9 time:31ms reward:0 attempts:10 totalReward:0
+[13:45:55] info: itc[0] ПІСЛЯ МУТ. №265 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:55] info: itc[0] OP:0 time:69ms reward:0 attempts:150 totalReward:1990
+[13:45:55] info: itc[0] ПІСЛЯ МУТ. №266 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:55] info: itc[0] OP:10 time:7ms reward:0 attempts:10 totalReward:0
+[13:45:55] info: itc[0] ПІСЛЯ МУТ. №267 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:55] info: itc[0] OP:0 time:115ms reward:0 attempts:151 totalReward:1990
+[13:45:55] info: itc[0] ПІСЛЯ МУТ. №268 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:55] info: itc[0] OP:11 time:198ms reward:0 attempts:10 totalReward:0
+[13:45:55] info: itc[0] ПІСЛЯ МУТ. №269 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:55] info: itc[0] OP:12 time:150ms reward:0 attempts:10 totalReward:0
+[13:45:55] info: itc[0] ПІСЛЯ МУТ. №270 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:55] info: itc[0] OP:0 time:67ms reward:0 attempts:152 totalReward:1990
+[13:45:55] info: itc[0] ПІСЛЯ МУТ. №271 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:56] info: itc[0] OP:0 time:70ms reward:0 attempts:153 totalReward:1990
+[13:45:56] info: itc[0] ПІСЛЯ МУТ. №272 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:56] info: itc[0] OP:0 time:92ms reward:0 attempts:154 totalReward:1990
+[13:45:56] info: itc[0] ПІСЛЯ МУТ. №273 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:56] info: itc[0] OP:0 time:178ms reward:0 attempts:155 totalReward:1990
+[13:45:56] info: itc[0] ПІСЛЯ МУТ. №274 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:56] info: itc[0] OP:0 time:74ms reward:0 attempts:156 totalReward:1990
+[13:45:56] info: itc[0] ПІСЛЯ МУТ. №275 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:56] info: itc[0] OP:0 time:41ms reward:0 attempts:157 totalReward:1990
+[13:45:56] info: itc[0] ПІСЛЯ МУТ. №276 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:56] info: itc[0] ILS: епізод 23: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:56] info: itc[0] OP:0 time:122ms reward:0 attempts:158 totalReward:1990
+[13:45:56] info: itc[0] ПІСЛЯ МУТ. №277 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:56] info: itc[0] OP:0 time:178ms reward:0 attempts:159 totalReward:1990
+[13:45:56] info: itc[0] ПІСЛЯ МУТ. №278 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:56] info: itc[0] OP:0 time:77ms reward:0 attempts:160 totalReward:1990
+[13:45:56] info: itc[0] ПІСЛЯ МУТ. №279 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:56] info: itc[0] OP:0 time:109ms reward:0 attempts:161 totalReward:1990
+[13:45:56] info: itc[0] ПІСЛЯ МУТ. №280 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:57] info: itc[0] OP:0 time:84ms reward:0 attempts:162 totalReward:1990
+[13:45:57] info: itc[0] ПІСЛЯ МУТ. №281 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:57] info: itc[0] OP:0 time:117ms reward:0 attempts:163 totalReward:1990
+[13:45:57] info: itc[0] ПІСЛЯ МУТ. №282 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:57] info: itc[0] OP:0 time:88ms reward:0 attempts:164 totalReward:1990
+[13:45:57] info: itc[0] ПІСЛЯ МУТ. №283 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:57] info: itc[0] OP:0 time:86ms reward:0 attempts:165 totalReward:1990
+[13:45:57] info: itc[0] ПІСЛЯ МУТ. №284 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:57] info: itc[0] OP:0 time:137ms reward:0 attempts:166 totalReward:1990
+[13:45:57] info: itc[0] ПІСЛЯ МУТ. №285 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:57] info: itc[0] OP:0 time:142ms reward:0 attempts:167 totalReward:1990
+[13:45:57] info: itc[0] ПІСЛЯ МУТ. №286 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:57] info: itc[0] OP:0 time:107ms reward:0 attempts:168 totalReward:1990
+[13:45:57] info: itc[0] ПІСЛЯ МУТ. №287 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:57] info: itc[0] OP:0 time:94ms reward:0 attempts:169 totalReward:1990
+[13:45:57] info: itc[0] ПІСЛЯ МУТ. №288 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:57] info: itc[0] ILS: епізод 24: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:57] info: itc[0] OP:0 time:124ms reward:0 attempts:170 totalReward:1990
+[13:45:57] info: itc[0] ПІСЛЯ МУТ. №289 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:57] info: itc[0] OP:1 time:0ms reward:0 attempts:11 totalReward:0
+[13:45:57] info: itc[0] ПІСЛЯ МУТ. №290 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:57] info: itc[0] OP:2 time:21ms reward:0 attempts:11 totalReward:0
+[13:45:57] info: itc[0] ПІСЛЯ МУТ. №291 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:58] info: itc[0] OP:0 time:131ms reward:0 attempts:171 totalReward:1990
+[13:45:58] info: itc[0] ПІСЛЯ МУТ. №292 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:58] info: itc[0] OP:3 time:22ms reward:0 attempts:11 totalReward:0
+[13:45:58] info: itc[0] ПІСЛЯ МУТ. №293 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:58] info: itc[0] OP:0 time:119ms reward:0 attempts:172 totalReward:1990
+[13:45:58] info: itc[0] ПІСЛЯ МУТ. №294 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:58] info: itc[0] OP:4 time:0ms reward:0 attempts:11 totalReward:0
+[13:45:58] info: itc[0] ПІСЛЯ МУТ. №295 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:58] info: itc[0] OP:0 time:108ms reward:0 attempts:173 totalReward:1990
+[13:45:58] info: itc[0] ПІСЛЯ МУТ. №296 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:58] info: itc[0] OP:5 time:28ms reward:0 attempts:11 totalReward:0
+[13:45:58] info: itc[0] ПІСЛЯ МУТ. №297 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:58] info: itc[0] OP:0 time:104ms reward:0 attempts:174 totalReward:1990
+[13:45:58] info: itc[0] ПІСЛЯ МУТ. №298 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:58] info: itc[0] OP:6 time:88ms reward:0 attempts:11 totalReward:0
+[13:45:58] info: itc[0] ПІСЛЯ МУТ. №299 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:58] info: itc[0] OP:0 time:81ms reward:0 attempts:175 totalReward:1990
+[13:45:58] info: itc[0] ПІСЛЯ МУТ. №300 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:58] info: itc[0] ILS: епізод 25: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:58] info: itc[0] OP:7 time:114ms reward:0 attempts:11 totalReward:0
+[13:45:58] info: itc[0] ПІСЛЯ МУТ. №301 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:58] info: itc[0] OP:0 time:72ms reward:0 attempts:176 totalReward:1990
+[13:45:58] info: itc[0] ПІСЛЯ МУТ. №302 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:58] info: itc[0] OP:8 time:14ms reward:0 attempts:11 totalReward:0
+[13:45:58] info: itc[0] ПІСЛЯ МУТ. №303 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:58] info: itc[0] OP:9 time:19ms reward:0 attempts:11 totalReward:0
+[13:45:58] info: itc[0] ПІСЛЯ МУТ. №304 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:59] info: itc[0] OP:0 time:95ms reward:0 attempts:177 totalReward:1990
+[13:45:59] info: itc[0] ПІСЛЯ МУТ. №305 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:59] info: itc[0] OP:10 time:5ms reward:0 attempts:11 totalReward:0
+[13:45:59] info: itc[0] ПІСЛЯ МУТ. №306 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:59] info: itc[0] OP:0 time:94ms reward:0 attempts:178 totalReward:1990
+[13:45:59] info: itc[0] ПІСЛЯ МУТ. №307 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:59] info: itc[0] OP:11 time:87ms reward:0 attempts:11 totalReward:0
+[13:45:59] info: itc[0] ПІСЛЯ МУТ. №308 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:59] info: itc[0] OP:0 time:71ms reward:0 attempts:179 totalReward:1990
+[13:45:59] info: itc[0] ПІСЛЯ МУТ. №309 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:59] info: itc[0] OP:12 time:97ms reward:0 attempts:11 totalReward:0
+[13:45:59] info: itc[0] ПІСЛЯ МУТ. №310 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:59] info: itc[0] OP:0 time:80ms reward:0 attempts:180 totalReward:1990
+[13:45:59] info: itc[0] ПІСЛЯ МУТ. №311 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:59] info: itc[0] OP:0 time:106ms reward:0 attempts:181 totalReward:1990
+[13:45:59] info: itc[0] ПІСЛЯ МУТ. №312 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:59] info: itc[0] ILS: епізод 26: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:45:59] info: itc[0] OP:0 time:180ms reward:0 attempts:182 totalReward:1990
+[13:45:59] info: itc[0] ПІСЛЯ МУТ. №313 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:45:59] info: itc[0] OP:0 time:146ms reward:0 attempts:183 totalReward:1990
+[13:45:59] info: itc[0] ПІСЛЯ МУТ. №314 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:00] info: itc[0] OP:0 time:90ms reward:0 attempts:184 totalReward:1990
+[13:46:00] info: itc[0] ПІСЛЯ МУТ. №315 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:00] info: itc[0] OP:0 time:100ms reward:0 attempts:185 totalReward:1990
+[13:46:00] info: itc[0] ПІСЛЯ МУТ. №316 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:00] info: itc[0] OP:0 time:108ms reward:0 attempts:186 totalReward:1990
+[13:46:00] info: itc[0] ПІСЛЯ МУТ. №317 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:00] info: itc[0] OP:0 time:110ms reward:0 attempts:187 totalReward:1990
+[13:46:00] info: itc[0] ПІСЛЯ МУТ. №318 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:00] info: itc[0] OP:0 time:131ms reward:0 attempts:188 totalReward:1990
+[13:46:00] info: itc[0] ПІСЛЯ МУТ. №319 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:00] info: itc[0] OP:0 time:172ms reward:0 attempts:189 totalReward:1990
+[13:46:00] info: itc[0] ПІСЛЯ МУТ. №320 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:00] info: itc[0] OP:0 time:114ms reward:0 attempts:190 totalReward:1990
+[13:46:00] info: itc[0] ПІСЛЯ МУТ. №321 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:00] info: itc[0] OP:0 time:156ms reward:0 attempts:191 totalReward:1990
+[13:46:00] info: itc[0] ПІСЛЯ МУТ. №322 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:01] info: itc[0] OP:0 time:106ms reward:0 attempts:192 totalReward:1990
+[13:46:01] info: itc[0] ПІСЛЯ МУТ. №323 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:01] info: itc[0] OP:0 time:144ms reward:0 attempts:193 totalReward:1990
+[13:46:01] info: itc[0] ПІСЛЯ МУТ. №324 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:01] info: itc[0] ILS: епізод 27: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:01] info: itc[0] OP:0 time:129ms reward:0 attempts:194 totalReward:1990
+[13:46:01] info: itc[0] ПІСЛЯ МУТ. №325 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:01] info: itc[0] OP:0 time:108ms reward:0 attempts:195 totalReward:1990
+[13:46:01] info: itc[0] ПІСЛЯ МУТ. №326 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:01] info: itc[0] OP:0 time:112ms reward:0 attempts:196 totalReward:1990
+[13:46:01] info: itc[0] ПІСЛЯ МУТ. №327 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:01] info: itc[0] OP:0 time:102ms reward:0 attempts:197 totalReward:1990
+[13:46:01] info: itc[0] ПІСЛЯ МУТ. №328 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:01] info: itc[0] OP:0 time:65ms reward:0 attempts:198 totalReward:1990
+[13:46:01] info: itc[0] ПІСЛЯ МУТ. №329 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:01] info: itc[0] OP:0 time:76ms reward:0 attempts:199 totalReward:1990
+[13:46:01] info: itc[0] ПІСЛЯ МУТ. №330 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:01] info: itc[0] OP:1 time:0ms reward:0 attempts:12 totalReward:0
+[13:46:01] info: itc[0] ПІСЛЯ МУТ. №331 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:01] info: itc[0] OP:0 time:75ms reward:0 attempts:200 totalReward:1990
+[13:46:01] info: itc[0] ПІСЛЯ МУТ. №332 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:01] info: itc[0] OP:2 time:34ms reward:0 attempts:12 totalReward:0
+[13:46:01] info: itc[0] ПІСЛЯ МУТ. №333 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:02] info: itc[0] OP:0 time:39ms reward:0 attempts:201 totalReward:1990
+[13:46:02] info: itc[0] ПІСЛЯ МУТ. №334 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:02] info: itc[0] OP:3 time:18ms reward:0 attempts:12 totalReward:0
+[13:46:02] info: itc[0] ПІСЛЯ МУТ. №335 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:02] info: itc[0] OP:4 time:0ms reward:0 attempts:12 totalReward:0
+[13:46:02] info: itc[0] ПІСЛЯ МУТ. №336 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:02] info: itc[0] ILS: епізод 28: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:02] info: itc[0] OP:0 time:117ms reward:0 attempts:202 totalReward:1990
+[13:46:02] info: itc[0] ПІСЛЯ МУТ. №337 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:02] info: itc[0] OP:5 time:38ms reward:0 attempts:12 totalReward:0
+[13:46:02] info: itc[0] ПІСЛЯ МУТ. №338 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:02] info: itc[0] OP:0 time:102ms reward:0 attempts:203 totalReward:1990
+[13:46:02] info: itc[0] ПІСЛЯ МУТ. №339 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:02] info: itc[0] OP:6 time:55ms reward:0 attempts:12 totalReward:0
+[13:46:02] info: itc[0] ПІСЛЯ МУТ. №340 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:02] info: itc[0] OP:0 time:67ms reward:0 attempts:204 totalReward:1990
+[13:46:02] info: itc[0] ПІСЛЯ МУТ. №341 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:02] info: itc[0] OP:7 time:118ms reward:0 attempts:12 totalReward:0
+[13:46:02] info: itc[0] ПІСЛЯ МУТ. №342 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:02] info: itc[0] OP:0 time:129ms reward:0 attempts:205 totalReward:1990
+[13:46:02] info: itc[0] ПІСЛЯ МУТ. №343 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:02] info: itc[0] OP:8 time:30ms reward:0 attempts:12 totalReward:0
+[13:46:02] info: itc[0] ПІСЛЯ МУТ. №344 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:02] info: itc[0] OP:0 time:115ms reward:0 attempts:206 totalReward:1990
+[13:46:02] info: itc[0] ПІСЛЯ МУТ. №345 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:02] info: itc[0] OP:9 time:20ms reward:0 attempts:12 totalReward:0
+[13:46:02] info: itc[0] ПІСЛЯ МУТ. №346 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:03] info: itc[0] OP:0 time:64ms reward:0 attempts:207 totalReward:1990
+[13:46:03] info: itc[0] ПІСЛЯ МУТ. №347 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:03] info: itc[0] OP:10 time:6ms reward:0 attempts:12 totalReward:0
+[13:46:03] info: itc[0] ПІСЛЯ МУТ. №348 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:03] info: itc[0] ILS: епізод 29: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:03] info: itc[0] OP:0 time:95ms reward:0 attempts:208 totalReward:1990
+[13:46:03] info: itc[0] ПІСЛЯ МУТ. №349 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:03] info: itc[0] OP:11 time:89ms reward:0 attempts:12 totalReward:0
+[13:46:03] info: itc[0] ПІСЛЯ МУТ. №350 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:03] info: itc[0] OP:0 time:106ms reward:0 attempts:209 totalReward:1990
+[13:46:03] info: itc[0] ПІСЛЯ МУТ. №351 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:03] info: itc[0] OP:12 time:93ms reward:0 attempts:12 totalReward:0
+[13:46:03] info: itc[0] ПІСЛЯ МУТ. №352 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:03] info: itc[0] OP:0 time:80ms reward:0 attempts:210 totalReward:1990
+[13:46:03] info: itc[0] ПІСЛЯ МУТ. №353 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:03] info: itc[0] OP:0 time:77ms reward:0 attempts:211 totalReward:1990
+[13:46:03] info: itc[0] ПІСЛЯ МУТ. №354 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:03] info: itc[0] OP:0 time:108ms reward:0 attempts:212 totalReward:1990
+[13:46:03] info: itc[0] ПІСЛЯ МУТ. №355 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:03] info: itc[0] OP:0 time:125ms reward:0 attempts:213 totalReward:1990
+[13:46:03] info: itc[0] ПІСЛЯ МУТ. №356 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:03] info: itc[0] OP:0 time:86ms reward:0 attempts:214 totalReward:1990
+[13:46:03] info: itc[0] ПІСЛЯ МУТ. №357 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:04] info: itc[0] OP:0 time:127ms reward:0 attempts:215 totalReward:1990
+[13:46:04] info: itc[0] ПІСЛЯ МУТ. №358 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:04] info: itc[0] OP:0 time:129ms reward:0 attempts:216 totalReward:1990
+[13:46:04] info: itc[0] ПІСЛЯ МУТ. №359 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:04] info: itc[0] OP:0 time:61ms reward:0 attempts:217 totalReward:1990
+[13:46:04] info: itc[0] ПІСЛЯ МУТ. №360 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:04] info: itc[0] ILS: епізод 30: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:04] info: itc[0] OP:0 time:95ms reward:0 attempts:218 totalReward:1990
+[13:46:04] info: itc[0] ПІСЛЯ МУТ. №361 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:04] info: itc[0] OP:0 time:76ms reward:0 attempts:219 totalReward:1990
+[13:46:04] info: itc[0] ПІСЛЯ МУТ. №362 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:04] info: itc[0] OP:0 time:135ms reward:0 attempts:220 totalReward:1990
+[13:46:04] info: itc[0] ПІСЛЯ МУТ. №363 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:04] info: itc[0] OP:0 time:121ms reward:0 attempts:221 totalReward:1990
+[13:46:04] info: itc[0] ПІСЛЯ МУТ. №364 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:04] info: itc[0] OP:0 time:51ms reward:0 attempts:222 totalReward:1990
+[13:46:04] info: itc[0] ПІСЛЯ МУТ. №365 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:04] info: itc[0] OP:0 time:112ms reward:0 attempts:223 totalReward:1990
+[13:46:04] info: itc[0] ПІСЛЯ МУТ. №366 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:04] info: itc[0] OP:0 time:80ms reward:0 attempts:224 totalReward:1990
+[13:46:04] info: itc[0] ПІСЛЯ МУТ. №367 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:05] info: itc[0] OP:0 time:81ms reward:0 attempts:225 totalReward:1990
+[13:46:05] info: itc[0] ПІСЛЯ МУТ. №368 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:05] info: itc[0] OP:0 time:133ms reward:0 attempts:226 totalReward:1990
+[13:46:05] info: itc[0] ПІСЛЯ МУТ. №369 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:05] info: itc[0] OP:0 time:64ms reward:0 attempts:227 totalReward:1990
+[13:46:05] info: itc[0] ПІСЛЯ МУТ. №370 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:05] info: itc[0] OP:0 time:66ms reward:0 attempts:228 totalReward:1990
+[13:46:05] info: itc[0] ПІСЛЯ МУТ. №371 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:05] info: itc[0] OP:0 time:105ms reward:0 attempts:229 totalReward:1990
+[13:46:05] info: itc[0] ПІСЛЯ МУТ. №372 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:05] info: itc[0] ILS: епізод 31: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:05] info: itc[0] OP:0 time:99ms reward:0 attempts:230 totalReward:1990
+[13:46:05] info: itc[0] ПІСЛЯ МУТ. №373 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:05] info: itc[0] OP:1 time:1ms reward:0 attempts:13 totalReward:0
+[13:46:05] info: itc[0] ПІСЛЯ МУТ. №374 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:05] info: itc[0] OP:0 time:152ms reward:0 attempts:231 totalReward:1990
+[13:46:05] info: itc[0] ПІСЛЯ МУТ. №375 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:05] info: itc[0] OP:2 time:32ms reward:0 attempts:13 totalReward:0
+[13:46:05] info: itc[0] ПІСЛЯ МУТ. №376 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:05] info: itc[0] OP:0 time:129ms reward:0 attempts:232 totalReward:1990
+[13:46:05] info: itc[0] ПІСЛЯ МУТ. №377 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:05] info: itc[0] OP:3 time:21ms reward:0 attempts:13 totalReward:0
+[13:46:05] info: itc[0] ПІСЛЯ МУТ. №378 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:05] info: itc[0] OP:0 time:70ms reward:0 attempts:233 totalReward:1990
+[13:46:05] info: itc[0] ПІСЛЯ МУТ. №379 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:05] info: itc[0] OP:4 time:0ms reward:0 attempts:13 totalReward:0
+[13:46:05] info: itc[0] ПІСЛЯ МУТ. №380 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:06] info: itc[0] OP:0 time:84ms reward:0 attempts:234 totalReward:1990
+[13:46:06] info: itc[0] ПІСЛЯ МУТ. №381 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:06] info: itc[0] OP:5 time:32ms reward:0 attempts:13 totalReward:0
+[13:46:06] info: itc[0] ПІСЛЯ МУТ. №382 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:06] info: itc[0] OP:0 time:154ms reward:0 attempts:235 totalReward:1990
+[13:46:06] info: itc[0] ПІСЛЯ МУТ. №383 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:06] info: itc[0] OP:6 time:110ms reward:0 attempts:13 totalReward:0
+[13:46:06] info: itc[0] ПІСЛЯ МУТ. №384 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:06] info: itc[0] ILS: епізод 32: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:06] info: itc[0] OP:0 time:90ms reward:0 attempts:236 totalReward:1990
+[13:46:06] info: itc[0] ПІСЛЯ МУТ. №385 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:06] info: itc[0] OP:7 time:90ms reward:0 attempts:13 totalReward:0
+[13:46:06] info: itc[0] ПІСЛЯ МУТ. №386 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:06] info: itc[0] OP:0 time:88ms reward:0 attempts:237 totalReward:1990
+[13:46:06] info: itc[0] ПІСЛЯ МУТ. №387 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:06] info: itc[0] OP:8 time:12ms reward:0 attempts:13 totalReward:0
+[13:46:06] info: itc[0] ПІСЛЯ МУТ. №388 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:06] info: itc[0] OP:0 time:75ms reward:0 attempts:238 totalReward:1990
+[13:46:06] info: itc[0] ПІСЛЯ МУТ. №389 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:06] info: itc[0] OP:9 time:25ms reward:0 attempts:13 totalReward:0
+[13:46:06] info: itc[0] ПІСЛЯ МУТ. №390 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:06] info: itc[0] OP:0 time:62ms reward:0 attempts:239 totalReward:1990
+[13:46:06] info: itc[0] ПІСЛЯ МУТ. №391 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:06] info: itc[0] OP:10 time:9ms reward:0 attempts:13 totalReward:0
+[13:46:06] info: itc[0] ПІСЛЯ МУТ. №392 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:06] info: itc[0] OP:0 time:96ms reward:0 attempts:240 totalReward:1990
+[13:46:06] info: itc[0] ПІСЛЯ МУТ. №393 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:07] info: itc[0] OP:11 time:83ms reward:0 attempts:13 totalReward:0
+[13:46:07] info: itc[0] ПІСЛЯ МУТ. №394 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:07] info: itc[0] OP:0 time:52ms reward:0 attempts:241 totalReward:1990
+[13:46:07] info: itc[0] ПІСЛЯ МУТ. №395 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:07] info: itc[0] OP:12 time:78ms reward:0 attempts:13 totalReward:0
+[13:46:07] info: itc[0] ПІСЛЯ МУТ. №396 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:07] info: itc[0] ILS: епізод 33: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:07] info: itc[0] OP:0 time:89ms reward:0 attempts:242 totalReward:1990
+[13:46:07] info: itc[0] ПІСЛЯ МУТ. №397 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:07] info: itc[0] OP:0 time:78ms reward:0 attempts:243 totalReward:1990
+[13:46:07] info: itc[0] ПІСЛЯ МУТ. №398 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:07] info: itc[0] OP:0 time:80ms reward:0 attempts:244 totalReward:1990
+[13:46:07] info: itc[0] ПІСЛЯ МУТ. №399 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:07] info: itc[0] OP:0 time:37ms reward:0 attempts:245 totalReward:1990
+[13:46:07] info: itc[0] ПІСЛЯ МУТ. №400 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:07] info: itc[0] OP:0 time:84ms reward:0 attempts:246 totalReward:1990
+[13:46:07] info: itc[0] ПІСЛЯ МУТ. №401 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:07] info: itc[0] OP:0 time:86ms reward:0 attempts:247 totalReward:1990
+[13:46:07] info: itc[0] ПІСЛЯ МУТ. №402 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:07] info: itc[0] OP:0 time:98ms reward:0 attempts:248 totalReward:1990
+[13:46:07] info: itc[0] ПІСЛЯ МУТ. №403 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:07] info: itc[0] OP:0 time:98ms reward:0 attempts:249 totalReward:1990
+[13:46:07] info: itc[0] ПІСЛЯ МУТ. №404 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:07] info: itc[0] OP:0 time:105ms reward:0 attempts:250 totalReward:1990
+[13:46:07] info: itc[0] ПІСЛЯ МУТ. №405 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:08] info: itc[0] OP:0 time:46ms reward:0 attempts:251 totalReward:1990
+[13:46:08] info: itc[0] ПІСЛЯ МУТ. №406 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:08] info: itc[0] OP:0 time:137ms reward:0 attempts:252 totalReward:1990
+[13:46:08] info: itc[0] ПІСЛЯ МУТ. №407 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:08] info: itc[0] OP:0 time:94ms reward:0 attempts:253 totalReward:1990
+[13:46:08] info: itc[0] ПІСЛЯ МУТ. №408 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:08] info: itc[0] ILS: епізод 34: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:08] info: itc[0] OP:0 time:94ms reward:0 attempts:254 totalReward:1990
+[13:46:08] info: itc[0] ПІСЛЯ МУТ. №409 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:08] info: itc[0] OP:0 time:82ms reward:0 attempts:255 totalReward:1990
+[13:46:08] info: itc[0] ПІСЛЯ МУТ. №410 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:08] info: itc[0] OP:0 time:90ms reward:0 attempts:256 totalReward:1990
+[13:46:08] info: itc[0] ПІСЛЯ МУТ. №411 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:08] info: itc[0] OP:0 time:86ms reward:0 attempts:257 totalReward:1990
+[13:46:08] info: itc[0] ПІСЛЯ МУТ. №412 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:08] info: itc[0] OP:0 time:84ms reward:0 attempts:258 totalReward:1990
+[13:46:08] info: itc[0] ПІСЛЯ МУТ. №413 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:08] info: itc[0] OP:0 time:84ms reward:0 attempts:259 totalReward:1990
+[13:46:08] info: itc[0] ПІСЛЯ МУТ. №414 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:08] info: itc[0] OP:0 time:93ms reward:0 attempts:260 totalReward:1990
+[13:46:08] info: itc[0] ПІСЛЯ МУТ. №415 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] OP:0 time:108ms reward:0 attempts:261 totalReward:1990
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №416 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] OP:0 time:37ms reward:0 attempts:262 totalReward:1990
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №417 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] OP:0 time:113ms reward:0 attempts:263 totalReward:1990
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №418 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] OP:0 time:99ms reward:0 attempts:264 totalReward:1990
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №419 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] OP:1 time:0ms reward:0 attempts:14 totalReward:0
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №420 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] ILS: епізод 35: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:09] info: itc[0] OP:0 time:99ms reward:0 attempts:265 totalReward:1990
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №421 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] OP:2 time:77ms reward:0 attempts:14 totalReward:0
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №422 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] OP:0 time:81ms reward:0 attempts:266 totalReward:1990
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №423 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] OP:3 time:22ms reward:0 attempts:14 totalReward:0
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №424 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] OP:0 time:80ms reward:0 attempts:267 totalReward:1990
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №425 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] OP:4 time:1ms reward:0 attempts:14 totalReward:0
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №426 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] OP:0 time:90ms reward:0 attempts:268 totalReward:1990
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №427 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] OP:5 time:32ms reward:0 attempts:14 totalReward:0
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №428 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:09] info: itc[0] OP:0 time:108ms reward:0 attempts:269 totalReward:1990
+[13:46:09] info: itc[0] ПІСЛЯ МУТ. №429 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] OP:6 time:124ms reward:0 attempts:14 totalReward:0
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №430 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] OP:0 time:48ms reward:0 attempts:270 totalReward:1990
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №431 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] OP:7 time:101ms reward:0 attempts:14 totalReward:0
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №432 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] ILS: епізод 36: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:10] info: itc[0] OP:0 time:90ms reward:0 attempts:271 totalReward:1990
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №433 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] OP:8 time:30ms reward:0 attempts:14 totalReward:0
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №434 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] OP:0 time:74ms reward:0 attempts:272 totalReward:1990
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №435 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] OP:9 time:24ms reward:0 attempts:14 totalReward:0
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №436 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] OP:0 time:101ms reward:0 attempts:273 totalReward:1990
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №437 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] OP:10 time:6ms reward:0 attempts:14 totalReward:0
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №438 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] OP:0 time:81ms reward:0 attempts:274 totalReward:1990
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №439 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] OP:11 time:48ms reward:0 attempts:14 totalReward:0
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №440 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] OP:0 time:76ms reward:0 attempts:275 totalReward:1990
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №441 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] OP:12 time:92ms reward:0 attempts:14 totalReward:0
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №442 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:10] info: itc[0] OP:0 time:96ms reward:0 attempts:276 totalReward:1990
+[13:46:10] info: itc[0] ПІСЛЯ МУТ. №443 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:11] info: itc[0] OP:0 time:165ms reward:0 attempts:277 totalReward:1990
+[13:46:11] info: itc[0] ПІСЛЯ МУТ. №444 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:11] info: itc[0] ILS: епізод 37: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:11] info: itc[0] OP:0 time:111ms reward:0 attempts:278 totalReward:1990
+[13:46:11] info: itc[0] ПІСЛЯ МУТ. №445 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:11] info: itc[0] OP:0 time:103ms reward:0 attempts:279 totalReward:1990
+[13:46:11] info: itc[0] ПІСЛЯ МУТ. №446 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:11] info: itc[0] OP:0 time:114ms reward:0 attempts:280 totalReward:1990
+[13:46:11] info: itc[0] ПІСЛЯ МУТ. №447 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:11] info: itc[0] OP:0 time:102ms reward:0 attempts:281 totalReward:1990
+[13:46:11] info: itc[0] ПІСЛЯ МУТ. №448 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:11] info: itc[0] OP:0 time:116ms reward:0 attempts:282 totalReward:1990
+[13:46:11] info: itc[0] ПІСЛЯ МУТ. №449 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:11] info: itc[0] OP:0 time:116ms reward:0 attempts:283 totalReward:1990
+[13:46:11] info: itc[0] ПІСЛЯ МУТ. №450 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:11] info: itc[0] OP:0 time:103ms reward:0 attempts:284 totalReward:1990
+[13:46:11] info: itc[0] ПІСЛЯ МУТ. №451 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:11] info: itc[0] OP:0 time:81ms reward:0 attempts:285 totalReward:1990
+[13:46:11] info: itc[0] ПІСЛЯ МУТ. №452 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:12] info: itc[0] OP:0 time:120ms reward:0 attempts:286 totalReward:1990
+[13:46:12] info: itc[0] ПІСЛЯ МУТ. №453 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:12] info: itc[0] OP:0 time:102ms reward:0 attempts:287 totalReward:1990
+[13:46:12] info: itc[0] ПІСЛЯ МУТ. №454 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:12] info: itc[0] OP:0 time:82ms reward:0 attempts:288 totalReward:1990
+[13:46:12] info: itc[0] ПІСЛЯ МУТ. №455 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:12] info: itc[0] OP:0 time:97ms reward:0 attempts:289 totalReward:1990
+[13:46:12] info: itc[0] ПІСЛЯ МУТ. №456 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:12] info: itc[0] ILS: епізод 38: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:12] info: itc[0] OP:0 time:91ms reward:0 attempts:290 totalReward:1990
+[13:46:12] info: itc[0] ПІСЛЯ МУТ. №457 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:12] info: itc[0] OP:0 time:179ms reward:0 attempts:291 totalReward:1990
+[13:46:12] info: itc[0] ПІСЛЯ МУТ. №458 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:12] info: itc[0] OP:0 time:99ms reward:0 attempts:292 totalReward:1990
+[13:46:12] info: itc[0] ПІСЛЯ МУТ. №459 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:12] info: itc[0] OP:0 time:101ms reward:0 attempts:293 totalReward:1990
+[13:46:12] info: itc[0] ПІСЛЯ МУТ. №460 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:12] info: itc[0] OP:0 time:92ms reward:0 attempts:294 totalReward:1990
+[13:46:12] info: itc[0] ПІСЛЯ МУТ. №461 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:13] info: itc[0] OP:0 time:85ms reward:0 attempts:295 totalReward:1990
+[13:46:13] info: itc[0] ПІСЛЯ МУТ. №462 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:13] info: itc[0] OP:0 time:122ms reward:0 attempts:296 totalReward:1990
+[13:46:13] info: itc[0] ПІСЛЯ МУТ. №463 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:13] info: itc[0] OP:0 time:163ms reward:0 attempts:297 totalReward:1990
+[13:46:13] info: itc[0] ПІСЛЯ МУТ. №464 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:13] info: itc[0] OP:0 time:62ms reward:0 attempts:298 totalReward:1990
+[13:46:13] info: itc[0] ПІСЛЯ МУТ. №465 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:13] info: itc[0] OP:0 time:66ms reward:0 attempts:299 totalReward:1990
+[13:46:13] info: itc[0] ПІСЛЯ МУТ. №466 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:13] info: itc[0] OP:0 time:42ms reward:0 attempts:300 totalReward:1990
+[13:46:13] info: itc[0] ПІСЛЯ МУТ. №467 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:13] info: itc[0] OP:0 time:168ms reward:0 attempts:301 totalReward:1990
+[13:46:13] info: itc[0] ПІСЛЯ МУТ. №468 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:13] info: itc[0] ILS: епізод 39: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:13] info: itc[0] OP:1 time:1ms reward:0 attempts:15 totalReward:0
+[13:46:13] info: itc[0] ПІСЛЯ МУТ. №469 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:13] info: itc[0] OP:0 time:120ms reward:0 attempts:302 totalReward:1990
+[13:46:13] info: itc[0] ПІСЛЯ МУТ. №470 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:13] info: itc[0] OP:2 time:18ms reward:0 attempts:15 totalReward:0
+[13:46:13] info: itc[0] ПІСЛЯ МУТ. №471 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:13] info: itc[0] OP:0 time:62ms reward:0 attempts:303 totalReward:1990
+[13:46:13] info: itc[0] ПІСЛЯ МУТ. №472 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:13] info: itc[0] OP:3 time:20ms reward:0 attempts:15 totalReward:0
+[13:46:13] info: itc[0] ПІСЛЯ МУТ. №473 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:0 time:57ms reward:0 attempts:304 totalReward:1990
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №474 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:4 time:0ms reward:0 attempts:15 totalReward:0
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №475 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:0 time:54ms reward:0 attempts:305 totalReward:1990
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №476 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:5 time:40ms reward:0 attempts:15 totalReward:0
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №477 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:0 time:181ms reward:0 attempts:306 totalReward:1990
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №478 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:6 time:106ms reward:0 attempts:15 totalReward:0
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №479 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:0 time:73ms reward:0 attempts:307 totalReward:1990
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №480 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] ILS: епізод 40: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:14] info: itc[0] OP:7 time:61ms reward:0 attempts:15 totalReward:0
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №481 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:0 time:85ms reward:0 attempts:308 totalReward:1990
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №482 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:8 time:30ms reward:0 attempts:15 totalReward:0
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №483 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:0 time:64ms reward:0 attempts:309 totalReward:1990
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №484 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:9 time:21ms reward:0 attempts:15 totalReward:0
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №485 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:0 time:77ms reward:0 attempts:310 totalReward:1990
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №486 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:0 time:76ms reward:0 attempts:311 totalReward:1990
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №487 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:14] info: itc[0] OP:10 time:8ms reward:0 attempts:15 totalReward:0
+[13:46:14] info: itc[0] ПІСЛЯ МУТ. №488 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:15] info: itc[0] OP:0 time:91ms reward:0 attempts:312 totalReward:1990
+[13:46:15] info: itc[0] ПІСЛЯ МУТ. №489 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:15] info: itc[0] OP:11 time:71ms reward:0 attempts:15 totalReward:0
+[13:46:15] info: itc[0] ПІСЛЯ МУТ. №490 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:15] info: itc[0] OP:0 time:87ms reward:0 attempts:313 totalReward:1990
+[13:46:15] info: itc[0] ПІСЛЯ МУТ. №491 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:15] info: itc[0] OP:12 time:85ms reward:0 attempts:15 totalReward:0
+[13:46:15] info: itc[0] ПІСЛЯ МУТ. №492 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:15] info: itc[0] ILS: епізод 41: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:15] info: itc[0] OP:0 time:115ms reward:0 attempts:314 totalReward:1990
+[13:46:15] info: itc[0] ПІСЛЯ МУТ. №493 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:15] info: itc[0] OP:0 time:75ms reward:0 attempts:315 totalReward:1990
+[13:46:15] info: itc[0] ПІСЛЯ МУТ. №494 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:15] info: itc[0] OP:0 time:77ms reward:0 attempts:316 totalReward:1990
+[13:46:15] info: itc[0] ПІСЛЯ МУТ. №495 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:15] info: itc[0] OP:0 time:117ms reward:0 attempts:317 totalReward:1990
+[13:46:15] info: itc[0] ПІСЛЯ МУТ. №496 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:15] info: itc[0] OP:0 time:95ms reward:0 attempts:318 totalReward:1990
+[13:46:15] info: itc[0] ПІСЛЯ МУТ. №497 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:15] info: itc[0] OP:0 time:100ms reward:0 attempts:319 totalReward:1990
+[13:46:15] info: itc[0] ПІСЛЯ МУТ. №498 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:16] info: itc[0] OP:0 time:114ms reward:0 attempts:320 totalReward:1990
+[13:46:16] info: itc[0] ПІСЛЯ МУТ. №499 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:16] info: itc[0] OP:0 time:68ms reward:0 attempts:321 totalReward:1990
+[13:46:16] info: itc[0] ПІСЛЯ МУТ. №500 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:16] info: itc[0] OP:0 time:62ms reward:0 attempts:322 totalReward:1990
+[13:46:16] info: itc[0] ПІСЛЯ МУТ. №501 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:16] info: itc[0] OP:0 time:100ms reward:0 attempts:323 totalReward:1990
+[13:46:16] info: itc[0] ПІСЛЯ МУТ. №502 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:16] info: itc[0] OP:0 time:105ms reward:0 attempts:324 totalReward:1990
+[13:46:16] info: itc[0] ПІСЛЯ МУТ. №503 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:16] info: itc[0] OP:0 time:51ms reward:0 attempts:325 totalReward:1990
+[13:46:16] info: itc[0] ПІСЛЯ МУТ. №504 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:16] info: itc[0] ILS: епізод 42: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:16] info: itc[0] OP:0 time:62ms reward:0 attempts:326 totalReward:1990
+[13:46:16] info: itc[0] ПІСЛЯ МУТ. №505 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:16] info: itc[0] OP:0 time:43ms reward:0 attempts:327 totalReward:1990
+[13:46:16] info: itc[0] ПІСЛЯ МУТ. №506 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:16] info: itc[0] OP:0 time:83ms reward:0 attempts:328 totalReward:1990
+[13:46:16] info: itc[0] ПІСЛЯ МУТ. №507 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:16] info: itc[0] OP:0 time:90ms reward:0 attempts:329 totalReward:1990
+[13:46:16] info: itc[0] ПІСЛЯ МУТ. №508 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:16] info: itc[0] OP:0 time:86ms reward:0 attempts:330 totalReward:1990
+[13:46:16] info: itc[0] ПІСЛЯ МУТ. №509 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:16] info: itc[0] OP:0 time:121ms reward:0 attempts:331 totalReward:1990
+[13:46:16] info: itc[0] ПІСЛЯ МУТ. №510 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:17] info: itc[0] OP:0 time:93ms reward:0 attempts:332 totalReward:1990
+[13:46:17] info: itc[0] ПІСЛЯ МУТ. №511 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:17] info: itc[0] OP:0 time:75ms reward:0 attempts:333 totalReward:1990
+[13:46:17] info: itc[0] ПІСЛЯ МУТ. №512 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:17] info: itc[0] OP:0 time:38ms reward:0 attempts:334 totalReward:1990
+[13:46:17] info: itc[0] ПІСЛЯ МУТ. №513 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:17] info: itc[0] OP:0 time:74ms reward:0 attempts:335 totalReward:1990
+[13:46:17] info: itc[0] ПІСЛЯ МУТ. №514 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:17] info: itc[0] OP:0 time:96ms reward:0 attempts:336 totalReward:1990
+[13:46:17] info: itc[0] ПІСЛЯ МУТ. №515 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:17] info: itc[0] OP:0 time:130ms reward:0 attempts:337 totalReward:1990
+[13:46:17] info: itc[0] ПІСЛЯ МУТ. №516 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:17] info: itc[0] ILS: епізод 43: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:17] info: itc[0] OP:0 time:64ms reward:0 attempts:338 totalReward:1990
+[13:46:17] info: itc[0] ПІСЛЯ МУТ. №517 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:17] info: itc[0] OP:0 time:61ms reward:0 attempts:339 totalReward:1990
+[13:46:17] info: itc[0] ПІСЛЯ МУТ. №518 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:17] info: itc[0] OP:0 time:135ms reward:0 attempts:340 totalReward:1990
+[13:46:17] info: itc[0] ПІСЛЯ МУТ. №519 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:17] info: itc[0] OP:1 time:1ms reward:0 attempts:16 totalReward:0
+[13:46:17] info: itc[0] ПІСЛЯ МУТ. №520 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:17] info: itc[0] OP:0 time:139ms reward:0 attempts:341 totalReward:1990
+[13:46:17] info: itc[0] ПІСЛЯ МУТ. №521 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:17] info: itc[0] OP:2 time:23ms reward:0 attempts:16 totalReward:0
+[13:46:17] info: itc[0] ПІСЛЯ МУТ. №522 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:17] info: itc[0] OP:0 time:80ms reward:0 attempts:342 totalReward:1990
+[13:46:17] info: itc[0] ПІСЛЯ МУТ. №523 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:18] info: itc[0] OP:3 time:22ms reward:0 attempts:16 totalReward:0
+[13:46:18] info: itc[0] ПІСЛЯ МУТ. №524 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:18] info: itc[0] OP:0 time:74ms reward:0 attempts:343 totalReward:1990
+[13:46:18] info: itc[0] ПІСЛЯ МУТ. №525 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:18] info: itc[0] OP:4 time:0ms reward:0 attempts:16 totalReward:0
+[13:46:18] info: itc[0] ПІСЛЯ МУТ. №526 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:18] info: itc[0] OP:0 time:97ms reward:0 attempts:344 totalReward:1990
+[13:46:18] info: itc[0] ПІСЛЯ МУТ. №527 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:18] info: itc[0] OP:0 time:97ms reward:0 attempts:345 totalReward:1990
+[13:46:18] info: itc[0] ПІСЛЯ МУТ. №528 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:18] info: itc[0] ILS: епізод 44: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:18] info: itc[0] OP:5 time:41ms reward:0 attempts:16 totalReward:0
+[13:46:18] info: itc[0] ПІСЛЯ МУТ. №529 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:18] info: itc[0] OP:0 time:176ms reward:0 attempts:346 totalReward:1990
+[13:46:18] info: itc[0] ПІСЛЯ МУТ. №530 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:18] info: itc[0] OP:6 time:117ms reward:0 attempts:16 totalReward:0
+[13:46:18] info: itc[0] ПІСЛЯ МУТ. №531 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:18] info: itc[0] OP:0 time:107ms reward:0 attempts:347 totalReward:1990
+[13:46:18] info: itc[0] ПІСЛЯ МУТ. №532 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:18] info: itc[0] OP:7 time:42ms reward:0 attempts:16 totalReward:0
+[13:46:18] info: itc[0] ПІСЛЯ МУТ. №533 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:18] info: itc[0] OP:0 time:68ms reward:0 attempts:348 totalReward:1990
+[13:46:18] info: itc[0] ПІСЛЯ МУТ. №534 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:18] info: itc[0] OP:8 time:31ms reward:0 attempts:16 totalReward:0
+[13:46:18] info: itc[0] ПІСЛЯ МУТ. №535 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:19] info: itc[0] OP:0 time:122ms reward:0 attempts:349 totalReward:1990
+[13:46:19] info: itc[0] ПІСЛЯ МУТ. №536 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:19] info: itc[0] OP:9 time:25ms reward:0 attempts:16 totalReward:0
+[13:46:19] info: itc[0] ПІСЛЯ МУТ. №537 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:19] info: itc[0] OP:0 time:52ms reward:0 attempts:350 totalReward:1990
+[13:46:19] info: itc[0] ПІСЛЯ МУТ. №538 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:19] info: itc[0] OP:10 time:10ms reward:0 attempts:16 totalReward:0
+[13:46:19] info: itc[0] ПІСЛЯ МУТ. №539 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:19] info: itc[0] OP:0 time:65ms reward:0 attempts:351 totalReward:1990
+[13:46:19] info: itc[0] ПІСЛЯ МУТ. №540 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:19] info: itc[0] ILS: епізод 45: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:19] info: itc[0] OP:11 time:95ms reward:0 attempts:16 totalReward:0
+[13:46:19] info: itc[0] ПІСЛЯ МУТ. №541 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:19] info: itc[0] OP:0 time:92ms reward:0 attempts:352 totalReward:1990
+[13:46:19] info: itc[0] ПІСЛЯ МУТ. №542 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:19] info: itc[0] OP:12 time:83ms reward:0 attempts:16 totalReward:0
+[13:46:19] info: itc[0] ПІСЛЯ МУТ. №543 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:19] info: itc[0] OP:0 time:113ms reward:0 attempts:353 totalReward:1990
+[13:46:19] info: itc[0] ПІСЛЯ МУТ. №544 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:19] info: itc[0] OP:0 time:53ms reward:0 attempts:354 totalReward:1990
+[13:46:19] info: itc[0] ПІСЛЯ МУТ. №545 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:19] info: itc[0] OP:0 time:141ms reward:0 attempts:355 totalReward:1990
+[13:46:19] info: itc[0] ПІСЛЯ МУТ. №546 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:19] info: itc[0] OP:0 time:99ms reward:0 attempts:356 totalReward:1990
+[13:46:19] info: itc[0] ПІСЛЯ МУТ. №547 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:19] info: itc[0] OP:0 time:52ms reward:0 attempts:357 totalReward:1990
+[13:46:19] info: itc[0] ПІСЛЯ МУТ. №548 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:20] info: itc[0] OP:0 time:75ms reward:0 attempts:358 totalReward:1990
+[13:46:20] info: itc[0] ПІСЛЯ МУТ. №549 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:20] info: itc[0] OP:0 time:59ms reward:0 attempts:359 totalReward:1990
+[13:46:20] info: itc[0] ПІСЛЯ МУТ. №550 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:20] info: itc[0] OP:0 time:110ms reward:0 attempts:360 totalReward:1990
+[13:46:20] info: itc[0] ПІСЛЯ МУТ. №551 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:20] info: itc[0] OP:0 time:82ms reward:0 attempts:361 totalReward:1990
+[13:46:20] info: itc[0] ПІСЛЯ МУТ. №552 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:20] info: itc[0] ILS: епізод 46: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:20] info: itc[0] OP:0 time:150ms reward:0 attempts:362 totalReward:1990
+[13:46:20] info: itc[0] ПІСЛЯ МУТ. №553 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:20] info: itc[0] OP:0 time:161ms reward:0 attempts:363 totalReward:1990
+[13:46:20] info: itc[0] ПІСЛЯ МУТ. №554 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:20] info: itc[0] OP:0 time:167ms reward:0 attempts:364 totalReward:1990
+[13:46:20] info: itc[0] ПІСЛЯ МУТ. №555 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:21] info: itc[0] OP:0 time:89ms reward:0 attempts:365 totalReward:1990
+[13:46:21] info: itc[0] ПІСЛЯ МУТ. №556 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:21] info: itc[0] OP:0 time:45ms reward:0 attempts:366 totalReward:1990
+[13:46:21] info: itc[0] ПІСЛЯ МУТ. №557 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:21] info: itc[0] OP:0 time:96ms reward:0 attempts:367 totalReward:1990
+[13:46:21] info: itc[0] ПІСЛЯ МУТ. №558 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:21] info: itc[0] OP:0 time:91ms reward:0 attempts:368 totalReward:1990
+[13:46:21] info: itc[0] ПІСЛЯ МУТ. №559 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:21] info: itc[0] OP:0 time:80ms reward:0 attempts:369 totalReward:1990
+[13:46:21] info: itc[0] ПІСЛЯ МУТ. №560 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:21] info: itc[0] OP:0 time:68ms reward:0 attempts:370 totalReward:1990
+[13:46:21] info: itc[0] ПІСЛЯ МУТ. №561 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:21] info: itc[0] OP:0 time:88ms reward:0 attempts:371 totalReward:1990
+[13:46:21] info: itc[0] ПІСЛЯ МУТ. №562 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:21] info: itc[0] OP:0 time:48ms reward:0 attempts:372 totalReward:1990
+[13:46:21] info: itc[0] ПІСЛЯ МУТ. №563 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:21] info: itc[0] OP:0 time:52ms reward:0 attempts:373 totalReward:1990
+[13:46:21] info: itc[0] ПІСЛЯ МУТ. №564 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:21] info: itc[0] ILS: епізод 47: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:21] info: itc[0] OP:0 time:95ms reward:0 attempts:374 totalReward:1990
+[13:46:21] info: itc[0] ПІСЛЯ МУТ. №565 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:21] info: itc[0] OP:0 time:112ms reward:0 attempts:375 totalReward:1990
+[13:46:21] info: itc[0] ПІСЛЯ МУТ. №566 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:21] info: itc[0] OP:0 time:63ms reward:0 attempts:376 totalReward:1990
+[13:46:21] info: itc[0] ПІСЛЯ МУТ. №567 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] OP:0 time:95ms reward:0 attempts:377 totalReward:1990
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №568 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] OP:0 time:101ms reward:0 attempts:378 totalReward:1990
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №569 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] OP:0 time:89ms reward:0 attempts:379 totalReward:1990
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №570 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] OP:0 time:123ms reward:0 attempts:380 totalReward:1990
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №571 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] OP:0 time:104ms reward:0 attempts:381 totalReward:1990
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №572 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] OP:0 time:95ms reward:0 attempts:382 totalReward:1990
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №573 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] OP:1 time:0ms reward:0 attempts:17 totalReward:0
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №574 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] OP:0 time:97ms reward:0 attempts:383 totalReward:1990
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №575 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] OP:2 time:26ms reward:0 attempts:17 totalReward:0
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №576 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] ILS: епізод 48: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:22] info: itc[0] OP:0 time:83ms reward:0 attempts:384 totalReward:1990
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №577 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] OP:3 time:22ms reward:0 attempts:17 totalReward:0
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №578 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] OP:0 time:83ms reward:0 attempts:385 totalReward:1990
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №579 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] OP:0 time:54ms reward:0 attempts:386 totalReward:1990
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №580 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:22] info: itc[0] OP:4 time:0ms reward:0 attempts:17 totalReward:0
+[13:46:22] info: itc[0] ПІСЛЯ МУТ. №581 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:23] info: itc[0] OP:0 time:82ms reward:0 attempts:387 totalReward:1990
+[13:46:23] info: itc[0] ПІСЛЯ МУТ. №582 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:23] info: itc[0] OP:5 time:33ms reward:0 attempts:17 totalReward:0
+[13:46:23] info: itc[0] ПІСЛЯ МУТ. №583 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:23] info: itc[0] OP:0 time:90ms reward:0 attempts:388 totalReward:1990
+[13:46:23] info: itc[0] ПІСЛЯ МУТ. №584 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:23] info: itc[0] OP:6 time:101ms reward:0 attempts:17 totalReward:0
+[13:46:23] info: itc[0] ПІСЛЯ МУТ. №585 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:23] info: itc[0] OP:0 time:95ms reward:0 attempts:389 totalReward:1990
+[13:46:23] info: itc[0] ПІСЛЯ МУТ. №586 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:23] info: itc[0] OP:7 time:54ms reward:0 attempts:17 totalReward:0
+[13:46:23] info: itc[0] ПІСЛЯ МУТ. №587 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:23] info: itc[0] OP:0 time:123ms reward:0 attempts:390 totalReward:1990
+[13:46:23] info: itc[0] ПІСЛЯ МУТ. №588 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:23] info: itc[0] ILS: епізод 49: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:23] info: itc[0] OP:8 time:31ms reward:0 attempts:17 totalReward:0
+[13:46:23] info: itc[0] ПІСЛЯ МУТ. №589 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:23] info: itc[0] OP:0 time:58ms reward:0 attempts:391 totalReward:1990
+[13:46:23] info: itc[0] ПІСЛЯ МУТ. №590 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:23] info: itc[0] OP:9 time:23ms reward:0 attempts:17 totalReward:0
+[13:46:23] info: itc[0] ПІСЛЯ МУТ. №591 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:23] info: itc[0] OP:0 time:100ms reward:0 attempts:392 totalReward:1990
+[13:46:23] info: itc[0] ПІСЛЯ МУТ. №592 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:24] info: itc[0] OP:0 time:172ms reward:0 attempts:393 totalReward:1990
+[13:46:24] info: itc[0] ПІСЛЯ МУТ. №593 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:24] info: itc[0] OP:10 time:9ms reward:0 attempts:17 totalReward:0
+[13:46:24] info: itc[0] ПІСЛЯ МУТ. №594 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:24] info: itc[0] OP:0 time:49ms reward:0 attempts:394 totalReward:1990
+[13:46:24] info: itc[0] ПІСЛЯ МУТ. №595 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:24] info: itc[0] OP:11 time:49ms reward:0 attempts:17 totalReward:0
+[13:46:24] info: itc[0] ПІСЛЯ МУТ. №596 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:24] info: itc[0] OP:0 time:43ms reward:0 attempts:395 totalReward:1990
+[13:46:24] info: itc[0] ПІСЛЯ МУТ. №597 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:24] info: itc[0] OP:12 time:91ms reward:0 attempts:17 totalReward:0
+[13:46:24] info: itc[0] ПІСЛЯ МУТ. №598 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:24] info: itc[0] OP:0 time:126ms reward:0 attempts:396 totalReward:1990
+[13:46:24] info: itc[0] ПІСЛЯ МУТ. №599 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:24] info: itc[0] OP:0 time:77ms reward:0 attempts:397 totalReward:1990
+[13:46:24] info: itc[0] ПІСЛЯ МУТ. №600 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:24] info: itc[0] ILS: епізод 50: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:24] info: itc[0] OP:0 time:101ms reward:0 attempts:398 totalReward:1990
+[13:46:24] info: itc[0] ПІСЛЯ МУТ. №601 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:24] info: itc[0] OP:0 time:134ms reward:0 attempts:399 totalReward:1990
+[13:46:24] info: itc[0] ПІСЛЯ МУТ. №602 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:24] info: itc[0] OP:0 time:76ms reward:0 attempts:400 totalReward:1990
+[13:46:24] info: itc[0] ПІСЛЯ МУТ. №603 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:24] info: itc[0] OP:0 time:58ms reward:0 attempts:401 totalReward:1990
+[13:46:24] info: itc[0] ПІСЛЯ МУТ. №604 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:24] info: itc[0] OP:0 time:68ms reward:0 attempts:402 totalReward:1990
+[13:46:24] info: itc[0] ПІСЛЯ МУТ. №605 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:25] info: itc[0] OP:0 time:72ms reward:0 attempts:403 totalReward:1990
+[13:46:25] info: itc[0] ПІСЛЯ МУТ. №606 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:25] info: itc[0] OP:0 time:73ms reward:0 attempts:404 totalReward:1990
+[13:46:25] info: itc[0] ПІСЛЯ МУТ. №607 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:25] info: itc[0] OP:0 time:120ms reward:0 attempts:405 totalReward:1990
+[13:46:25] info: itc[0] ПІСЛЯ МУТ. №608 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:25] info: itc[0] OP:0 time:105ms reward:0 attempts:406 totalReward:1990
+[13:46:25] info: itc[0] ПІСЛЯ МУТ. №609 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:25] info: itc[0] OP:0 time:53ms reward:0 attempts:407 totalReward:1990
+[13:46:25] info: itc[0] ПІСЛЯ МУТ. №610 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:25] info: itc[0] OP:0 time:96ms reward:0 attempts:408 totalReward:1990
+[13:46:25] info: itc[0] ПІСЛЯ МУТ. №611 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:25] info: itc[0] OP:0 time:84ms reward:0 attempts:409 totalReward:1990
+[13:46:25] info: itc[0] ПІСЛЯ МУТ. №612 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:25] info: itc[0] ILS: епізод 51: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:25] info: itc[0] OP:0 time:146ms reward:0 attempts:410 totalReward:1990
+[13:46:25] info: itc[0] ПІСЛЯ МУТ. №613 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:25] info: itc[0] OP:0 time:78ms reward:0 attempts:411 totalReward:1990
+[13:46:25] info: itc[0] ПІСЛЯ МУТ. №614 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:25] info: itc[0] OP:0 time:92ms reward:0 attempts:412 totalReward:1990
+[13:46:25] info: itc[0] ПІСЛЯ МУТ. №615 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:25] info: itc[0] OP:0 time:53ms reward:0 attempts:413 totalReward:1990
+[13:46:25] info: itc[0] ПІСЛЯ МУТ. №616 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:26] info: itc[0] OP:0 time:86ms reward:0 attempts:414 totalReward:1990
+[13:46:26] info: itc[0] ПІСЛЯ МУТ. №617 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:26] info: itc[0] OP:0 time:82ms reward:0 attempts:415 totalReward:1990
+[13:46:26] info: itc[0] ПІСЛЯ МУТ. №618 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:26] info: itc[0] OP:0 time:86ms reward:0 attempts:416 totalReward:1990
+[13:46:26] info: itc[0] ПІСЛЯ МУТ. №619 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:26] info: itc[0] OP:0 time:80ms reward:0 attempts:417 totalReward:1990
+[13:46:26] info: itc[0] ПІСЛЯ МУТ. №620 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:26] info: itc[0] OP:0 time:108ms reward:0 attempts:418 totalReward:1990
+[13:46:26] info: itc[0] ПІСЛЯ МУТ. №621 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:26] info: itc[0] OP:0 time:93ms reward:0 attempts:419 totalReward:1990
+[13:46:26] info: itc[0] ПІСЛЯ МУТ. №622 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:26] info: itc[0] OP:0 time:90ms reward:0 attempts:420 totalReward:1990
+[13:46:26] info: itc[0] ПІСЛЯ МУТ. №623 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:26] info: itc[0] OP:0 time:47ms reward:0 attempts:421 totalReward:1990
+[13:46:26] info: itc[0] ПІСЛЯ МУТ. №624 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:26] info: itc[0] ILS: епізод 52: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:26] info: itc[0] OP:0 time:109ms reward:0 attempts:422 totalReward:1990
+[13:46:26] info: itc[0] ПІСЛЯ МУТ. №625 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:26] info: itc[0] OP:0 time:80ms reward:0 attempts:423 totalReward:1990
+[13:46:26] info: itc[0] ПІСЛЯ МУТ. №626 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:26] info: itc[0] OP:0 time:75ms reward:0 attempts:424 totalReward:1990
+[13:46:26] info: itc[0] ПІСЛЯ МУТ. №627 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:0 time:62ms reward:0 attempts:425 totalReward:1990
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №628 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:0 time:73ms reward:0 attempts:426 totalReward:1990
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №629 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:0 time:54ms reward:0 attempts:427 totalReward:1990
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №630 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:1 time:0ms reward:0 attempts:18 totalReward:0
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №631 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:0 time:67ms reward:0 attempts:428 totalReward:1990
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №632 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:2 time:38ms reward:0 attempts:18 totalReward:0
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №633 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:0 time:87ms reward:0 attempts:429 totalReward:1990
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №634 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:3 time:19ms reward:0 attempts:18 totalReward:0
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №635 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:0 time:83ms reward:0 attempts:430 totalReward:1990
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №636 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] ILS: епізод 53: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:27] info: itc[0] OP:4 time:0ms reward:0 attempts:18 totalReward:0
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №637 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:0 time:120ms reward:0 attempts:431 totalReward:1990
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №638 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:0 time:124ms reward:0 attempts:432 totalReward:1990
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №639 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:5 time:36ms reward:0 attempts:18 totalReward:0
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №640 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:0 time:126ms reward:0 attempts:433 totalReward:1990
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №641 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:27] info: itc[0] OP:6 time:80ms reward:0 attempts:18 totalReward:0
+[13:46:27] info: itc[0] ПІСЛЯ МУТ. №642 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:28] info: itc[0] OP:0 time:79ms reward:0 attempts:434 totalReward:1990
+[13:46:28] info: itc[0] ПІСЛЯ МУТ. №643 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:28] info: itc[0] OP:7 time:86ms reward:0 attempts:18 totalReward:0
+[13:46:28] info: itc[0] ПІСЛЯ МУТ. №644 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:28] info: itc[0] OP:0 time:100ms reward:0 attempts:435 totalReward:1990
+[13:46:28] info: itc[0] ПІСЛЯ МУТ. №645 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:28] info: itc[0] OP:8 time:30ms reward:0 attempts:18 totalReward:0
+[13:46:28] info: itc[0] ПІСЛЯ МУТ. №646 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:28] info: itc[0] OP:0 time:79ms reward:0 attempts:436 totalReward:1990
+[13:46:28] info: itc[0] ПІСЛЯ МУТ. №647 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:28] info: itc[0] OP:0 time:61ms reward:0 attempts:437 totalReward:1990
+[13:46:28] info: itc[0] ПІСЛЯ МУТ. №648 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:28] info: itc[0] ILS: епізод 54: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:28] info: itc[0] OP:9 time:23ms reward:0 attempts:18 totalReward:0
+[13:46:28] info: itc[0] ПІСЛЯ МУТ. №649 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:28] info: itc[0] OP:0 time:135ms reward:0 attempts:438 totalReward:1990
+[13:46:28] info: itc[0] ПІСЛЯ МУТ. №650 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:28] info: itc[0] OP:10 time:8ms reward:0 attempts:18 totalReward:0
+[13:46:28] info: itc[0] ПІСЛЯ МУТ. №651 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:28] info: itc[0] OP:0 time:38ms reward:0 attempts:439 totalReward:1990
+[13:46:28] info: itc[0] ПІСЛЯ МУТ. №652 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:28] info: itc[0] OP:11 time:77ms reward:0 attempts:18 totalReward:0
+[13:46:28] info: itc[0] ПІСЛЯ МУТ. №653 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:28] info: itc[0] OP:0 time:107ms reward:0 attempts:440 totalReward:1990
+[13:46:28] info: itc[0] ПІСЛЯ МУТ. №654 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:28] info: itc[0] OP:12 time:80ms reward:0 attempts:18 totalReward:0
+[13:46:28] info: itc[0] ПІСЛЯ МУТ. №655 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:29] info: itc[0] OP:0 time:110ms reward:0 attempts:441 totalReward:1990
+[13:46:29] info: itc[0] ПІСЛЯ МУТ. №656 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:29] info: itc[0] OP:0 time:99ms reward:0 attempts:442 totalReward:1990
+[13:46:29] info: itc[0] ПІСЛЯ МУТ. №657 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:29] info: itc[0] OP:0 time:91ms reward:0 attempts:443 totalReward:1990
+[13:46:29] info: itc[0] ПІСЛЯ МУТ. №658 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:29] info: itc[0] OP:0 time:94ms reward:0 attempts:444 totalReward:1990
+[13:46:29] info: itc[0] ПІСЛЯ МУТ. №659 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:29] info: itc[0] OP:0 time:83ms reward:0 attempts:445 totalReward:1990
+[13:46:29] info: itc[0] ПІСЛЯ МУТ. №660 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:29] info: itc[0] ILS: епізод 55: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:29] info: itc[0] OP:0 time:66ms reward:0 attempts:446 totalReward:1990
+[13:46:29] info: itc[0] ПІСЛЯ МУТ. №661 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:29] info: itc[0] OP:0 time:98ms reward:0 attempts:447 totalReward:1990
+[13:46:29] info: itc[0] ПІСЛЯ МУТ. №662 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:29] info: itc[0] OP:0 time:108ms reward:0 attempts:448 totalReward:1990
+[13:46:29] info: itc[0] ПІСЛЯ МУТ. №663 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:29] info: itc[0] OP:0 time:86ms reward:0 attempts:449 totalReward:1990
+[13:46:29] info: itc[0] ПІСЛЯ МУТ. №664 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:29] info: itc[0] OP:0 time:71ms reward:0 attempts:450 totalReward:1990
+[13:46:29] info: itc[0] ПІСЛЯ МУТ. №665 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:30] info: itc[0] OP:0 time:100ms reward:0 attempts:451 totalReward:1990
+[13:46:30] info: itc[0] ПІСЛЯ МУТ. №666 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:30] info: itc[0] OP:0 time:60ms reward:0 attempts:452 totalReward:1990
+[13:46:30] info: itc[0] ПІСЛЯ МУТ. №667 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:30] info: itc[0] OP:0 time:75ms reward:0 attempts:453 totalReward:1990
+[13:46:30] info: itc[0] ПІСЛЯ МУТ. №668 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:30] info: itc[0] OP:0 time:59ms reward:0 attempts:454 totalReward:1990
+[13:46:30] info: itc[0] ПІСЛЯ МУТ. №669 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:30] info: itc[0] OP:0 time:62ms reward:0 attempts:455 totalReward:1990
+[13:46:30] info: itc[0] ПІСЛЯ МУТ. №670 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:30] info: itc[0] OP:0 time:48ms reward:0 attempts:456 totalReward:1990
+[13:46:30] info: itc[0] ПІСЛЯ МУТ. №671 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:30] info: itc[0] OP:0 time:72ms reward:0 attempts:457 totalReward:1990
+[13:46:30] info: itc[0] ПІСЛЯ МУТ. №672 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:30] info: itc[0] ILS: епізод 56: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:30] info: itc[0] OP:0 time:105ms reward:0 attempts:458 totalReward:1990
+[13:46:30] info: itc[0] ПІСЛЯ МУТ. №673 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:30] info: itc[0] OP:0 time:128ms reward:0 attempts:459 totalReward:1990
+[13:46:30] info: itc[0] ПІСЛЯ МУТ. №674 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:30] info: itc[0] OP:0 time:106ms reward:0 attempts:460 totalReward:1990
+[13:46:30] info: itc[0] ПІСЛЯ МУТ. №675 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:30] info: itc[0] OP:0 time:134ms reward:0 attempts:461 totalReward:1990
+[13:46:30] info: itc[0] ПІСЛЯ МУТ. №676 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:31] info: itc[0] OP:0 time:100ms reward:0 attempts:462 totalReward:1990
+[13:46:31] info: itc[0] ПІСЛЯ МУТ. №677 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:31] info: itc[0] OP:0 time:84ms reward:0 attempts:463 totalReward:1990
+[13:46:31] info: itc[0] ПІСЛЯ МУТ. №678 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:31] info: itc[0] OP:0 time:96ms reward:0 attempts:464 totalReward:1990
+[13:46:31] info: itc[0] ПІСЛЯ МУТ. №679 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:31] info: itc[0] OP:0 time:94ms reward:0 attempts:465 totalReward:1990
+[13:46:31] info: itc[0] ПІСЛЯ МУТ. №680 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:31] info: itc[0] OP:0 time:83ms reward:0 attempts:466 totalReward:1990
+[13:46:31] info: itc[0] ПІСЛЯ МУТ. №681 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:31] info: itc[0] OP:0 time:80ms reward:0 attempts:467 totalReward:1990
+[13:46:31] info: itc[0] ПІСЛЯ МУТ. №682 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:31] info: itc[0] OP:0 time:64ms reward:0 attempts:468 totalReward:1990
+[13:46:31] info: itc[0] ПІСЛЯ МУТ. №683 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:31] info: itc[0] OP:0 time:91ms reward:0 attempts:469 totalReward:1990
+[13:46:31] info: itc[0] ПІСЛЯ МУТ. №684 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:31] info: itc[0] ILS: епізод 57: прийнятного збурення не знайдено (поріг 1000) — пошук триває
+[13:46:31] info: itc[0] OP:0 time:107ms reward:0 attempts:470 totalReward:1990
+[13:46:31] info: itc[0] ПІСЛЯ МУТ. №685 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:31] info: itc[0] OP:0 time:76ms reward:0 attempts:471 totalReward:1990
+[13:46:31] info: itc[0] ПІСЛЯ МУТ. №686 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:32] info: itc[0] OP:0 time:92ms reward:0 attempts:472 totalReward:1990
+[13:46:32] info: itc[0] ПІСЛЯ МУТ. №687 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:32] info: itc[0] OP:0 time:48ms reward:0 attempts:473 totalReward:1990
+[13:46:32] info: itc[0] ПІСЛЯ МУТ. №688 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:32] info: itc[0] OP:0 time:107ms reward:0 attempts:474 totalReward:1990
+[13:46:32] info: itc[0] ПІСЛЯ МУТ. №689 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:32] info: itc[0] OP:1 time:1ms reward:0 attempts:19 totalReward:0
+[13:46:32] info: itc[0] ПІСЛЯ МУТ. №690 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:32] info: itc[0] OP:0 time:41ms reward:0 attempts:475 totalReward:1990
+[13:46:32] info: itc[0] ПІСЛЯ МУТ. №691 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:32] info: itc[0] OP:0 time:67ms reward:0 attempts:476 totalReward:1990
+[13:46:32] info: itc[0] ПІСЛЯ МУТ. №692 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:32] info: itc[0] OP:2 time:9ms reward:0 attempts:19 totalReward:0
+[13:46:32] info: itc[0] ПІСЛЯ МУТ. №693 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:32] info: itc[0] OP:0 time:85ms reward:0 attempts:477 totalReward:1990
+[13:46:32] info: itc[0] ПІСЛЯ МУТ. №694 МАЄМО: 154430 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[13:46:32] info: itc[0] FINISH-DIAG: bestEstimate=154430 base=152440 complete=True assigned=7485/7485 ilsActive=False
+[13:46:32] info: itc[0] ДО АЛГОРИМУ: 152440 ПІСЛЯ АЛГОРИТМУ 154430
+[13:46:32] info: itc[0] МИ ЗРОБИЛИ КРАЩЕ НА 1990, АБО У: 1.0130543164523746 РАЗ
+[13:46:32] info: itc[0] PROFILING ms: estimate=45727 forwardCheck=18 validate=310 unassign=833 (dicts=781 cls=7 mir=5 n=419027) pattern=447 clone=2745 (root=0 groups=42 trackers=805 domains=0 maps=346 deltas=0 indexes=941 idxrb=0 rbCalls=4947529) | flat: diffChecks=0 diffMismatch=0 verifyRuns=0 verifyDrifts=0 pre: skip=0 tBusy=0 gBusy=0 shadowOk=0 shadowFail=0 staleRebuilds=0 idxRebuilds=0
+[13:46:32] info: itc[0] CHEAP-PROFILING: estimates=31109 scriptCalls=1069749 fullRuns=32999 | ms: build=965 cloneFor=607 processDirty=9186 (consume=59 recompute=9125 script=7987) verify=5708 total=29856
+[13:46:32] info: itc[0] БУЛО: 152440
+[13:46:32] info: itc[0] СТАЛО: 154430
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.PaperA/evidence/results/acatime/ab-paired-60s/inst1-2025-2026-sem1/run-plain-s5/run-genetic-20261204-114632.json
+results=1 bestEst=154430 runTime=62.0s
+STATS algo=genetic best=154430 results=1 secs=62

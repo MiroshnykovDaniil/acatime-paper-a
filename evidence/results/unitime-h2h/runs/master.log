@@ -1,0 +1,96 @@
+H2H-START Thu Dec  3 21:19:34 EET 2026 seeds=1 2 3 tseed_fal17=600 tseed_spr18=420
+[ours tg-fal17 s1] already done, skip
+[ours tg-fal17 s2] start 21:19:34
+ours rc=0 wall=66s ds=tg-fal17 seed=2
+[ours tg-fal17 s2] done 21:20:40
+[ours tg-fal17 s3] start 21:20:40
+ours rc=0 wall=65s ds=tg-fal17 seed=3
+[ours tg-fal17 s3] done 21:21:45
+[ours tg-spr18 s1] start 21:21:45
+ours rc=0 wall=65s ds=tg-spr18 seed=1
+[ours tg-spr18 s1] done 21:22:50
+[ours tg-spr18 s2] start 21:22:50
+ours rc=0 wall=64s ds=tg-spr18 seed=2
+[ours tg-spr18 s2] done 21:23:55
+[ours tg-spr18 s3] start 21:23:55
+ours rc=0 wall=64s ds=tg-spr18 seed=3
+[ours tg-spr18 s3] done 21:24:59
+[ours tg-fal17-cold s1] start 21:24:59
+ours rc=0 wall=65s ds=tg-fal17-cold seed=1
+[ours tg-fal17-cold s1] done 21:26:04
+[ours tg-fal17-cold s2] start 21:26:04
+ours rc=0 wall=65s ds=tg-fal17-cold seed=2
+[ours tg-fal17-cold s2] done 21:27:10
+[ours tg-fal17-cold s3] start 21:27:10
+ours rc=0 wall=65s ds=tg-fal17-cold seed=3
+[ours tg-fal17-cold s3] done 21:28:15
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17/ours/run-ga_lns_roompolish-s1/run-genetic-20261203-191835-ro-sol.json
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17/ours/run-ga_lns_roompolish-s2/run-genetic-20261203-192040-ro-sol.json
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17/ours/run-ga_lns_roompolish-s3/run-genetic-20261203-192145-ro-sol.json
+run-ga_lns_roompolish-s1: direct feas=True total=6336 | +roomopt feas=True total=6336 conf=0
+run-ga_lns_roompolish-s2: direct feas=True total=6598 | +roomopt feas=True total=6598 conf=0
+run-ga_lns_roompolish-s3: direct feas=True total=6694 | +roomopt feas=True total=6694 conf=0
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/out/ours-tg-fal17.jsonl
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-spr18/ours/run-ga_lns_roompolish-s1/run-genetic-20261203-192250-ro-sol.json
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-spr18/ours/run-ga_lns_roompolish-s2/run-genetic-20261203-192354-ro-sol.json
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-spr18/ours/run-ga_lns_roompolish-s3/run-genetic-20261203-192459-ro-sol.json
+run-ga_lns_roompolish-s1: direct feas=True total=34202 | +roomopt feas=True total=18852 conf=0
+run-ga_lns_roompolish-s2: direct feas=True total=34532 | +roomopt feas=True total=21332 conf=0
+run-ga_lns_roompolish-s3: direct feas=True total=32812 | +roomopt feas=True total=20442 conf=0
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/out/ours-tg-spr18.jsonl
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17-cold/ours/run-ga_lns_roompolish-s1/run-genetic-20261203-192604-ro-sol.json
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17-cold/ours/run-ga_lns_roompolish-s2/run-genetic-20261203-192709-ro-sol.json
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17-cold/ours/run-ga_lns_roompolish-s3/run-genetic-20261203-192815-ro-sol.json
+run-ga_lns_roompolish-s1: direct feas=True total=6040 | +roomopt feas=True total=6040 conf=0
+run-ga_lns_roompolish-s2: direct feas=True total=6466 | +roomopt feas=True total=6466 conf=0
+run-ga_lns_roompolish-s3: direct feas=True total=5726 | +roomopt feas=True total=5726 conf=0
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/out/ours-tg-fal17-cold.jsonl
+[unitime tg-fal17 t60 s1] start 21:28:20
+rc=0 wall=90s out=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17/unitime-t60-s1/out/261203_212820/
+{"name": "unitime-t60-s1", "feasible": false, "hard_violations": 0, "cost_total": 7445, "cost_time": 2036, "cost_room": 213, "cost_dist": 158, "unitime_unmatched": 1, "wall_s": null}
+[unitime tg-fal17 t60 s1] scored 21:29:51
+[unitime tg-fal17 t60 s2] start 21:29:51
+rc=0 wall=90s out=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17/unitime-t60-s2/out/261203_212951/
+{"name": "unitime-t60-s2", "feasible": true, "hard_violations": 0, "cost_total": 7925, "cost_time": 2336, "cost_room": 273, "cost_dist": 149, "unitime_unmatched": 0, "wall_s": null}
+[unitime tg-fal17 t60 s2] scored 21:31:21
+[unitime tg-fal17 t60 s3] start 21:31:21
+rc=0 wall=90s out=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17/unitime-t60-s3/out/261203_213121/
+{"name": "unitime-t60-s3", "feasible": true, "hard_violations": 0, "cost_total": 8460, "cost_time": 2672, "cost_room": 276, "cost_dist": 142, "unitime_unmatched": 0, "wall_s": null}
+[unitime tg-fal17 t60 s3] scored 21:32:51
+[unitime tg-fal17 t660 s1] start 21:32:51
+rc=0 wall=690s out=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17/unitime-t660-s1/out/261203_213252/
+{"name": "unitime-t660-s1", "feasible": true, "hard_violations": 0, "cost_total": 6767, "cost_time": 2328, "cost_room": 131, "cost_dist": 99, "unitime_unmatched": 0, "wall_s": null}
+[unitime tg-fal17 t660 s1] scored 21:44:22
+[unitime tg-fal17 t660 s2] start 21:44:22
+rc=0 wall=690s out=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17/unitime-t660-s2/out/261203_214422/
+{"name": "unitime-t660-s2", "feasible": true, "hard_violations": 0, "cost_total": 6980, "cost_time": 2368, "cost_room": 124, "cost_dist": 106, "unitime_unmatched": 0, "wall_s": null}
+[unitime tg-fal17 t660 s2] scored 21:55:53
+[unitime tg-fal17 t660 s3] start 21:55:53
+rc=0 wall=690s out=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17/unitime-t660-s3/out/261203_215553/
+{"name": "unitime-t660-s3", "feasible": true, "hard_violations": 0, "cost_total": 6951, "cost_time": 2416, "cost_room": 619, "cost_dist": 75, "unitime_unmatched": 0, "wall_s": null}
+[unitime tg-fal17 t660 s3] scored 22:07:24
+[unitime tg-spr18 t60 s1] start 22:07:24
+rc=0 wall=68s out=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-spr18/unitime-t60-s1/out/261203_220724/
+{"name": "unitime-t60-s1", "feasible": true, "hard_violations": 0, "cost_total": 33564, "cost_time": 882, "cost_room": 920, "cost_dist": 1544, "unitime_unmatched": 0, "wall_s": null}
+[unitime tg-spr18 t60 s1] scored 22:08:32
+[unitime tg-spr18 t60 s2] start 22:08:32
+rc=0 wall=68s out=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-spr18/unitime-t60-s2/out/261203_220833/
+{"name": "unitime-t60-s2", "feasible": true, "hard_violations": 0, "cost_total": 30532, "cost_time": 526, "cost_room": 800, "cost_dist": 1434, "unitime_unmatched": 0, "wall_s": null}
+[unitime tg-spr18 t60 s2] scored 22:09:41
+[unitime tg-spr18 t60 s3] start 22:09:41
+rc=0 wall=67s out=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-spr18/unitime-t60-s3/out/261203_220941/
+{"name": "unitime-t60-s3", "feasible": true, "hard_violations": 0, "cost_total": 30314, "cost_time": 622, "cost_room": 310, "cost_dist": 1438, "unitime_unmatched": 0, "wall_s": null}
+[unitime tg-spr18 t60 s3] scored 22:10:49
+[unitime tg-spr18 t480 s1] start 22:10:49
+rc=0 wall=488s out=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-spr18/unitime-t480-s1/out/261203_221049/
+{"name": "unitime-t480-s1", "feasible": true, "hard_violations": 0, "cost_total": 32768, "cost_time": 1944, "cost_room": 5060, "cost_dist": 1191, "unitime_unmatched": 0, "wall_s": null}
+[unitime tg-spr18 t480 s1] scored 22:18:57
+[unitime tg-spr18 t480 s2] start 22:18:57
+rc=0 wall=488s out=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-spr18/unitime-t480-s2/out/261203_221857/
+{"name": "unitime-t480-s2", "feasible": true, "hard_violations": 0, "cost_total": 28094, "cost_time": 1178, "cost_room": 3538, "cost_dist": 1110, "unitime_unmatched": 0, "wall_s": null}
+[unitime tg-spr18 t480 s2] scored 22:27:06
+[unitime tg-spr18 t480 s3] start 22:27:06
+rc=0 wall=489s out=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-spr18/unitime-t480-s3/out/261203_222706/
+{"name": "unitime-t480-s3", "feasible": true, "hard_violations": 0, "cost_total": 29134, "cost_time": 562, "cost_room": 290, "cost_dist": 1386, "unitime_unmatched": 0, "wall_s": null}
+[unitime tg-spr18 t480 s3] scored 22:35:15
+H2H-ALL-DONE Thu Dec  3 22:35:15 EET 2026

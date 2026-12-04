@@ -1,0 +1,47 @@
+running 36 cells (6 instances x 6 configs x 1)
+[1/36] tg-spr18           itc4             r0 score=982012 secs=62.124433 err=None
+[2/36] tg-spr18           series-classic   r0 score=979872 secs=62.3199216 err=None
+[3/36] tg-spr18           series-default   r0 score=979872 secs=62.4381661 err=None
+[4/36] tg-spr18           itc3             r0 score=981732 secs=62.7209206 err=None
+[5/36] tg-spr18           itc3-ils         r0 score=981844 secs=60.9583072 err=None
+[6/36] tg-spr18           series-ils       r0 score=979872 secs=60.97172 err=None
+[7/36] tg-fal17           series-default   r0 score=992636 secs=60.7016793 err=None
+[8/36] tg-fal17           series-classic   r0 score=992636 secs=60.6699521 err=None
+[9/36] tg-fal17           itc3             r0 score=993040 secs=60.7263986 err=None
+[10/36] tg-fal17           itc4             r0 score=992948 secs=60.6855693 err=None
+[11/36] tg-fal17           itc3-ils         r0 score=992732 secs=60.7112721 err=None
+[12/36] tg-fal17           series-ils       r0 score=992636 secs=60.7424825 err=None
+[13/36] lums-fal17         series-default   r0 score=999830 secs=88.487184 err=None
+[14/36] lums-fal17         series-classic   r0 score=999830 secs=87.8288774 err=None
+[15/36] lums-fal17         itc4             r0 score=999830 secs=87.0816486 err=None
+[16/36] lums-fal17         itc3             r0 score=999830 secs=88.033917 err=None
+[17/36] lums-fal17         series-ils       r0 score=999830 secs=84.8534845 err=None
+[18/36] lums-spr18         series-default   r0 score=999930 secs=84.9859857 err=None
+[19/36] lums-fal17         itc3-ils         r0 score=999830 secs=85.585419 err=None
+[20/36] lums-spr18         series-classic   r0 score=999930 secs=85.4489592 err=None
+[21/36] lums-spr18         itc3             r0 score=999930 secs=84.8177947 err=None
+[22/36] lums-spr18         itc4             r0 score=999930 secs=84.7682421 err=None
+[23/36] lums-spr18         series-ils       r0 score=999930 secs=84.7196604 err=None
+[24/36] lums-spr18         itc3-ils         r0 score=999930 secs=85.4610667 err=None
+[25/36] iku-fal17          itc4             r0 score=None secs=128.6694222 err=None
+[26/36] iku-fal17          series-classic   r0 score=None secs=129.0337313 err=None
+[27/36] iku-fal17          series-default   r0 score=None secs=145.2177312 err=None
+[28/36] iku-fal17          itc3             r0 score=None secs=148.1735937 err=None
+[29/36] production-faculty series-default   r0 score=152440 secs=62.330608 err=None
+[30/36] production-faculty series-classic   r0 score=156050 secs=62.8172468 err=None
+[31/36] iku-fal17          itc3-ils         r0 score=None secs=124.6276397 err=None
+[32/36] iku-fal17          series-ils       r0 score=None secs=124.879922 err=None
+[33/36] production-faculty itc3             r0 score=155980 secs=62.2519651 err=None
+[34/36] production-faculty itc4             r0 score=158860 secs=62.160938 err=None
+[35/36] production-faculty itc3-ils         r0 score=175940 secs=62.3504417 err=None
+[36/36] production-faculty series-ils       r0 score=152490 secs=62.4497017 err=None
+
+wrote experiments/learned-search/data/portfolio-bench-pilot.json
+
+best config per instance:
+  iku-fal17          no valid runs
+  lums-fal17         itc3             score=999830
+  lums-spr18         itc3             score=999930
+  production-faculty itc3-ils         score=175940
+  tg-fal17           itc3             score=993040
+  tg-spr18           itc4             score=982012

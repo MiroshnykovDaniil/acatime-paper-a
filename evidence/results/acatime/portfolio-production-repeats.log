@@ -1,0 +1,15 @@
+running 9 cells (1 instances x 3 configs x 3)
+[1/9] production-faculty series-default   r1 score=152440 secs=61.9803986 err=None
+[2/9] production-faculty series-default   r0 score=152440 secs=61.9906655 err=None
+[3/9] production-faculty itc4             r0 score=192570 secs=62.0320025 err=None
+[4/9] production-faculty series-default   r2 score=152440 secs=62.1046376 err=None
+[5/9] production-faculty itc4             r2 score=167020 secs=62.1157764 err=None
+[6/9] production-faculty itc3-ils         r0 score=177000 secs=62.1083551 err=None
+[7/9] production-faculty itc3-ils         r1 score=159510 secs=62.0965421 err=None
+[8/9] production-faculty itc4             r1 score=163300 secs=62.2568879 err=None
+[9/9] production-faculty itc3-ils         r2 score=156370 secs=61.9769845 err=None
+
+wrote experiments/learned-search/data/portfolio-production-repeats.json
+
+best config per instance:
+  production-faculty itc4             score=192570

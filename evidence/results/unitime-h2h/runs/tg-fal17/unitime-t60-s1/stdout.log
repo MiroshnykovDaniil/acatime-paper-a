@@ -1,0 +1,875 @@
+Output folder: /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17/unitime-t60-s1/out/261203_212820
+INFO  util.Progress: [Solving problem ...]
+
+Initializing solver         : INFO  solver.Solver: Using org.cpsolver.ifs.termination.MPPTerminationCondition
+INFO  solver.Solver: Using org.cpsolver.coursett.heuristics.TimetableComparator
+INFO  solver.Solver: Using org.cpsolver.ifs.algorithms.SimpleSearch
+INFO  heuristics.StandardNeighbourSelection: Using org.cpsolver.coursett.heuristics.PlacementSelection
+INFO  heuristics.StandardNeighbourSelection: Using org.cpsolver.coursett.heuristics.LectureSelection
+INFO  heuristics.StandardNeighbourSelection: Using org.cpsolver.coursett.heuristics.PlacementSelection
+INFO  heuristics.StandardNeighbourSelection: Using org.cpsolver.coursett.heuristics.LectureSelection
+INFO  solver.Solver: Using org.cpsolver.coursett.heuristics.UniversalPerturbationsCounter
+INFO  solver.Solver: Using org.cpsolver.ifs.extension.ConflictStatistics
+INFO  util.JProf: Using wall time.
+INFO  solver.Solver: Initial solution:[
+    Assigned variables: 0.00% (0/711)
+    Distribution preferences: 100.00% (0.00)
+    Iteration: 0
+    Memory usage: 115.15M
+    Overall solution value: 0.00
+    Room preferences: 100.00% (0)
+    Same subpart balancing penalty: 0.00
+    Student conflicts: 0 [committed:0, distance:0, hard:0]
+    Time: 0.00 min
+    Time preferences: 100.00% (0.00)
+    Too big rooms: 0.00% (0)
+    Useless half-hours: 0.00% (0 + 0)
+  ]
+INFO  coursett.Test: **BEST[0]** V:0/711, T:0.00
+
+Searching for initial soluti: INFO  util.Progress: [Solver] Construction...
+INFO  coursett.Test: **BEST[1]** V:1/711, T:0.00
+INFO  coursett.Test: **BEST[2]** V:2/711, T:0.00
+INFO  coursett.Test: **BEST[3]** V:3/711, T:0.00
+INFO  coursett.Test: **BEST[4]** V:4/711, T:0.00
+INFO  coursett.Test: **BEST[5]** V:5/711, T:0.00
+INFO  coursett.Test: **BEST[6]** V:6/711, T:0.00
+INFO  coursett.Test: **BEST[7]** V:7/711, T:0.00
+INFO  coursett.Test: **BEST[8]** V:8/711, T:0.00
+INFO  coursett.Test: **BEST[9]** V:9/711, T:0.00
+INFO  coursett.Test: **BEST[10]** V:10/711, T:0.00
+INFO  coursett.Test: **BEST[11]** V:11/711, T:0.00
+INFO  coursett.Test: **BEST[12]** V:12/711, T:0.00
+INFO  coursett.Test: **BEST[13]** V:13/711, T:0.00
+INFO  coursett.Test: **BEST[14]** V:14/711, T:0.00
+INFO  coursett.Test: **BEST[15]** V:15/711, T:0.00
+.INFO  coursett.Test: **BEST[16]** V:16/711, T:0.00
+INFO  coursett.Test: **BEST[17]** V:17/711, T:0.00
+INFO  coursett.Test: **BEST[18]** V:18/711, T:0.00
+INFO  coursett.Test: **BEST[19]** V:19/711, T:0.00
+INFO  coursett.Test: **BEST[20]** V:20/711, T:0.00
+INFO  coursett.Test: **BEST[21]** V:21/711, T:0.00
+INFO  coursett.Test: **BEST[22]** V:22/711, T:0.00
+INFO  coursett.Test: **BEST[23]** V:23/711, T:0.00
+INFO  coursett.Test: **BEST[24]** V:24/711, T:0.00
+INFO  coursett.Test: **BEST[25]** V:25/711, T:0.00
+INFO  coursett.Test: **BEST[26]** V:26/711, T:0.00
+INFO  coursett.Test: **BEST[27]** V:27/711, T:0.00
+INFO  coursett.Test: **BEST[28]** V:28/711, T:0.00
+INFO  coursett.Test: **BEST[29]** V:29/711, T:0.00
+INFO  coursett.Test: **BEST[30]** V:30/711, T:0.00
+.INFO  coursett.Test: **BEST[31]** V:31/711, T:0.00
+INFO  coursett.Test: **BEST[32]** V:32/711, T:0.00
+INFO  coursett.Test: **BEST[33]** V:33/711, T:0.00
+INFO  coursett.Test: **BEST[34]** V:34/711, T:0.00
+INFO  coursett.Test: **BEST[35]** V:35/711, T:0.00
+INFO  coursett.Test: **BEST[36]** V:36/711, T:0.00
+INFO  coursett.Test: **BEST[37]** V:37/711, T:0.00
+INFO  coursett.Test: **BEST[38]** V:38/711, T:0.00
+INFO  coursett.Test: **BEST[39]** V:39/711, T:0.00
+INFO  coursett.Test: **BEST[40]** V:40/711, T:0.00
+INFO  coursett.Test: **BEST[41]** V:41/711, T:0.00
+INFO  coursett.Test: **BEST[42]** V:42/711, T:0.00
+INFO  coursett.Test: **BEST[43]** V:43/711, T:0.00
+INFO  coursett.Test: **BEST[44]** V:44/711, T:0.00
+INFO  coursett.Test: **BEST[45]** V:45/711, T:0.00
+.INFO  coursett.Test: **BEST[46]** V:46/711, T:0.00
+INFO  coursett.Test: **BEST[47]** V:47/711, T:0.00
+INFO  coursett.Test: **BEST[48]** V:48/711, T:0.00
+INFO  coursett.Test: **BEST[49]** V:49/711, T:0.00
+INFO  coursett.Test: **BEST[50]** V:50/711, T:0.00
+INFO  coursett.Test: **BEST[51]** V:51/711, T:0.00
+INFO  coursett.Test: **BEST[52]** V:52/711, T:0.00
+INFO  coursett.Test: **BEST[53]** V:53/711, T:0.00
+INFO  coursett.Test: **BEST[54]** V:54/711, T:0.00
+INFO  coursett.Test: **BEST[55]** V:55/711, T:0.00
+INFO  coursett.Test: **BEST[56]** V:56/711, T:0.00
+INFO  coursett.Test: **BEST[57]** V:57/711, T:0.00
+INFO  coursett.Test: **BEST[58]** V:58/711, T:0.00
+INFO  coursett.Test: **BEST[59]** V:59/711, T:0.00
+INFO  coursett.Test: **BEST[60]** V:60/711, T:0.00
+.INFO  coursett.Test: **BEST[61]** V:61/711, T:0.00
+INFO  coursett.Test: **BEST[62]** V:62/711, T:0.00
+INFO  coursett.Test: **BEST[63]** V:63/711, T:0.00
+INFO  coursett.Test: **BEST[64]** V:64/711, T:0.00
+INFO  coursett.Test: **BEST[65]** V:65/711, T:0.00
+INFO  coursett.Test: **BEST[66]** V:66/711, T:0.00
+INFO  coursett.Test: **BEST[67]** V:67/711, T:0.00
+INFO  coursett.Test: **BEST[68]** V:68/711, T:0.00
+INFO  coursett.Test: **BEST[69]** V:69/711, T:0.00
+INFO  coursett.Test: **BEST[70]** V:70/711, T:0.00
+INFO  coursett.Test: **BEST[71]** V:71/711, T:0.00
+INFO  coursett.Test: **BEST[72]** V:72/711, T:0.00
+INFO  coursett.Test: **BEST[73]** V:73/711, T:0.00
+INFO  coursett.Test: **BEST[74]** V:74/711, T:0.00
+INFO  coursett.Test: **BEST[75]** V:75/711, T:0.00
+.INFO  coursett.Test: **BEST[76]** V:76/711, T:0.00
+INFO  coursett.Test: **BEST[77]** V:77/711, T:0.00
+INFO  coursett.Test: **BEST[78]** V:78/711, T:0.00
+INFO  coursett.Test: **BEST[79]** V:79/711, T:0.00
+INFO  coursett.Test: **BEST[80]** V:80/711, T:0.00
+INFO  coursett.Test: **BEST[81]** V:81/711, T:0.00
+INFO  coursett.Test: **BEST[82]** V:82/711, T:0.00
+INFO  coursett.Test: **BEST[83]** V:83/711, T:0.00
+INFO  coursett.Test: **BEST[84]** V:84/711, T:0.00
+INFO  coursett.Test: **BEST[85]** V:85/711, T:0.00
+INFO  coursett.Test: **BEST[86]** V:86/711, T:0.00
+INFO  coursett.Test: **BEST[87]** V:87/711, T:0.00
+INFO  coursett.Test: **BEST[88]** V:88/711, T:0.00
+INFO  coursett.Test: **BEST[89]** V:89/711, T:0.00
+.INFO  coursett.Test: **BEST[90]** V:90/711, T:0.00
+INFO  coursett.Test: **BEST[91]** V:91/711, T:0.00
+INFO  coursett.Test: **BEST[92]** V:92/711, T:0.00
+INFO  coursett.Test: **BEST[93]** V:93/711, T:0.00
+INFO  coursett.Test: **BEST[94]** V:94/711, T:0.00
+INFO  coursett.Test: **BEST[95]** V:95/711, T:0.00
+INFO  coursett.Test: **BEST[96]** V:96/711, T:0.00
+INFO  coursett.Test: **BEST[97]** V:97/711, T:0.00
+INFO  coursett.Test: **BEST[98]** V:98/711, T:0.00
+INFO  coursett.Test: **BEST[99]** V:99/711, T:0.00
+INFO  coursett.Test: **BEST[100]** V:100/711, T:0.00
+INFO  coursett.Test: **BEST[101]** V:101/711, T:0.00
+INFO  coursett.Test: **BEST[102]** V:102/711, T:0.00
+INFO  coursett.Test: **BEST[103]** V:103/711, T:0.00
+INFO  coursett.Test: **BEST[104]** V:104/711, T:0.00
+.INFO  coursett.Test: **BEST[105]** V:105/711, T:0.00
+INFO  coursett.Test: **BEST[106]** V:106/711, T:0.00
+INFO  coursett.Test: **BEST[107]** V:107/711, T:0.00
+INFO  coursett.Test: **BEST[108]** V:108/711, T:0.00
+INFO  coursett.Test: **BEST[109]** V:109/711, T:0.00
+INFO  coursett.Test: **BEST[110]** V:110/711, T:0.00
+INFO  coursett.Test: **BEST[111]** V:111/711, T:0.00
+INFO  coursett.Test: **BEST[112]** V:112/711, T:0.00
+INFO  coursett.Test: **BEST[113]** V:113/711, T:0.00
+INFO  coursett.Test: **BEST[114]** V:114/711, T:0.00
+INFO  coursett.Test: **BEST[115]** V:115/711, T:0.00
+INFO  coursett.Test: **BEST[116]** V:116/711, T:0.00
+INFO  coursett.Test: **BEST[117]** V:117/711, T:0.00
+INFO  coursett.Test: **BEST[118]** V:118/711, T:0.00
+INFO  coursett.Test: **BEST[119]** V:119/711, T:0.00
+.INFO  coursett.Test: **BEST[120]** V:120/711, T:0.00
+INFO  coursett.Test: **BEST[121]** V:121/711, T:0.00
+INFO  coursett.Test: **BEST[122]** V:122/711, T:0.00
+INFO  coursett.Test: **BEST[123]** V:123/711, T:0.00
+INFO  coursett.Test: **BEST[124]** V:124/711, T:0.00
+INFO  coursett.Test: **BEST[125]** V:125/711, T:0.00
+INFO  coursett.Test: **BEST[126]** V:126/711, T:0.00
+INFO  coursett.Test: **BEST[127]** V:127/711, T:0.00
+INFO  coursett.Test: **BEST[128]** V:128/711, T:0.00
+INFO  coursett.Test: **BEST[129]** V:129/711, T:0.00
+INFO  coursett.Test: **BEST[130]** V:130/711, T:0.00
+INFO  coursett.Test: **BEST[131]** V:131/711, T:0.00
+INFO  coursett.Test: **BEST[132]** V:132/711, T:0.00
+INFO  coursett.Test: **BEST[133]** V:133/711, T:0.00
+INFO  coursett.Test: **BEST[134]** V:134/711, T:0.00
+.INFO  coursett.Test: **BEST[135]** V:135/711, T:0.00
+INFO  coursett.Test: **BEST[136]** V:136/711, T:0.00
+INFO  coursett.Test: **BEST[137]** V:137/711, T:0.00
+INFO  coursett.Test: **BEST[138]** V:138/711, T:0.00
+INFO  coursett.Test: **BEST[139]** V:139/711, T:0.00
+INFO  coursett.Test: **BEST[140]** V:140/711, T:0.00
+INFO  coursett.Test: **BEST[141]** V:141/711, T:0.00
+INFO  coursett.Test: **BEST[142]** V:142/711, T:0.00
+INFO  coursett.Test: **BEST[143]** V:143/711, T:0.00
+INFO  coursett.Test: **BEST[144]** V:144/711, T:0.00
+INFO  coursett.Test: **BEST[145]** V:145/711, T:32.00, TP:16 (99.74%)
+INFO  coursett.Test: **BEST[146]** V:146/711, T:32.00, TP:16 (99.74%)
+INFO  coursett.Test: **BEST[147]** V:147/711, T:32.00, TP:16 (99.74%)
+INFO  coursett.Test: **BEST[148]** V:148/711, T:32.00, TP:16 (99.74%)
+INFO  coursett.Test: **BEST[149]** V:149/711, T:32.00, TP:16 (99.74%)
+.INFO  coursett.Test: **BEST[150]** V:150/711, T:32.00, TP:16 (99.74%)
+INFO  coursett.Test: **BEST[151]** V:151/711, T:32.00, TP:16 (99.74%)
+INFO  coursett.Test: **BEST[152]** V:152/711, T:160.00, TP:80 (98.7%)
+INFO  coursett.Test: **BEST[153]** V:153/711, T:160.00, TP:80 (98.7%)
+INFO  coursett.Test: **BEST[154]** V:154/711, T:160.00, TP:80 (98.7%)
+INFO  coursett.Test: **BEST[155]** V:155/711, T:160.00, TP:80 (98.7%)
+INFO  coursett.Test: **BEST[156]** V:156/711, T:160.00, TP:80 (98.7%)
+INFO  coursett.Test: **BEST[157]** V:157/711, T:224.00, TP:112 (98.18%)
+INFO  coursett.Test: **BEST[158]** V:158/711, T:224.00, TP:112 (98.18%)
+INFO  coursett.Test: **BEST[159]** V:159/711, T:224.00, TP:112 (98.18%)
+INFO  coursett.Test: **BEST[160]** V:160/711, T:304.00, DP:4 (99.99%), TP:112 (98.18%)
+INFO  coursett.Test: **BEST[161]** V:161/711, T:304.00, DP:4 (99.99%), TP:112 (98.18%)
+INFO  coursett.Test: **BEST[162]** V:162/711, T:304.00, DP:4 (99.99%), TP:112 (98.18%)
+INFO  coursett.Test: **BEST[163]** V:163/711, T:304.00, DP:4 (99.99%), TP:112 (98.18%)
+.INFO  coursett.Test: **BEST[164]** V:164/711, T:304.00, DP:4 (99.99%), TP:112 (98.18%)
+INFO  coursett.Test: **BEST[165]** V:165/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[166]** V:166/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[167]** V:167/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[168]** V:168/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[169]** V:169/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[170]** V:170/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[171]** V:171/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[172]** V:172/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[173]** V:173/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[174]** V:174/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[175]** V:175/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[176]** V:176/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[177]** V:177/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[178]** V:178/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+.INFO  coursett.Test: **BEST[179]** V:179/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[180]** V:180/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[181]** V:181/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[182]** V:182/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[183]** V:183/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[184]** V:184/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[185]** V:185/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[186]** V:186/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[187]** V:187/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[188]** V:188/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[189]** V:189/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[190]** V:190/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[191]** V:191/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[193]** V:192/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[194]** V:193/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+.INFO  coursett.Test: **BEST[195]** V:194/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[196]** V:195/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[197]** V:196/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[198]** V:197/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[199]** V:198/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[200]** V:199/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[201]** V:200/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[202]** V:201/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[203]** V:202/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[204]** V:203/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[205]** V:204/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[206]** V:205/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[207]** V:206/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[208]** V:207/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[209]** V:208/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+.INFO  coursett.Test: **BEST[210]** V:209/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[211]** V:210/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[212]** V:211/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[213]** V:212/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[214]** V:213/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[215]** V:214/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[216]** V:215/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[217]** V:216/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[218]** V:217/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[219]** V:218/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[220]** V:219/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[221]** V:220/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[222]** V:221/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[223]** V:222/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[224]** V:223/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+.INFO  coursett.Test: **BEST[225]** V:224/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[226]** V:225/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[227]** V:226/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[228]** V:227/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[229]** V:228/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[230]** V:229/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[231]** V:230/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[232]** V:231/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[233]** V:232/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[234]** V:233/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[235]** V:234/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[237]** V:235/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[238]** V:236/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[239]** V:237/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+.INFO  coursett.Test: **BEST[240]** V:238/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[241]** V:239/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[242]** V:240/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[243]** V:241/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[244]** V:242/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[245]** V:243/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[246]** V:244/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[247]** V:245/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[248]** V:246/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[249]** V:247/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[250]** V:248/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[251]** V:249/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[252]** V:250/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[253]** V:251/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[254]** V:252/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+.INFO  coursett.Test: **BEST[255]** V:253/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[256]** V:254/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[257]** V:255/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[259]** V:256/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[260]** V:257/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[261]** V:258/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[262]** V:259/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[263]** V:260/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[265]** V:261/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[266]** V:262/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[267]** V:263/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[268]** V:264/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[269]** V:265/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[270]** V:266/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[271]** V:267/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+.INFO  coursett.Test: **BEST[272]** V:268/711, T:432.00, DP:4 (99.99%), TP:176 (97.14%)
+INFO  coursett.Test: **BEST[273]** V:269/711, T:528.00, DP:4 (99.99%), TP:224 (96.36%)
+INFO  coursett.Test: **BEST[274]** V:270/711, T:528.00, DP:4 (99.99%), TP:224 (96.36%)
+INFO  coursett.Test: **BEST[275]** V:271/711, T:528.00, DP:4 (99.99%), TP:224 (96.36%)
+INFO  coursett.Test: **BEST[276]** V:272/711, T:528.00, DP:4 (99.99%), TP:224 (96.36%)
+INFO  coursett.Test: **BEST[277]** V:273/711, T:528.00, DP:4 (99.99%), TP:224 (96.36%)
+INFO  coursett.Test: **BEST[278]** V:274/711, T:592.00, DP:4 (99.99%), TP:256 (95.84%)
+INFO  coursett.Test: **BEST[279]** V:275/711, T:592.00, DP:4 (99.99%), TP:256 (95.84%)
+INFO  coursett.Test: **BEST[280]** V:276/711, T:612.00, DP:5 (99.99%), TP:256 (95.84%)
+INFO  coursett.Test: **BEST[281]** V:277/711, T:612.00, DP:5 (99.99%), TP:256 (95.84%)
+INFO  coursett.Test: **BEST[282]** V:278/711, T:612.00, DP:5 (99.99%), TP:256 (95.84%)
+INFO  coursett.Test: **BEST[283]** V:279/711, T:612.00, DP:5 (99.99%), TP:256 (95.84%)
+INFO  coursett.Test: **BEST[284]** V:280/711, T:612.00, DP:5 (99.99%), TP:256 (95.84%)
+INFO  coursett.Test: **BEST[286]** V:281/711, T:612.00, DP:5 (99.99%), TP:256 (95.84%)
+INFO  coursett.Test: **BEST[288]** V:282/711, T:692.00, DP:9 (99.99%), TP:256 (95.84%)
+.INFO  coursett.Test: **BEST[289]** V:283/711, T:692.00, DP:9 (99.99%), TP:256 (95.84%)
+INFO  coursett.Test: **BEST[291]** V:284/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[292]** V:285/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[293]** V:286/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[294]** V:287/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[295]** V:288/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[296]** V:289/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[297]** V:290/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[298]** V:291/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[299]** V:292/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[300]** V:293/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[301]** V:294/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[302]** V:295/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[303]** V:296/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[304]** V:297/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+.INFO  coursett.Test: **BEST[305]** V:298/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[306]** V:299/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[307]** V:300/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[308]** V:301/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[309]** V:302/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[310]** V:303/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[311]** V:304/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[312]** V:305/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[313]** V:306/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[314]** V:307/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[315]** V:308/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[316]** V:309/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[317]** V:310/711, T:796.00, DP:9 (99.99%), TP:308 (95%)
+INFO  coursett.Test: **BEST[318]** V:311/711, T:806.00, DP:9 (99.99%), TP:308 (95%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[319]** V:312/711, T:806.00, DP:9 (99.99%), TP:308 (95%), RP:10 (99.92%)
+.INFO  coursett.Test: **BEST[321]** V:313/711, T:806.00, DP:9 (99.99%), TP:308 (95%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[322]** V:314/711, T:806.00, DP:9 (99.99%), TP:308 (95%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[323]** V:315/711, T:806.00, DP:9 (99.99%), TP:308 (95%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[324]** V:316/711, T:806.00, DP:9 (99.99%), TP:308 (95%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[325]** V:317/711, T:806.00, DP:9 (99.99%), TP:308 (95%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[326]** V:318/711, T:806.00, DP:9 (99.99%), TP:308 (95%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[327]** V:319/711, T:806.00, DP:9 (99.99%), TP:308 (95%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[328]** V:320/711, T:806.00, DP:9 (99.99%), TP:308 (95%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[329]** V:321/711, T:806.00, DP:9 (99.99%), TP:308 (95%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[330]** V:322/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[331]** V:323/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[332]** V:324/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[333]** V:325/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[334]** V:326/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+.INFO  coursett.Test: **BEST[335]** V:327/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[336]** V:328/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[337]** V:329/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[338]** V:330/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[339]** V:331/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[340]** V:332/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[341]** V:333/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[342]** V:334/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[343]** V:335/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[344]** V:336/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[345]** V:337/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[346]** V:338/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[347]** V:339/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[348]** V:340/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[349]** V:341/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+.INFO  coursett.Test: **BEST[350]** V:342/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[351]** V:343/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[352]** V:344/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[353]** V:345/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[354]** V:346/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[355]** V:347/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[356]** V:348/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[357]** V:349/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[358]** V:350/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[359]** V:351/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[360]** V:352/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[362]** V:353/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[363]** V:354/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[364]** V:355/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[365]** V:356/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+.INFO  coursett.Test: **BEST[366]** V:357/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[367]** V:358/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[368]** V:359/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[369]** V:360/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[370]** V:361/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[371]** V:362/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[372]** V:363/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[373]** V:364/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[375]** V:365/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[376]** V:366/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[377]** V:367/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[378]** V:368/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[379]** V:369/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[380]** V:370/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[381]** V:371/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+.INFO  coursett.Test: **BEST[382]** V:372/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[383]** V:373/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[384]** V:374/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[385]** V:375/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[386]** V:376/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[387]** V:377/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[388]** V:378/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[389]** V:379/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[390]** V:380/711, T:902.00, DP:9 (99.99%), TP:356 (94.22%), RP:10 (99.92%)
+INFO  coursett.Test: **BEST[391]** V:381/711, T:1072.00, DP:9 (99.99%), TP:436 (92.92%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[392]** V:382/711, T:1172.00, DP:14 (99.98%), TP:436 (92.92%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[393]** V:383/711, T:1268.00, DP:14 (99.98%), TP:484 (92.14%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[394]** V:384/711, T:1268.00, DP:14 (99.98%), TP:484 (92.14%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[395]** V:385/711, T:1268.00, DP:14 (99.98%), TP:484 (92.14%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[396]** V:386/711, T:1268.00, DP:14 (99.98%), TP:484 (92.14%), RP:20 (99.84%)
+.INFO  coursett.Test: **BEST[397]** V:387/711, T:1268.00, DP:14 (99.98%), TP:484 (92.14%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[398]** V:388/711, T:1268.00, DP:14 (99.98%), TP:484 (92.14%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[399]** V:389/711, T:1348.00, DP:18 (99.97%), TP:484 (92.14%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[400]** V:390/711, T:1348.00, DP:18 (99.97%), TP:484 (92.14%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[401]** V:391/711, T:1444.00, DP:18 (99.97%), TP:532 (91.36%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[402]** V:392/711, T:1444.00, DP:18 (99.97%), TP:532 (91.36%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[403]** V:393/711, T:1444.00, DP:18 (99.97%), TP:532 (91.36%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[404]** V:394/711, T:1444.00, DP:18 (99.97%), TP:532 (91.36%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[405]** V:395/711, T:1444.00, DP:18 (99.97%), TP:532 (91.36%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[406]** V:396/711, T:1444.00, DP:18 (99.97%), TP:532 (91.36%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[407]** V:397/711, T:1444.00, DP:18 (99.97%), TP:532 (91.36%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[408]** V:398/711, T:1464.00, DP:19 (99.97%), TP:532 (91.36%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[409]** V:399/711, T:1464.00, DP:19 (99.97%), TP:532 (91.36%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[410]** V:400/711, T:1464.00, DP:19 (99.97%), TP:532 (91.36%), RP:20 (99.84%)
+.INFO  coursett.Test: **BEST[411]** V:401/711, T:1464.00, DP:19 (99.97%), TP:532 (91.36%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[412]** V:402/711, T:1464.00, DP:19 (99.97%), TP:532 (91.36%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[414]** V:403/711, T:1464.00, DP:19 (99.97%), TP:532 (91.36%), RP:20 (99.84%)
+INFO  coursett.Test: **BEST[415]** V:404/711, T:1474.00, DP:19 (99.97%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[416]** V:405/711, T:1474.00, DP:19 (99.97%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[417]** V:406/711, T:1534.00, DP:22 (99.97%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[418]** V:407/711, T:1534.00, DP:22 (99.97%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[419]** V:408/711, T:1534.00, DP:22 (99.97%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[420]** V:409/711, T:1534.00, DP:22 (99.97%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[421]** V:410/711, T:1534.00, DP:22 (99.97%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[422]** V:411/711, T:1534.00, DP:22 (99.97%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[423]** V:412/711, T:1534.00, DP:22 (99.97%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[424]** V:413/711, T:1534.00, DP:22 (99.97%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[425]** V:414/711, T:1534.00, DP:22 (99.97%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[426]** V:415/711, T:1614.00, DP:26 (99.96%), TP:532 (91.36%), RP:30 (99.76%)
+.INFO  coursett.Test: **BEST[427]** V:416/711, T:1614.00, DP:26 (99.96%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[428]** V:417/711, T:1614.00, DP:26 (99.96%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[429]** V:418/711, T:1614.00, DP:26 (99.96%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[430]** V:419/711, T:1614.00, DP:26 (99.96%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[431]** V:420/711, T:1634.00, DP:27 (99.96%), TP:532 (91.36%), RP:30 (99.76%)
+INFO  coursett.Test: **BEST[432]** V:421/711, T:1644.00, DP:27 (99.96%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[433]** V:422/711, T:1644.00, DP:27 (99.96%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[435]** V:423/711, T:1644.00, DP:27 (99.96%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[436]** V:424/711, T:1644.00, DP:27 (99.96%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[437]** V:425/711, T:1644.00, DP:27 (99.96%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[438]** V:426/711, T:1644.00, DP:27 (99.96%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[439]** V:427/711, T:1724.00, DP:31 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[440]** V:428/711, T:1724.00, DP:31 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[441]** V:429/711, T:1724.00, DP:31 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[442]** V:430/711, T:1724.00, DP:31 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+.INFO  coursett.Test: **BEST[443]** V:431/711, T:1724.00, DP:31 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[444]** V:432/711, T:1724.00, DP:31 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[445]** V:433/711, T:1724.00, DP:31 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[446]** V:434/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[447]** V:435/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[448]** V:436/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[449]** V:437/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[450]** V:438/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[451]** V:439/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[452]** V:440/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[453]** V:441/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[454]** V:442/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[455]** V:443/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[456]** V:444/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[457]** V:445/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+.INFO  coursett.Test: **BEST[458]** V:446/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[459]** V:447/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[460]** V:448/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[461]** V:449/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[462]** V:450/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[463]** V:451/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[464]** V:452/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[465]** V:453/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[466]** V:454/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[467]** V:455/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[468]** V:456/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[469]** V:457/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[471]** V:458/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[472]** V:459/711, T:1764.00, DP:33 (99.95%), TP:532 (91.36%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[473]** V:460/711, T:1860.00, DP:33 (99.95%), TP:580 (90.58%), RP:40 (99.68%)
+.INFO  coursett.Test: **BEST[474]** V:461/711, T:1860.00, DP:33 (99.95%), TP:580 (90.58%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[475]** V:462/711, T:1860.00, DP:33 (99.95%), TP:580 (90.58%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[476]** V:463/711, T:1924.00, DP:33 (99.95%), TP:612 (90.06%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[477]** V:464/711, T:1924.00, DP:33 (99.95%), TP:612 (90.06%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[478]** V:464/711, T:1844.00, DP:29 (99.96%), TP:612 (90.06%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[479]** V:465/711, T:1844.00, DP:29 (99.96%), TP:612 (90.06%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[480]** V:466/711, T:1844.00, DP:29 (99.96%), TP:612 (90.06%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[482]** V:467/711, T:1844.00, DP:29 (99.96%), TP:612 (90.06%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[483]** V:468/711, T:1844.00, DP:29 (99.96%), TP:612 (90.06%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[484]** V:469/711, T:1844.00, DP:29 (99.96%), TP:612 (90.06%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[485]** V:470/711, T:1844.00, DP:29 (99.96%), TP:612 (90.06%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[486]** V:471/711, T:1844.00, DP:29 (99.96%), TP:612 (90.06%), RP:40 (99.68%)
+INFO  coursett.Test: **BEST[487]** V:472/711, T:1854.00, DP:29 (99.96%), TP:612 (90.06%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[488]** V:473/711, T:1854.00, DP:29 (99.96%), TP:612 (90.06%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[490]** V:474/711, T:1854.00, DP:29 (99.96%), TP:612 (90.06%), RP:50 (99.59%)
+.INFO  coursett.Test: **BEST[491]** V:475/711, T:1854.00, DP:29 (99.96%), TP:612 (90.06%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[493]** V:476/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[494]** V:477/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[495]** V:478/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[496]** V:479/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[498]** V:480/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[499]** V:481/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[500]** V:482/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[501]** V:483/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[502]** V:484/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[503]** V:485/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[504]** V:486/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[506]** V:487/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[508]** V:488/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[509]** V:489/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+.INFO  coursett.Test: **BEST[510]** V:490/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[511]** V:491/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[512]** V:492/711, T:2126.00, DP:33 (99.95%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[513]** V:493/711, T:2206.00, DP:37 (99.94%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[514]** V:494/711, T:2206.00, DP:37 (99.94%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[515]** V:495/711, T:2206.00, DP:37 (99.94%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[516]** V:496/711, T:2206.00, DP:37 (99.94%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[517]** V:497/711, T:2206.00, DP:37 (99.94%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[518]** V:498/711, T:2206.00, DP:37 (99.94%), TP:708 (88.51%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[519]** V:499/711, T:2216.00, DP:37 (99.94%), TP:708 (88.51%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[520]** V:500/711, T:2216.00, DP:37 (99.94%), TP:708 (88.51%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[521]** V:501/711, T:2216.00, DP:37 (99.94%), TP:708 (88.51%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[522]** V:501/711, T:2208.00, DP:43 (99.93%), TP:644 (89.55%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[523]** V:502/711, T:2208.00, DP:43 (99.93%), TP:644 (89.55%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[524]** V:503/711, T:2304.00, DP:43 (99.93%), TP:692 (88.77%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[525]** V:504/711, T:2304.00, DP:43 (99.93%), TP:692 (88.77%), RP:60 (99.51%)
+.INFO  coursett.Test: **BEST[526]** V:505/711, T:2324.00, DP:44 (99.93%), TP:692 (88.77%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[527]** V:506/711, T:2424.00, DP:49 (99.92%), TP:692 (88.77%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[528]** V:507/711, T:2424.00, DP:49 (99.92%), TP:692 (88.77%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[532]** V:508/711, T:2488.00, DP:49 (99.92%), TP:724 (88.25%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[533]** V:509/711, T:2488.00, DP:49 (99.92%), TP:724 (88.25%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[534]** V:510/711, T:2488.00, DP:49 (99.92%), TP:724 (88.25%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[535]** V:511/711, T:2488.00, DP:49 (99.92%), TP:724 (88.25%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[536]** V:512/711, T:2488.00, DP:49 (99.92%), TP:724 (88.25%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[537]** V:513/711, T:2488.00, DP:49 (99.92%), TP:724 (88.25%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[538]** V:514/711, T:2616.00, DP:49 (99.92%), TP:788 (87.21%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[539]** V:514/711, T:2520.00, DP:49 (99.92%), TP:740 (87.99%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[540]** V:515/711, T:2520.00, DP:49 (99.92%), TP:740 (87.99%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[541]** V:516/711, T:2520.00, DP:49 (99.92%), TP:740 (87.99%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[542]** V:517/711, T:2520.00, DP:49 (99.92%), TP:740 (87.99%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[543]** V:518/711, T:2520.00, DP:49 (99.92%), TP:740 (87.99%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[544]** V:519/711, T:2584.00, DP:49 (99.92%), TP:772 (87.47%), RP:60 (99.51%)
+.INFO  coursett.Test: **BEST[545]** V:520/711, T:2584.00, DP:49 (99.92%), TP:772 (87.47%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[546]** V:521/711, T:2584.00, DP:49 (99.92%), TP:772 (87.47%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[547]** V:522/711, T:2584.00, DP:49 (99.92%), TP:772 (87.47%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[548]** V:523/711, T:2584.00, DP:49 (99.92%), TP:772 (87.47%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[549]** V:524/711, T:2584.00, DP:49 (99.92%), TP:772 (87.47%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[550]** V:525/711, T:2584.00, DP:49 (99.92%), TP:772 (87.47%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[551]** V:526/711, T:2584.00, DP:49 (99.92%), TP:772 (87.47%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[552]** V:527/711, T:2584.00, DP:49 (99.92%), TP:772 (87.47%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[553]** V:527/711, T:2414.00, DP:49 (99.92%), TP:692 (88.77%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[554]** V:527/711, T:2286.00, DP:49 (99.92%), TP:628 (89.81%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[555]** V:528/711, T:2286.00, DP:49 (99.92%), TP:628 (89.81%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[556]** V:529/711, T:2286.00, DP:49 (99.92%), TP:628 (89.81%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[557]** V:530/711, T:2330.00, DP:50 (99.92%), TP:640 (89.61%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[558]** V:531/711, T:2330.00, DP:50 (99.92%), TP:640 (89.61%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[559]** V:532/711, T:2410.00, DP:54 (99.92%), TP:640 (89.61%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[560]** V:533/711, T:2410.00, DP:54 (99.92%), TP:640 (89.61%), RP:50 (99.59%)
+INFO  coursett.Test: **BEST[561]** V:534/711, T:2410.00, DP:54 (99.92%), TP:640 (89.61%), RP:50 (99.59%)
+.INFO  coursett.Test: **BEST[562]** V:535/711, T:2420.00, DP:54 (99.92%), TP:640 (89.61%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[563]** V:535/711, T:2356.00, DP:54 (99.92%), TP:608 (90.13%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[564]** V:536/711, T:2356.00, DP:54 (99.92%), TP:608 (90.13%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[565]** V:537/711, T:2356.00, DP:54 (99.92%), TP:608 (90.13%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[566]** V:538/711, T:2356.00, DP:54 (99.92%), TP:608 (90.13%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[567]** V:539/711, T:2456.00, DP:59 (99.91%), TP:608 (90.13%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[568]** V:540/711, T:2456.00, DP:59 (99.91%), TP:608 (90.13%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[570]** V:540/711, T:2352.00, DP:59 (99.91%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[571]** V:541/711, T:2352.00, DP:59 (99.91%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[572]** V:542/711, T:2352.00, DP:59 (99.91%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[573]** V:543/711, T:2352.00, DP:59 (99.91%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[574]** V:544/711, T:2512.00, DP:67 (99.9%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[575]** V:545/711, T:2512.00, DP:67 (99.9%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[576]** V:546/711, T:2512.00, DP:67 (99.9%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[577]** V:547/711, T:2512.00, DP:67 (99.9%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[578]** V:548/711, T:2512.00, DP:67 (99.9%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[579]** V:549/711, T:2512.00, DP:67 (99.9%), TP:556 (90.97%), RP:60 (99.51%)
+.INFO  coursett.Test: **BEST[580]** V:550/711, T:2512.00, DP:67 (99.9%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[581]** V:551/711, T:2552.00, DP:69 (99.89%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[582]** V:551/711, T:2432.00, DP:63 (99.9%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[583]** V:552/711, T:2432.00, DP:63 (99.9%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[587]** V:553/711, T:2512.00, DP:67 (99.9%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[588]** V:554/711, T:2512.00, DP:67 (99.9%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[590]** V:555/711, T:2512.00, DP:67 (99.9%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[591]** V:556/711, T:2692.00, DP:76 (99.88%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[592]** V:557/711, T:2692.00, DP:76 (99.88%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[593]** V:558/711, T:2712.00, DP:77 (99.88%), TP:556 (90.97%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[596]** V:559/711, T:2793.00, DP:81 (99.87%), TP:556 (90.97%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[597]** V:560/711, T:2937.00, DP:81 (99.87%), TP:628 (89.81%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[598]** V:561/711, T:2937.00, DP:81 (99.87%), TP:628 (89.81%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[599]** V:562/711, T:2937.00, DP:81 (99.87%), TP:628 (89.81%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[600]** V:563/711, T:3041.00, DP:81 (99.87%), TP:680 (88.96%), RP:61 (99.51%)
+.INFO  coursett.Test: **BEST[601]** V:564/711, T:3041.00, DP:81 (99.87%), TP:680 (88.96%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[603]** V:565/711, T:3041.00, DP:81 (99.87%), TP:680 (88.96%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[604]** V:566/711, T:3041.00, DP:81 (99.87%), TP:680 (88.96%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[605]** V:567/711, T:3041.00, DP:81 (99.87%), TP:680 (88.96%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[606]** V:568/711, T:3261.00, DP:92 (99.86%), TP:680 (88.96%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[607]** V:569/711, T:3261.00, DP:92 (99.86%), TP:680 (88.96%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[609]** V:569/711, T:3181.00, DP:88 (99.86%), TP:680 (88.96%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[610]** V:570/711, T:3181.00, DP:88 (99.86%), TP:680 (88.96%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[611]** V:571/711, T:3181.00, DP:88 (99.86%), TP:680 (88.96%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[612]** V:572/711, T:3181.00, DP:88 (99.86%), TP:680 (88.96%), RP:61 (99.51%)
+INFO  coursett.Test: **BEST[613]** V:573/711, T:3180.00, DP:88 (99.86%), TP:680 (88.96%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[614]** V:574/711, T:3180.00, DP:88 (99.86%), TP:680 (88.96%), RP:60 (99.51%)
+INFO  coursett.Test: **BEST[615]** V:575/711, T:3190.00, DP:88 (99.86%), TP:680 (88.96%), RP:70 (99.43%)
+INFO  coursett.Test: **BEST[617]** V:576/711, T:3410.00, DP:99 (99.85%), TP:680 (88.96%), RP:70 (99.43%)
+INFO  coursett.Test: **BEST[621]** V:577/711, T:3490.00, DP:103 (99.84%), TP:680 (88.96%), RP:70 (99.43%)
+INFO  coursett.Test: **BEST[622]** V:578/711, T:3570.00, DP:107 (99.83%), TP:680 (88.96%), RP:70 (99.43%)
+.INFO  coursett.Test: **BEST[623]** V:579/711, T:3670.00, DP:112 (99.83%), TP:680 (88.96%), RP:70 (99.43%)
+INFO  coursett.Test: **BEST[624]** V:580/711, T:3670.00, DP:112 (99.83%), TP:680 (88.96%), RP:70 (99.43%)
+INFO  coursett.Test: **BEST[626]** V:581/711, T:3680.00, DP:112 (99.83%), TP:680 (88.96%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[629]** V:581/711, T:3616.00, DP:112 (99.83%), TP:648 (89.48%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[630]** V:581/711, T:3522.00, DP:112 (99.83%), TP:596 (90.32%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[632]** V:582/711, T:3522.00, DP:112 (99.83%), TP:596 (90.32%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[634]** V:583/711, T:3650.00, DP:112 (99.83%), TP:660 (89.29%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[635]** V:584/711, T:3650.00, DP:112 (99.83%), TP:660 (89.29%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[640]** V:585/711, T:3730.00, DP:116 (99.82%), TP:660 (89.29%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[641]** V:586/711, T:3730.00, DP:116 (99.82%), TP:660 (89.29%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[643]** V:587/711, T:3730.00, DP:116 (99.82%), TP:660 (89.29%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[644]** V:588/711, T:3730.00, DP:116 (99.82%), TP:660 (89.29%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[645]** V:589/711, T:3730.00, DP:116 (99.82%), TP:660 (89.29%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[649]** V:590/711, T:3730.00, DP:116 (99.82%), TP:660 (89.29%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[650]** V:591/711, T:3730.00, DP:116 (99.82%), TP:660 (89.29%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[653]** V:592/711, T:3730.00, DP:116 (99.82%), TP:660 (89.29%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[654]** V:593/711, T:3730.00, DP:116 (99.82%), TP:660 (89.29%), RP:90 (99.27%)
+.INFO  coursett.Test: **BEST[655]** V:594/711, T:3730.00, DP:116 (99.82%), TP:660 (89.29%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[656]** V:595/711, T:3730.00, DP:116 (99.82%), TP:660 (89.29%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[659]** V:596/711, T:3730.00, DP:116 (99.82%), TP:660 (89.29%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[663]** V:597/711, T:3920.00, DP:116 (99.82%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[665]** V:598/711, T:3920.00, DP:116 (99.82%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[666]** V:599/711, T:3920.00, DP:116 (99.82%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[667]** V:600/711, T:3940.00, DP:117 (99.82%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[668]** V:601/711, T:3940.00, DP:117 (99.82%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[669]** V:601/711, T:3700.00, DP:105 (99.84%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[670]** V:602/711, T:3700.00, DP:105 (99.84%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[671]** V:603/711, T:3700.00, DP:105 (99.84%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[672]** V:604/711, T:3700.00, DP:105 (99.84%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[673]** V:605/711, T:3700.00, DP:105 (99.84%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[674]** V:606/711, T:3700.00, DP:105 (99.84%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[675]** V:607/711, T:3700.00, DP:105 (99.84%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[676]** V:608/711, T:3780.00, DP:109 (99.83%), TP:760 (87.66%), RP:80 (99.35%)
+.INFO  coursett.Test: **BEST[677]** V:609/711, T:3780.00, DP:109 (99.83%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[678]** V:610/711, T:3780.00, DP:109 (99.83%), TP:760 (87.66%), RP:80 (99.35%)
+INFO  coursett.Test: **BEST[683]** V:611/711, T:3790.00, DP:109 (99.83%), TP:760 (87.66%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[684]** V:612/711, T:3790.00, DP:109 (99.83%), TP:760 (87.66%), RP:90 (99.27%)
+INFO  coursett.Test: **BEST[685]** V:613/711, T:3820.00, DP:109 (99.83%), TP:760 (87.66%), RP:120 (99.03%)
+INFO  coursett.Test: **BEST[686]** V:614/711, T:3820.00, DP:109 (99.83%), TP:760 (87.66%), RP:120 (99.03%)
+INFO  coursett.Test: **BEST[687]** V:615/711, T:3820.00, DP:109 (99.83%), TP:760 (87.66%), RP:120 (99.03%)
+INFO  coursett.Test: **BEST[688]** V:616/711, T:3820.00, DP:109 (99.83%), TP:760 (87.66%), RP:120 (99.03%)
+INFO  coursett.Test: **BEST[689]** V:617/711, T:3820.00, DP:109 (99.83%), TP:760 (87.66%), RP:120 (99.03%)
+INFO  coursett.Test: **BEST[690]** V:618/711, T:3920.00, DP:114 (99.82%), TP:760 (87.66%), RP:120 (99.03%)
+INFO  coursett.Test: **BEST[692]** V:619/711, T:3930.00, DP:114 (99.82%), TP:760 (87.66%), RP:130 (98.95%)
+INFO  coursett.Test: **BEST[695]** V:620/711, T:4034.00, DP:124 (99.81%), TP:712 (88.44%), RP:130 (98.95%)
+INFO  coursett.Test: **BEST[696]** V:621/711, T:4034.00, DP:124 (99.81%), TP:712 (88.44%), RP:130 (98.95%)
+INFO  coursett.Test: **BEST[700]** V:621/711, T:3842.00, DP:124 (99.81%), TP:616 (90%), RP:130 (98.95%)
+INFO  coursett.Test: **BEST[701]** V:622/711, T:3842.00, DP:124 (99.81%), TP:616 (90%), RP:130 (98.95%)
+INFO  coursett.Test: **BEST[703]** V:623/711, T:3842.00, DP:124 (99.81%), TP:616 (90%), RP:130 (98.95%)
+.INFO  coursett.Test: **BEST[704]** V:624/711, T:3842.00, DP:124 (99.81%), TP:616 (90%), RP:130 (98.95%)
+INFO  coursett.Test: **BEST[708]** V:625/711, T:3852.00, DP:124 (99.81%), TP:616 (90%), RP:140 (98.87%)
+INFO  coursett.Test: **BEST[711]** V:626/711, T:3852.00, DP:124 (99.81%), TP:616 (90%), RP:140 (98.87%)
+INFO  coursett.Test: **BEST[712]** V:627/711, T:3862.00, DP:124 (99.81%), TP:616 (90%), RP:150 (98.78%)
+INFO  coursett.Test: **BEST[714]** V:628/711, T:3862.00, DP:124 (99.81%), TP:616 (90%), RP:150 (98.78%)
+INFO  coursett.Test: **BEST[716]** V:629/711, T:3958.00, DP:124 (99.81%), TP:664 (89.22%), RP:150 (98.78%)
+INFO  coursett.Test: **BEST[717]** V:629/711, T:3862.00, DP:124 (99.81%), TP:616 (90%), RP:150 (98.78%)
+INFO  coursett.Test: **BEST[719]** V:629/711, T:3758.00, DP:124 (99.81%), TP:564 (90.84%), RP:150 (98.78%)
+INFO  coursett.Test: **BEST[720]** V:630/711, T:3758.00, DP:124 (99.81%), TP:564 (90.84%), RP:150 (98.78%)
+INFO  coursett.Test: **BEST[723]** V:631/711, T:3883.00, DP:125 (99.81%), TP:616 (90%), RP:151 (98.78%)
+INFO  coursett.Test: **BEST[725]** V:632/711, T:3883.00, DP:125 (99.81%), TP:616 (90%), RP:151 (98.78%)
+INFO  coursett.Test: **BEST[726]** V:633/711, T:3883.00, DP:125 (99.81%), TP:616 (90%), RP:151 (98.78%)
+INFO  coursett.Test: **BEST[730]** V:634/711, T:4213.00, DP:141 (99.78%), TP:616 (90%), RP:161 (98.7%)
+INFO  coursett.Test: **BEST[731]** V:635/711, T:4213.00, DP:141 (99.78%), TP:616 (90%), RP:161 (98.7%)
+INFO  coursett.Test: **BEST[732]** V:636/711, T:4213.00, DP:141 (99.78%), TP:616 (90%), RP:161 (98.7%)
+INFO  coursett.Test: **BEST[733]** V:637/711, T:4213.00, DP:141 (99.78%), TP:616 (90%), RP:161 (98.7%)
+.INFO  coursett.Test: **BEST[734]** V:638/711, T:4213.00, DP:141 (99.78%), TP:616 (90%), RP:161 (98.7%)
+INFO  coursett.Test: **BEST[735]** V:639/711, T:4213.00, DP:141 (99.78%), TP:616 (90%), RP:161 (98.7%)
+INFO  coursett.Test: **BEST[740]** V:639/711, T:3953.00, DP:126 (99.8%), TP:616 (90%), RP:201 (98.37%)
+INFO  coursett.Test: **BEST[741]** V:640/711, T:3953.00, DP:126 (99.8%), TP:616 (90%), RP:201 (98.37%)
+INFO  coursett.Test: **BEST[742]** V:641/711, T:3953.00, DP:126 (99.8%), TP:616 (90%), RP:201 (98.37%)
+INFO  coursett.Test: **BEST[747]** V:642/711, T:3961.00, DP:120 (99.81%), TP:680 (88.96%), RP:201 (98.37%)
+INFO  coursett.Test: **BEST[750]** V:643/711, T:3961.00, DP:120 (99.81%), TP:680 (88.96%), RP:201 (98.37%)
+INFO  coursett.Test: **BEST[751]** V:644/711, T:3971.00, DP:120 (99.81%), TP:680 (88.96%), RP:211 (98.29%)
+INFO  coursett.Test: **BEST[754]** V:645/711, T:4071.00, DP:125 (99.81%), TP:680 (88.96%), RP:211 (98.29%)
+INFO  coursett.Test: **BEST[755]** V:646/711, T:4271.00, DP:135 (99.79%), TP:680 (88.96%), RP:211 (98.29%)
+INFO  coursett.Test: **BEST[756]** V:647/711, T:4271.00, DP:135 (99.79%), TP:680 (88.96%), RP:211 (98.29%)
+INFO  coursett.Test: **BEST[757]** V:648/711, T:4271.00, DP:135 (99.79%), TP:680 (88.96%), RP:211 (98.29%)
+INFO  coursett.Test: **BEST[758]** V:649/711, T:4271.00, DP:135 (99.79%), TP:680 (88.96%), RP:211 (98.29%)
+INFO  coursett.Test: **BEST[760]** V:650/711, T:4271.00, DP:135 (99.79%), TP:680 (88.96%), RP:211 (98.29%)
+INFO  coursett.Test: **BEST[761]** V:651/711, T:4271.00, DP:135 (99.79%), TP:680 (88.96%), RP:211 (98.29%)
+INFO  coursett.Test: **BEST[763]** V:651/711, T:4167.00, DP:135 (99.79%), TP:628 (89.81%), RP:211 (98.29%)
+INFO  coursett.Test: **BEST[770]** V:651/711, T:3893.00, DP:124 (99.81%), TP:596 (90.32%), RP:221 (98.21%)
+INFO  coursett.Test: **BEST[771]** V:652/711, T:3989.00, DP:124 (99.81%), TP:644 (89.55%), RP:221 (98.21%)
+.INFO  coursett.Test: **BEST[772]** V:653/711, T:3989.00, DP:124 (99.81%), TP:644 (89.55%), RP:221 (98.21%)
+INFO  coursett.Test: **BEST[773]** V:654/711, T:3989.00, DP:124 (99.81%), TP:644 (89.55%), RP:221 (98.21%)
+INFO  coursett.Test: **BEST[775]** V:655/711, T:4214.00, DP:124 (99.81%), TP:756 (87.73%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[778]** V:655/711, T:4118.00, DP:124 (99.81%), TP:708 (88.51%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[779]** V:656/711, T:4246.00, DP:124 (99.81%), TP:772 (87.47%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[783]** V:657/711, T:4466.00, DP:135 (99.79%), TP:772 (87.47%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[784]** V:658/711, T:4466.00, DP:135 (99.79%), TP:772 (87.47%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[785]** V:659/711, T:4466.00, DP:135 (99.79%), TP:772 (87.47%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[787]** V:660/711, T:4594.00, DP:135 (99.79%), TP:836 (86.43%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[789]** V:661/711, T:4594.00, DP:135 (99.79%), TP:836 (86.43%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[790]** V:662/711, T:4614.00, DP:136 (99.79%), TP:836 (86.43%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[791]** V:663/711, T:4814.00, DP:146 (99.77%), TP:836 (86.43%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[794]** V:664/711, T:4878.00, DP:146 (99.77%), TP:868 (85.91%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[795]** V:665/711, T:4878.00, DP:146 (99.77%), TP:868 (85.91%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[798]** V:665/711, T:4814.00, DP:146 (99.77%), TP:836 (86.43%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[799]** V:666/711, T:4814.00, DP:146 (99.77%), TP:836 (86.43%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[801]** V:667/711, T:4814.00, DP:146 (99.77%), TP:836 (86.43%), RP:222 (98.2%)
+.INFO  coursett.Test: **BEST[804]** V:668/711, T:4926.00, DP:158 (99.76%), TP:772 (87.47%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[805]** V:668/711, T:4862.00, DP:158 (99.76%), TP:740 (87.99%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[807]** V:668/711, T:4766.00, DP:158 (99.76%), TP:692 (88.77%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[819]** V:668/711, T:4710.00, DP:152 (99.76%), TP:724 (88.25%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[820]** V:668/711, T:4646.00, DP:152 (99.76%), TP:692 (88.77%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[822]** V:668/711, T:4638.00, DP:148 (99.77%), TP:728 (88.18%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[824]** V:669/711, T:4638.00, DP:148 (99.77%), TP:728 (88.18%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[825]** V:670/711, T:4638.00, DP:148 (99.77%), TP:728 (88.18%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[826]** V:670/711, T:4574.00, DP:148 (99.77%), TP:696 (88.7%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[828]** V:671/711, T:4658.00, DP:149 (99.77%), TP:728 (88.18%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[829]** V:671/711, T:4434.00, DP:149 (99.77%), TP:616 (90%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[830]** V:672/711, T:4434.00, DP:149 (99.77%), TP:616 (90%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[831]** V:673/711, T:4434.00, DP:149 (99.77%), TP:616 (90%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[832]** V:673/711, T:4314.00, DP:143 (99.78%), TP:616 (90%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[833]** V:674/711, T:4314.00, DP:143 (99.78%), TP:616 (90%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[834]** V:675/711, T:4410.00, DP:143 (99.78%), TP:664 (89.22%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[835]** V:675/711, T:4230.00, DP:134 (99.79%), TP:664 (89.22%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[836]** V:676/711, T:4410.00, DP:143 (99.78%), TP:664 (89.22%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[841]** V:677/711, T:4410.00, DP:143 (99.78%), TP:664 (89.22%), RP:222 (98.2%)
+INFO  coursett.Test: **BEST[843]** V:678/711, T:4450.00, DP:143 (99.78%), TP:664 (89.22%), RP:262 (97.88%)
+INFO  coursett.Test: **BEST[844]** V:679/711, T:4524.00, DP:143 (99.78%), TP:696 (88.7%), RP:272 (97.8%)
+INFO  coursett.Test: **BEST[848]** V:680/711, T:4784.00, DP:156 (99.76%), TP:696 (88.7%), RP:272 (97.8%)
+INFO  coursett.Test: **BEST[859]** V:681/711, T:4970.00, DP:160 (99.75%), TP:744 (87.92%), RP:282 (97.71%)
+INFO  coursett.Test: **BEST[861]** V:682/711, T:4970.00, DP:160 (99.75%), TP:744 (87.92%), RP:282 (97.71%)
+.INFO  coursett.Test: **BEST[862]** V:683/711, T:4970.00, DP:160 (99.75%), TP:744 (87.92%), RP:282 (97.71%)
+INFO  coursett.Test: **BEST[882]** V:684/711, T:5038.00, DP:157 (99.76%), TP:808 (86.88%), RP:282 (97.71%)
+INFO  coursett.Test: **BEST[884]** V:685/711, T:5038.00, DP:157 (99.76%), TP:808 (86.88%), RP:282 (97.71%)
+INFO  coursett.Test: **BEST[887]** V:686/711, T:5268.00, DP:169 (99.74%), TP:808 (86.88%), RP:272 (97.8%)
+INFO  coursett.Test: **BEST[890]** V:686/711, T:5076.00, DP:169 (99.74%), TP:712 (88.44%), RP:272 (97.8%)
+INFO  coursett.Test: **BEST[893]** V:686/711, T:4972.00, DP:169 (99.74%), TP:660 (89.29%), RP:272 (97.8%)
+INFO  coursett.Test: **BEST[897]** V:686/711, T:4892.00, DP:165 (99.74%), TP:660 (89.29%), RP:272 (97.8%)
+INFO  coursett.Test: **BEST[898]** V:687/711, T:4902.00, DP:165 (99.74%), TP:660 (89.29%), RP:282 (97.71%)
+INFO  coursett.Test: **BEST[899]** V:687/711, T:4806.00, DP:165 (99.74%), TP:612 (90.06%), RP:282 (97.71%)
+INFO  coursett.Test: **BEST[900]** V:687/711, T:4666.00, DP:158 (99.76%), TP:612 (90.06%), RP:282 (97.71%)
+INFO  coursett.Test: **BEST[901]** V:688/711, T:4666.00, DP:158 (99.76%), TP:612 (90.06%), RP:282 (97.71%)
+INFO  coursett.Test: **BEST[904]** V:688/711, T:4530.00, DP:148 (99.77%), TP:644 (89.55%), RP:282 (97.71%)
+INFO  coursett.Test: **BEST[907]** V:689/711, T:4530.00, DP:148 (99.77%), TP:644 (89.55%), RP:282 (97.71%)
+INFO  coursett.Test: **BEST[909]** V:690/711, T:4530.00, DP:148 (99.77%), TP:644 (89.55%), RP:282 (97.71%)
+INFO  coursett.Test: **BEST[915]** V:690/711, T:4434.00, DP:148 (99.77%), TP:596 (90.32%), RP:282 (97.71%)
+INFO  coursett.Test: **BEST[918]** V:690/711, T:4380.00, DP:148 (99.77%), TP:564 (90.84%), RP:292 (97.63%)
+INFO  coursett.Test: **BEST[922]** V:690/711, T:4288.00, DP:137 (99.79%), TP:628 (89.81%), RP:292 (97.63%)
+INFO  coursett.Test: **BEST[927]** V:690/711, T:4252.00, DP:131 (99.8%), TP:660 (89.29%), RP:312 (97.47%)
+INFO  coursett.Test: **BEST[943]** V:691/711, T:4478.00, DP:145 (99.78%), TP:628 (89.81%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[947]** V:692/711, T:4606.00, DP:145 (99.78%), TP:692 (88.77%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[948]** V:692/711, T:4574.00, DP:145 (99.78%), TP:676 (89.03%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[950]** V:693/711, T:4894.00, DP:161 (99.75%), TP:676 (89.03%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[952]** V:693/711, T:4798.00, DP:161 (99.75%), TP:628 (89.81%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[959]** V:694/711, T:5030.00, DP:171 (99.74%), TP:644 (89.55%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[964]** V:695/711, T:5190.00, DP:171 (99.74%), TP:724 (88.25%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[965]** V:695/711, T:5126.00, DP:171 (99.74%), TP:692 (88.77%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[1147]** V:696/711, T:5410.00, DP:165 (99.74%), TP:904 (85.32%), RP:302 (97.55%)
+INFO  coursett.Test: **BEST[1161]** V:697/711, T:5582.00, DP:172 (99.73%), TP:920 (85.06%), RP:302 (97.55%)
+.INFO  coursett.Test: **BEST[1164]** V:697/711, T:5486.00, DP:172 (99.73%), TP:872 (85.84%), RP:302 (97.55%)
+INFO  coursett.Test: **BEST[1228]** V:697/711, T:5456.00, DP:162 (99.75%), TP:952 (84.55%), RP:312 (97.47%)
+INFO  coursett.Test: **BEST[1229]** V:698/711, T:5466.00, DP:162 (99.75%), TP:952 (84.55%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[1230]** V:698/711, T:5426.00, DP:162 (99.75%), TP:932 (84.87%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[1231]** V:699/711, T:5426.00, DP:162 (99.75%), TP:932 (84.87%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[1234]** V:699/711, T:5348.00, DP:162 (99.75%), TP:888 (85.58%), RP:332 (97.31%)
+INFO  coursett.Test: **BEST[1235]** V:699/711, T:5316.00, DP:162 (99.75%), TP:872 (85.84%), RP:332 (97.31%)
+INFO  coursett.Test: **BEST[1238]** V:699/711, T:5252.00, DP:162 (99.75%), TP:840 (86.36%), RP:332 (97.31%)
+INFO  coursett.Test: **BEST[1239]** V:700/711, T:5252.00, DP:162 (99.75%), TP:840 (86.36%), RP:332 (97.31%)
+INFO  coursett.Test: **BEST[1900]** V:701/711, T:5536.00, DP:170 (99.74%), TP:912 (85.19%), RP:312 (97.47%)
+INFO  coursett.Test: **BEST[1909]** V:702/711, T:5770.00, DP:170 (99.74%), TP:1024 (83.38%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[1911]** V:702/711, T:5546.00, DP:170 (99.74%), TP:912 (85.19%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[1913]** V:702/711, T:5418.00, DP:170 (99.74%), TP:848 (86.23%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[1921]** V:702/711, T:5362.00, DP:164 (99.75%), TP:880 (85.71%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[1937]** V:703/711, T:5466.00, DP:158 (99.76%), TP:992 (83.9%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[1938]** V:704/711, T:5466.00, DP:158 (99.76%), TP:992 (83.9%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[1939]** V:704/711, T:5362.00, DP:158 (99.76%), TP:940 (84.74%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[1961]** V:704/711, T:5348.00, DP:158 (99.76%), TP:928 (84.94%), RP:332 (97.31%)
+INFO  coursett.Test: **BEST[1962]** V:704/711, T:5252.00, DP:158 (99.76%), TP:880 (85.71%), RP:332 (97.31%)
+INFO  coursett.Test: **BEST[2033]** V:705/711, T:5568.00, DP:169 (99.74%), TP:928 (84.94%), RP:332 (97.31%)
+INFO  coursett.Test: **BEST[2047]** V:705/711, T:5480.00, DP:169 (99.74%), TP:864 (85.97%), RP:372 (96.98%)
+INFO  coursett.Test: **BEST[2079]** V:705/711, T:5462.00, DP:169 (99.74%), TP:880 (85.71%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[2296]** V:706/711, T:5632.00, DP:184 (99.72%), TP:800 (87.01%), RP:352 (97.15%)
+INFO  coursett.Test: **BEST[2351]** V:706/711, T:5612.00, DP:176 (99.73%), TP:880 (85.71%), RP:332 (97.31%)
+INFO  coursett.Test: **BEST[2356]** V:706/711, T:5570.00, DP:176 (99.73%), TP:864 (85.97%), RP:322 (97.39%)
+INFO  coursett.Test: **BEST[2357]** V:706/711, T:5484.00, DP:176 (99.73%), TP:816 (86.75%), RP:332 (97.31%)
+INFO  coursett.Test: **BEST[2363]** V:706/711, T:5444.00, DP:171 (99.74%), TP:816 (86.75%), RP:392 (96.82%)
+INFO  coursett.Test: **BEST[2365]** V:707/711, T:5790.00, DP:184 (99.72%), TP:864 (85.97%), RP:382 (96.9%)
+INFO  coursett.Test: **BEST[2368]** V:707/711, T:5740.00, DP:184 (99.72%), TP:864 (85.97%), RP:332 (97.31%)
+INFO  coursett.Test: **BEST[2378]** V:708/711, T:5866.00, DP:184 (99.72%), TP:912 (85.19%), RP:362 (97.07%)
+INFO  coursett.Test: **BEST[2379]** V:708/711, T:5738.00, DP:184 (99.72%), TP:848 (86.23%), RP:362 (97.07%)
+INFO  coursett.Test: **BEST[2380]** V:708/711, T:5652.00, DP:184 (99.72%), TP:800 (87.01%), RP:372 (96.98%)
+INFO  coursett.Test: **BEST[2396]** V:708/711, T:5642.00, DP:184 (99.72%), TP:800 (87.01%), RP:362 (97.07%)
+INFO  coursett.Test: **BEST[2582]** V:709/711, T:6309.00, DP:187 (99.71%), TP:1088 (82.34%), RP:393 (96.81%)
+INFO  coursett.Test: **BEST[2592]** V:709/711, T:6209.00, DP:182 (99.72%), TP:1088 (82.34%), RP:393 (96.81%)
+INFO  coursett.Test: **BEST[2594]** V:709/711, T:6199.00, DP:182 (99.72%), TP:1088 (82.34%), RP:383 (96.9%)
+INFO  coursett.Test: **BEST[2728]** V:710/711, T:6323.00, DP:183 (99.72%), TP:1140 (81.49%), RP:383 (96.9%)
+INFO  coursett.Test: **BEST[2749]** V:710/711, T:6083.00, DP:171 (99.74%), TP:1140 (81.49%), RP:383 (96.9%)
+INFO  coursett.Test: **BEST[3583]** V:710/711, T:6073.00, DP:187 (99.71%), TP:980 (84.09%), RP:373 (96.98%)
+INFO  util.Progress: [Solver] IFS...
+INFO  coursett.Test: **BEST[3948]** V:710/711, T:6007.00, DP:179 (99.72%), TP:1012 (83.57%), RP:403 (96.73%)
+INFO  coursett.Test: **BEST[4010]** V:710/711, T:5997.00, DP:179 (99.72%), TP:1012 (83.57%), RP:393 (96.81%)
+INFO  coursett.Test: **BEST[4014]** V:710/711, T:5857.00, DP:172 (99.73%), TP:1012 (83.57%), RP:393 (96.81%)
+INFO  util.Progress: [Solver] Hill Climber...
+.
+Improving found solution ...: ............................INFO  coursett.Test: **BEST[5942]** V:710/711, T:5847.00, DP:171 (99.74%), TP:1020 (83.44%), RP:387 (96.86%)
+..INFO  coursett.Test: **BEST[6428]** V:710/711, T:5794.00, DP:171 (99.74%), TP:1020 (83.44%), RP:334 (97.29%)
+INFO  coursett.Test: **BEST[6447]** V:710/711, T:5784.00, DP:171 (99.74%), TP:1020 (83.44%), RP:324 (97.37%)
+..INFO  coursett.Test: **BEST[6870]** V:710/711, T:5720.00, DP:171 (99.74%), TP:988 (83.96%), RP:324 (97.37%)
+INFO  coursett.Test: **BEST[6873]** V:710/711, T:5624.00, DP:171 (99.74%), TP:940 (84.74%), RP:324 (97.37%)
+.INFO  coursett.Test: **BEST[7215]** V:710/711, T:5614.00, DP:171 (99.74%), TP:940 (84.74%), RP:314 (97.46%)
+INFO  coursett.Test: **BEST[7396]** V:710/711, T:5554.00, DP:168 (99.74%), TP:940 (84.74%), RP:314 (97.46%)
+.INFO  coursett.Test: **BEST[7429]** V:710/711, T:5534.00, DP:167 (99.74%), TP:940 (84.74%), RP:314 (97.46%)
+.INFO  coursett.Test: **BEST[7786]** V:710/711, T:5502.00, DP:167 (99.74%), TP:924 (85%), RP:314 (97.46%)
+..INFO  coursett.Test: **BEST[8318]** V:710/711, T:5492.00, DP:167 (99.74%), TP:924 (85%), RP:304 (97.54%)
+INFO  coursett.Test: **BEST[8367]** V:710/711, T:5482.00, DP:167 (99.74%), TP:924 (85%), RP:294 (97.62%)
+.INFO  coursett.Test: **BEST[8657]** V:710/711, T:5472.00, DP:167 (99.74%), TP:924 (85%), RP:284 (97.7%)
+INFO  coursett.Test: **BEST[8717]** V:710/711, T:5376.00, DP:167 (99.74%), TP:876 (85.78%), RP:284 (97.7%)
+.INFO  coursett.Test: **BEST[9001]** V:710/711, T:5296.00, DP:163 (99.75%), TP:876 (85.78%), RP:284 (97.7%)
+.INFO  coursett.Test: **BEST[9107]** V:710/711, T:5276.00, DP:162 (99.75%), TP:876 (85.78%), RP:284 (97.7%)
+INFO  coursett.Test: **BEST[9275]** V:710/711, T:5275.00, DP:162 (99.75%), TP:876 (85.78%), RP:283 (97.71%)
+.INFO  coursett.Test: **BEST[9513]** V:710/711, T:5265.00, DP:162 (99.75%), TP:876 (85.78%), RP:273 (97.79%)
+.INFO  coursett.Test: **BEST[9891]** V:710/711, T:5185.00, DP:158 (99.76%), TP:876 (85.78%), RP:273 (97.79%)
+INFO  coursett.Test: **BEST[10037]** V:710/711, T:5155.00, DP:158 (99.76%), TP:876 (85.78%), RP:243 (98.03%)
+.INFO  coursett.Test: **BEST[10226]** V:710/711, T:5145.00, DP:158 (99.76%), TP:876 (85.78%), RP:233 (98.11%)
+.INFO  coursett.Test: **BEST[10554]** V:710/711, T:5135.00, DP:158 (99.76%), TP:876 (85.78%), RP:223 (98.19%)
+.INFO  coursett.Test: **BEST[10687]** V:710/711, T:5125.00, DP:158 (99.76%), TP:876 (85.78%), RP:213 (98.27%)
+.INFO  coursett.Test: **BEST[11052]** V:710/711, T:5093.00, DP:158 (99.76%), TP:860 (86.04%), RP:213 (98.27%)
+..INFO  termination.MPPTerminationCondition: Timeout reached.
+
+Done                        : ................................................INFO  util.Progress: [Solver done.]
+INFO  coursett.Test: Last solution: [
+    Assigned variables: 99.86% (710/711)
+    Best Iteration: 11052
+    Best Time: 0.97 min (190.42 it/s)
+    Distribution preferences: 99.76% (158.00)
+    Iteration: 11515
+    Memory usage: 94.67M
+    Overall solution value: 5093.00
+    Room preferences: 98.27% (213)
+    Same subpart balancing penalty: 0.00
+    Speed: 191.87 it/s
+    Student conflicts: 0 [committed:0, distance:0, hard:0]
+    Time: 1.00 min
+    Time preferences: 86.04% (860.00)
+    Too big rooms: 22.09% (615)
+    Useless half-hours: 0.13% (0 + 72)
+  ]
+INFO  coursett.Test: Best solution (before restore): [
+    Assigned variables: 99.86% (710/711)
+    Distribution preferences: 99.76% (158.00)
+    Iteration: 11052
+    Memory usage: 51.67M
+    Overall solution value: 5093.00
+    Room preferences: 98.27% (213)
+    Same subpart balancing penalty: 0.00
+    Speed: 190.42 it/s
+    Student conflicts: 0 [committed:0, distance:0, hard:0]
+    Time: 0.97 min
+    Time preferences: 86.04% (860.00)
+    Too big rooms: 22.09% (615)
+    Useless half-hours: 0.13% (0 + 69)
+  ]
+
+Swapping students [HC]...   : ................................................
+Swapping students [GD]...   : Unassigned variables: 1

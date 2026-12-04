@@ -1,0 +1,146 @@
+AB-PAIRED-T60-START Fri Dec  4 13:36:59 EET 2026 lpm=0
+=== inst1-2025-2026-sem1 plain seed=1 start 13:36:59
+[inst1-2025-2026-sem1 plain seed=1] STATS algo=genetic best=152490 results=1 secs=62
+=== inst1-2025-2026-sem1 plain seed=1 done 13:38:04
+=== inst1-2025-2026-sem1 itc4 seed=1 start 13:38:04
+[inst1-2025-2026-sem1 itc4 seed=1] STATS algo=genetic best=182840 results=1 secs=62
+=== inst1-2025-2026-sem1 itc4 seed=1 done 13:39:08
+=== inst1-2025-2026-sem1 plain seed=2 start 13:39:08
+[inst1-2025-2026-sem1 plain seed=2] STATS algo=genetic best=152440 results=1 secs=62
+=== inst1-2025-2026-sem1 plain seed=2 done 13:40:11
+=== inst1-2025-2026-sem1 itc4 seed=2 start 13:40:11
+[inst1-2025-2026-sem1 itc4 seed=2] STATS algo=genetic best=201920 results=1 secs=62
+=== inst1-2025-2026-sem1 itc4 seed=2 done 13:41:15
+=== inst1-2025-2026-sem1 plain seed=3 start 13:41:15
+[inst1-2025-2026-sem1 plain seed=3] STATS algo=genetic best=152440 results=1 secs=62
+=== inst1-2025-2026-sem1 plain seed=3 done 13:42:18
+=== inst1-2025-2026-sem1 itc4 seed=3 start 13:42:18
+[inst1-2025-2026-sem1 itc4 seed=3] STATS algo=genetic best=199750 results=1 secs=62
+=== inst1-2025-2026-sem1 itc4 seed=3 done 13:43:22
+=== inst1-2025-2026-sem1 plain seed=4 start 13:43:22
+[inst1-2025-2026-sem1 plain seed=4] STATS algo=genetic best=155990 results=1 secs=62
+=== inst1-2025-2026-sem1 plain seed=4 done 13:44:25
+=== inst1-2025-2026-sem1 itc4 seed=4 start 13:44:25
+[inst1-2025-2026-sem1 itc4 seed=4] STATS algo=genetic best=205330 results=1 secs=62
+=== inst1-2025-2026-sem1 itc4 seed=4 done 13:45:28
+=== inst1-2025-2026-sem1 plain seed=5 start 13:45:28
+[inst1-2025-2026-sem1 plain seed=5] STATS algo=genetic best=154430 results=1 secs=62
+=== inst1-2025-2026-sem1 plain seed=5 done 13:46:32
+=== inst1-2025-2026-sem1 itc4 seed=5 start 13:46:32
+[inst1-2025-2026-sem1 itc4 seed=5] STATS algo=genetic best=176550 results=1 secs=62
+=== inst1-2025-2026-sem1 itc4 seed=5 done 13:47:36
+=== inst1-2025-2026-sem1 plain seed=6 start 13:47:36
+[inst1-2025-2026-sem1 plain seed=6] STATS algo=genetic best=152440 results=1 secs=63
+=== inst1-2025-2026-sem1 plain seed=6 done 13:48:40
+=== inst1-2025-2026-sem1 itc4 seed=6 start 13:48:40
+[inst1-2025-2026-sem1 itc4 seed=6] STATS algo=genetic best=191200 results=1 secs=62
+=== inst1-2025-2026-sem1 itc4 seed=6 done 13:49:43
+=== inst1-2025-2026-sem1 plain seed=7 start 13:49:43
+[inst1-2025-2026-sem1 plain seed=7] STATS algo=genetic best=152440 results=1 secs=62
+=== inst1-2025-2026-sem1 plain seed=7 done 13:50:47
+=== inst1-2025-2026-sem1 itc4 seed=7 start 13:50:47
+[inst1-2025-2026-sem1 itc4 seed=7] STATS algo=genetic best=199110 results=1 secs=63
+=== inst1-2025-2026-sem1 itc4 seed=7 done 13:51:51
+=== inst1-2025-2026-sem1 plain seed=8 start 13:51:51
+[inst1-2025-2026-sem1 plain seed=8] STATS algo=genetic best=153020 results=1 secs=62
+=== inst1-2025-2026-sem1 plain seed=8 done 13:52:54
+=== inst1-2025-2026-sem1 itc4 seed=8 start 13:52:54
+[inst1-2025-2026-sem1 itc4 seed=8] STATS algo=genetic best=167590 results=1 secs=62
+=== inst1-2025-2026-sem1 itc4 seed=8 done 13:53:58
+=== inst1-2025-2026-sem1 plain seed=9 start 13:53:58
+[inst1-2025-2026-sem1 plain seed=9] STATS algo=genetic best=153690 results=1 secs=62
+=== inst1-2025-2026-sem1 plain seed=9 done 13:55:01
+=== inst1-2025-2026-sem1 itc4 seed=9 start 13:55:01
+[inst1-2025-2026-sem1 itc4 seed=9] STATS algo=genetic best=185820 results=1 secs=62
+=== inst1-2025-2026-sem1 itc4 seed=9 done 13:56:05
+=== inst1-2025-2026-sem1 plain seed=10 start 13:56:05
+[inst1-2025-2026-sem1 plain seed=10] STATS algo=genetic best=152440 results=1 secs=62
+=== inst1-2025-2026-sem1 plain seed=10 done 13:57:08
+=== inst1-2025-2026-sem1 itc4 seed=10 start 13:57:08
+[inst1-2025-2026-sem1 itc4 seed=10] STATS algo=genetic best=183570 results=1 secs=62
+=== inst1-2025-2026-sem1 itc4 seed=10 done 13:58:12
+=== inst1-2025-2026-sem1 plain seed=11 start 13:58:12
+[inst1-2025-2026-sem1 plain seed=11] STATS algo=genetic best=152440 results=1 secs=62
+=== inst1-2025-2026-sem1 plain seed=11 done 13:59:15
+=== inst1-2025-2026-sem1 itc4 seed=11 start 13:59:15
+[inst1-2025-2026-sem1 itc4 seed=11] STATS algo=genetic best=206940 results=1 secs=62
+=== inst1-2025-2026-sem1 itc4 seed=11 done 14:00:19
+=== inst1-2025-2026-sem1 plain seed=12 start 14:00:19
+[inst1-2025-2026-sem1 plain seed=12] STATS algo=genetic best=152440 results=1 secs=62
+=== inst1-2025-2026-sem1 plain seed=12 done 14:01:23
+=== inst1-2025-2026-sem1 itc4 seed=12 start 14:01:23
+[inst1-2025-2026-sem1 itc4 seed=12] STATS algo=genetic best=173540 results=1 secs=62
+=== inst1-2025-2026-sem1 itc4 seed=12 done 14:02:27
+=== inst2-s3-2024-2025-sem2 plain seed=1 start 14:02:27
+[inst2-s3-2024-2025-sem2 plain seed=1] STATS algo=genetic best=332820 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 plain seed=1 done 14:03:31
+=== inst2-s3-2024-2025-sem2 itc4 seed=1 start 14:03:31
+[inst2-s3-2024-2025-sem2 itc4 seed=1] STATS algo=genetic best=1190450 results=1 secs=64
+=== inst2-s3-2024-2025-sem2 itc4 seed=1 done 14:04:36
+=== inst2-s3-2024-2025-sem2 plain seed=2 start 14:04:36
+[inst2-s3-2024-2025-sem2 plain seed=2] STATS algo=genetic best=372600 results=1 secs=64
+=== inst2-s3-2024-2025-sem2 plain seed=2 done 14:05:42
+=== inst2-s3-2024-2025-sem2 itc4 seed=2 start 14:05:42
+[inst2-s3-2024-2025-sem2 itc4 seed=2] STATS algo=genetic best=1246920 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 itc4 seed=2 done 14:06:47
+=== inst2-s3-2024-2025-sem2 plain seed=3 start 14:06:47
+[inst2-s3-2024-2025-sem2 plain seed=3] STATS algo=genetic best=392320 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 plain seed=3 done 14:07:51
+=== inst2-s3-2024-2025-sem2 itc4 seed=3 start 14:07:51
+[inst2-s3-2024-2025-sem2 itc4 seed=3] STATS algo=genetic best=952130 results=1 secs=64
+=== inst2-s3-2024-2025-sem2 itc4 seed=3 done 14:08:56
+=== inst2-s3-2024-2025-sem2 plain seed=4 start 14:08:56
+[inst2-s3-2024-2025-sem2 plain seed=4] STATS algo=genetic best=332800 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 plain seed=4 done 14:10:01
+=== inst2-s3-2024-2025-sem2 itc4 seed=4 start 14:10:01
+[inst2-s3-2024-2025-sem2 itc4 seed=4] STATS algo=genetic best=911640 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 itc4 seed=4 done 14:11:06
+=== inst2-s3-2024-2025-sem2 plain seed=5 start 14:11:06
+[inst2-s3-2024-2025-sem2 plain seed=5] STATS algo=genetic best=332800 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 plain seed=5 done 14:12:11
+=== inst2-s3-2024-2025-sem2 itc4 seed=5 start 14:12:11
+[inst2-s3-2024-2025-sem2 itc4 seed=5] STATS algo=genetic best=1153180 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 itc4 seed=5 done 14:13:15
+=== inst2-s3-2024-2025-sem2 plain seed=6 start 14:13:15
+[inst2-s3-2024-2025-sem2 plain seed=6] STATS algo=genetic best=332800 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 plain seed=6 done 14:14:20
+=== inst2-s3-2024-2025-sem2 itc4 seed=6 start 14:14:20
+[inst2-s3-2024-2025-sem2 itc4 seed=6] STATS algo=genetic best=1013170 results=1 secs=64
+=== inst2-s3-2024-2025-sem2 itc4 seed=6 done 14:15:26
+=== inst2-s3-2024-2025-sem2 plain seed=7 start 14:15:26
+[inst2-s3-2024-2025-sem2 plain seed=7] STATS algo=genetic best=332800 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 plain seed=7 done 14:16:31
+=== inst2-s3-2024-2025-sem2 itc4 seed=7 start 14:16:31
+[inst2-s3-2024-2025-sem2 itc4 seed=7] STATS algo=genetic best=830360 results=1 secs=64
+=== inst2-s3-2024-2025-sem2 itc4 seed=7 done 14:17:36
+=== inst2-s3-2024-2025-sem2 plain seed=8 start 14:17:36
+[inst2-s3-2024-2025-sem2 plain seed=8] STATS algo=genetic best=352790 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 plain seed=8 done 14:18:41
+=== inst2-s3-2024-2025-sem2 itc4 seed=8 start 14:18:41
+[inst2-s3-2024-2025-sem2 itc4 seed=8] STATS algo=genetic best=826360 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 itc4 seed=8 done 14:19:46
+=== inst2-s3-2024-2025-sem2 plain seed=9 start 14:19:46
+[inst2-s3-2024-2025-sem2 plain seed=9] STATS algo=genetic best=332800 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 plain seed=9 done 14:20:51
+=== inst2-s3-2024-2025-sem2 itc4 seed=9 start 14:20:51
+[inst2-s3-2024-2025-sem2 itc4 seed=9] STATS algo=genetic best=969950 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 itc4 seed=9 done 14:21:55
+=== inst2-s3-2024-2025-sem2 plain seed=10 start 14:21:55
+[inst2-s3-2024-2025-sem2 plain seed=10] STATS algo=genetic best=332800 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 plain seed=10 done 14:23:00
+=== inst2-s3-2024-2025-sem2 itc4 seed=10 start 14:23:00
+[inst2-s3-2024-2025-sem2 itc4 seed=10] STATS algo=genetic best=1088110 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 itc4 seed=10 done 14:24:05
+=== inst2-s3-2024-2025-sem2 plain seed=11 start 14:24:05
+[inst2-s3-2024-2025-sem2 plain seed=11] STATS algo=genetic best=332800 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 plain seed=11 done 14:25:10
+=== inst2-s3-2024-2025-sem2 itc4 seed=11 start 14:25:10
+[inst2-s3-2024-2025-sem2 itc4 seed=11] STATS algo=genetic best=611660 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 itc4 seed=11 done 14:26:15
+=== inst2-s3-2024-2025-sem2 plain seed=12 start 14:26:15
+[inst2-s3-2024-2025-sem2 plain seed=12] STATS algo=genetic best=332800 results=1 secs=63
+=== inst2-s3-2024-2025-sem2 plain seed=12 done 14:27:20
+=== inst2-s3-2024-2025-sem2 itc4 seed=12 start 14:27:20
+[inst2-s3-2024-2025-sem2 itc4 seed=12] STATS algo=genetic best=1531710 results=1 secs=64
+=== inst2-s3-2024-2025-sem2 itc4 seed=12 done 14:28:25
+AB-PAIRED-T60-DONE Fri Dec  4 14:28:25 EET 2026

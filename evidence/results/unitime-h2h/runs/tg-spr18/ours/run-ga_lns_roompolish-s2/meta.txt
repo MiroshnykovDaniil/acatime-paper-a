@@ -1,0 +1,3 @@
+rc=0 wall=64s ds=tg-spr18 seed=2 timeout=60
+xml=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/itc2019-benchmark/data/tg-spr18_reduced.xml meta=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/itc2019-benchmark/out/tg-spr18/meta.json
+STATS algo=genetic best=979238 results=1 secs=61

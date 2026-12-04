@@ -1,0 +1,31 @@
+START Thu Dec  3 17:48:04 EET 2026 dataset=tg-fal17 timeout=60 lpm=0
+[ga_lns_itcinc seed=1] [17:49:09] info: itc[0] FINISH-DIAG: bestEstimate=993464 base=992200 complete=True assigned=829/829 ilsActive=False
+[ga_lns_itcinc seed=1] [17:49:09] info: itc[0] PROFILING ms: estimate=3072 forwardCheck=103 validate=15739 unassign=3627 (dicts=3454 cls=26 mir=18 n=1532341) pattern=260 clone=5453 (root=1 groups=326 trackers=619 domains=0 maps=827 deltas=35 indexes=3428 idxrb=0 rbCalls=180626211) | flat: diffChecks=0 diffMismatch=0 verifyRuns=0 verifyDrifts=0 pre: skip=0 tBusy=0 gBusy=0 shadowOk=0 shadowFail=0 staleRebuilds=0 idxRebuilds=0
+[ga_lns_itcinc seed=1] [17:49:09] info: itc[0] CHEAP-PROFILING: estimates=0 scriptCalls=0 fullRuns=0 | ms: build=0 cloneFor=0 processDirty=0 (consume=0 recompute=0 script=0) verify=0 total=0
+[ga_lns_itcinc seed=1] STATS algo=genetic best=993464 results=1 secs=61
+[ga_lns_itcinc seed=1 done 17:49:10]
+[ga_lns_roompolish seed=1] [17:50:16] info: itc[0] FINISH-DIAG: bestEstimate=993588 base=992200 complete=True assigned=829/829 ilsActive=False
+[ga_lns_roompolish seed=1] [17:50:16] info: itc[0] PROFILING ms: estimate=2848 forwardCheck=99 validate=16854 unassign=3450 (dicts=3288 cls=25 mir=19 n=1399380) pattern=254 clone=4882 (root=1 groups=288 trackers=550 domains=0 maps=834 deltas=34 indexes=3015 idxrb=0 rbCalls=189748792) | flat: diffChecks=0 diffMismatch=0 verifyRuns=0 verifyDrifts=0 pre: skip=0 tBusy=0 gBusy=0 shadowOk=0 shadowFail=0 staleRebuilds=0 idxRebuilds=0
+[ga_lns_roompolish seed=1] [17:50:16] info: itc[0] CHEAP-PROFILING: estimates=0 scriptCalls=0 fullRuns=0 | ms: build=0 cloneFor=0 processDirty=0 (consume=0 recompute=0 script=0) verify=0 total=0
+[ga_lns_roompolish seed=1] STATS algo=genetic best=993588 results=1 secs=61
+[ga_lns_roompolish seed=1 done 17:50:16]
+[ga_lns_itcinc seed=2] [17:51:22] info: itc[0] FINISH-DIAG: bestEstimate=993444 base=992200 complete=True assigned=829/829 ilsActive=False
+[ga_lns_itcinc seed=2] [17:51:22] info: itc[0] PROFILING ms: estimate=3197 forwardCheck=115 validate=15062 unassign=3814 (dicts=3655 cls=25 mir=21 n=1503656) pattern=281 clone=5656 (root=2 groups=341 trackers=671 domains=0 maps=957 deltas=43 indexes=3438 idxrb=0 rbCalls=169653892) | flat: diffChecks=0 diffMismatch=0 verifyRuns=0 verifyDrifts=0 pre: skip=0 tBusy=0 gBusy=0 shadowOk=0 shadowFail=0 staleRebuilds=0 idxRebuilds=0
+[ga_lns_itcinc seed=2] [17:51:22] info: itc[0] CHEAP-PROFILING: estimates=0 scriptCalls=0 fullRuns=0 | ms: build=0 cloneFor=0 processDirty=0 (consume=0 recompute=0 script=0) verify=0 total=0
+[ga_lns_itcinc seed=2] STATS algo=genetic best=993444 results=1 secs=61
+[ga_lns_itcinc seed=2 done 17:51:23]
+[ga_lns_roompolish seed=2] [17:52:29] info: itc[0] FINISH-DIAG: bestEstimate=993661 base=992200 complete=True assigned=829/829 ilsActive=False
+[ga_lns_roompolish seed=2] [17:52:29] info: itc[0] PROFILING ms: estimate=2998 forwardCheck=107 validate=15463 unassign=3544 (dicts=3381 cls=26 mir=20 n=1479159) pattern=254 clone=5307 (root=1 groups=335 trackers=593 domains=0 maps=897 deltas=38 indexes=3229 idxrb=0 rbCalls=173922228) | flat: diffChecks=0 diffMismatch=0 verifyRuns=0 verifyDrifts=0 pre: skip=0 tBusy=0 gBusy=0 shadowOk=0 shadowFail=0 staleRebuilds=0 idxRebuilds=0
+[ga_lns_roompolish seed=2] [17:52:29] info: itc[0] CHEAP-PROFILING: estimates=0 scriptCalls=0 fullRuns=0 | ms: build=0 cloneFor=0 processDirty=0 (consume=0 recompute=0 script=0) verify=0 total=0
+[ga_lns_roompolish seed=2] STATS algo=genetic best=993661 results=1 secs=61
+[ga_lns_roompolish seed=2 done 17:52:29]
+[ga_lns_itcinc seed=3] [17:53:35] info: itc[0] FINISH-DIAG: bestEstimate=993316 base=992200 complete=True assigned=829/829 ilsActive=False
+[ga_lns_itcinc seed=3] [17:53:35] info: itc[0] PROFILING ms: estimate=2906 forwardCheck=99 validate=15519 unassign=3684 (dicts=3527 cls=26 mir=22 n=1384422) pattern=252 clone=5967 (root=1 groups=387 trackers=642 domains=0 maps=1069 deltas=60 indexes=3545 idxrb=0 rbCalls=152407919) | flat: diffChecks=0 diffMismatch=0 verifyRuns=0 verifyDrifts=0 pre: skip=0 tBusy=0 gBusy=0 shadowOk=0 shadowFail=0 staleRebuilds=0 idxRebuilds=0
+[ga_lns_itcinc seed=3] [17:53:35] info: itc[0] CHEAP-PROFILING: estimates=0 scriptCalls=0 fullRuns=0 | ms: build=0 cloneFor=0 processDirty=0 (consume=0 recompute=0 script=0) verify=0 total=0
+[ga_lns_itcinc seed=3] STATS algo=genetic best=993316 results=1 secs=61
+[ga_lns_itcinc seed=3 done 17:53:36]
+[ga_lns_roompolish seed=3] [17:54:41] info: itc[0] FINISH-DIAG: bestEstimate=993678 base=992200 complete=True assigned=829/829 ilsActive=False
+[ga_lns_roompolish seed=3] [17:54:41] info: itc[0] PROFILING ms: estimate=2927 forwardCheck=114 validate=15967 unassign=3728 (dicts=3563 cls=26 mir=19 n=1459989) pattern=248 clone=5220 (root=3 groups=301 trackers=604 domains=0 maps=826 deltas=31 indexes=3290 idxrb=0 rbCalls=184229056) | flat: diffChecks=0 diffMismatch=0 verifyRuns=0 verifyDrifts=0 pre: skip=0 tBusy=0 gBusy=0 shadowOk=0 shadowFail=0 staleRebuilds=0 idxRebuilds=0
+[ga_lns_roompolish seed=3] [17:54:41] info: itc[0] CHEAP-PROFILING: estimates=0 scriptCalls=0 fullRuns=0 | ms: build=0 cloneFor=0 processDirty=0 (consume=0 recompute=0 script=0) verify=0 total=0
+[ga_lns_roompolish seed=3] STATS algo=genetic best=993678 results=1 secs=61
+[ga_lns_roompolish seed=3 done 17:54:42]

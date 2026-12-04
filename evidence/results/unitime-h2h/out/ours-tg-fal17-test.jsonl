@@ -1,0 +1,2 @@
+{"name": "run-ga_lns_roompolish-s1", "variant": "direct", "feasible": true, "hard_violations": 0, "n_violations": 0, "roomsearch_conflicts": 0, "cost_time": 2448, "cost_room": 140, "cost_distribution": 65, "cost_student": 0, "cost_total": 6336}
+{"name": "run-ga_lns_roompolish-s1", "variant": "+roomopt", "feasible": true, "hard_violations": 0, "n_violations": 0, "roomsearch_conflicts": 0, "used_roomfeedback": false, "fb_moved": null, "roomopt_skipped": false, "cost_time": 2448, "cost_room": 140, "cost_distribution": 65, "cost_student": 0, "cost_total": 6336}

@@ -1,0 +1,2 @@
+rc=0 wall=67s cfg=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-spr18/unitime-t60-s3/cfg.cfg
+outdir=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-spr18/unitime-t60-s3/out/261203_220941/

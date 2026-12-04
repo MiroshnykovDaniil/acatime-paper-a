@@ -1,0 +1,15 @@
+groups=711 slots=829 classrooms=23 maxPairs=11
+days=98
+scripts compiled in 4.5s (scheduleEst=1 slotValueEst=1 unitary=1 validators=1)
+running genetic ...
+[23:23:00] info: itc[0] Початок розрахунку. Кількість ітерацій: 1. Кількість паралельних обчислень: 1
+[23:28:00] warn: itc[0] alg-46afa956-1361-4163-b060-1675fe559d35: Скасування роботи алгоритму
+[23:28:00] warn: itc[0]    Останній шаг: 272
+[23:28:00] warn: itc[0]    Останній слот: cls#262 partners#173 own#262,cluSA#3000000,cluSA#3000025
+[23:28:00] warn: itc[0]    Останнє призначення: cls#206 partners#198 own#206,cluSA#3000000,cluSA#3000007
+[23:28:00] info: itc[0] alg-46afa956-1361-4163-b060-1675fe559d35 (start:59ms next slot:17270ms candidateDomains:20533ms ValidateAssignment:9909ms assign:156ms ApplySynchronizedDomainPattern:189ms ForwardCheck:251182ms end:84ms RestoreRejectedDomains:404ms unassign:203ms finish False:2ms All:299995ms)
+[23:28:00] info: itc[0] Обчислення алгоритму було перервано через таймаут або зовнішнє скасування
+[23:28:00] info: itc[0] Завершено розрахунку. Кількість успішних результатів: 0, Найкращий результат: 0
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/experiments/learned-search/data/unitime-h2h/runs/tg-fal17-cold-noseed/run-t300-s1/run-genetic-20261203-212800.json
+results=0 bestEst=0 runTime=300.6s
+STATS algo=genetic best=-2147483648 results=0 secs=301

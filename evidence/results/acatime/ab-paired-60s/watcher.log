@@ -1,0 +1,5 @@
+Fri Dec  4 13:36:59 EET 2026 lpm=0 ac=1
+Fri Dec  4 13:36:59 EET 2026 lpm=0 on AC -> starting A/B
+inst1-2025-2026-sem1: n=12 plain_mean=153058 itc4_mean=189513 mean_gain=+23.82% wins=12/12
+inst2-s3-2024-2025-sem2: n=12 plain_mean=342744 itc4_mean=1027137 mean_gain=+200.51% wins=12/12
+Fri Dec  4 14:28:25 EET 2026 A/B finished rc=0

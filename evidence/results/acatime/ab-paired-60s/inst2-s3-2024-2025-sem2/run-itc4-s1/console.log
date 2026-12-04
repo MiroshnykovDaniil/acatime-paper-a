@@ -1,0 +1,718 @@
+groups=992 slots=10363 classrooms=48 maxPairs=4
+days=138
+scripts compiled in 1.3s (scheduleEst=6 slotValueEst=2 unitary=7 validators=0)
+running genetic ...
+[14:03:35] info: itc[0] Початок розрахунку. Кількість ітерацій: 1. Кількість паралельних обчислень: 1
+[14:03:36] info: itc[0] alg-07e3246e-41e6-48b0-aa44-948f70821c4a: werird System.Collections.Generic.List`1[AcaTime.ScheduleCommon.Models.Calc.ScheduleSlotDTO]
+[14:03:36] info: itc[0] alg-07e3246e-41e6-48b0-aa44-948f70821c4a: Schedule points 332800
+[14:03:36] info: itc[0] alg-07e3246e-41e6-48b0-aa44-948f70821c4a (start:8ms next slot:268ms candidateDomains:134ms ValidateAssignment:4ms assign:2ms ApplySynchronizedDomainPattern:105ms ForwardCheck:469ms RestoreRejectedDomains:0ms unassign:0ms total estimation:49ms finish True:1ms All:1045ms)
+[14:03:36] info: itc[0] Завершено розрахунку. Кількість успішних результатів: 1, Найкращий результат: 332800
+[14:03:36] info: itc[0] Population seeds: 1/1, мінімальний score гілки 282880
+[14:03:36] info: itc[0] Початок розрахунку. Кількість гілок: 1. Кількість ітерацій: 1. Кількість паралельних обчислень: 1
+[14:03:36] info: itc[0] Genetic lane: population-best, стартовий score 332800
+[14:03:37] info: itc[0] CheapEval: правило 47 'Бонус за вільний день для студентів' -> сімейство 'studentGroup', клітинок 3449
+[14:03:37] info: itc[0] CheapEval: правило 48 'Бонус за вільні дні викладачів' -> сімейство 'teacher', клітинок 6574
+[14:03:37] info: itc[0] CheapEval: правило 49 'Штраф за більше 3 пар в день' -> сімейство 'studentGroup', клітинок 3453
+[14:03:37] info: itc[0] CheapEval: правило 50 'Штраф за вікна між парами для студентів' -> сімейство 'studentGroup', клітинок 3458
+[14:03:37] info: itc[0] CheapEval: правило 51 'Штраф за вікна у розкладі викладачів' -> сімейство 'teacher', клітинок 6593
+[14:03:38] info: itc[0] CheapEval: правило 52 'Штраф коли група не повністю зайнята на парі' -> сімейство 'studentGroup', клітинок 3464
+[14:03:38] info: itc[0] CheapEval: готово за 1672мс; 47=studentGroup, 48=teacher, 49=studentGroup, 50=studentGroup, 51=teacher, 52=studentGroup
+[14:03:38] info: itc[0] ПОЧАТОК ГЕН АЛГОРИТМУ. КІЛЬКІСТЬ ІТЕРАЦІЙ 100000
+[14:03:38] info: itc[0] OP:9 time:11ms reward:0 attempts:1 totalReward:0
+[14:03:38] info: itc[0] ПІСЛЯ МУТ. №0 МАЄМО: 332800 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:38] info: itc[0] OP:10 time:1ms reward:0 attempts:1 totalReward:0
+[14:03:38] info: itc[0] ПІСЛЯ МУТ. №1 МАЄМО: 332800 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:38] info: itc[0] OP:11 time:189ms reward:0 attempts:1 totalReward:0
+[14:03:38] info: itc[0] ПІСЛЯ МУТ. №2 МАЄМО: 332800 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:39] info: itc[0] OP:12 time:689ms reward:0 attempts:1 totalReward:0
+[14:03:39] info: itc[0] ПІСЛЯ МУТ. №3 МАЄМО: 332800 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:39] info: itc[0] OP:9 time:4ms reward:0 attempts:2 totalReward:0
+[14:03:39] info: itc[0] ПІСЛЯ МУТ. №4 МАЄМО: 332800 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:39] info: itc[0] OP:10 time:22ms reward:0 attempts:2 totalReward:0
+[14:03:39] info: itc[0] ПІСЛЯ МУТ. №5 МАЄМО: 332800 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:39] info: itc[0] OP:11 time:122ms reward:0 attempts:2 totalReward:0
+[14:03:39] info: itc[0] ПІСЛЯ МУТ. №6 МАЄМО: 332800 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:39] info: itc[0] OP:12 time:407ms reward:260 attempts:2 totalReward:260
+[14:03:39] info: itc[0] ПІСЛЯ МУТ. №7 МАЄМО: 333060 | АБО 260 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:39] info: itc[0] OP:9 time:15ms reward:40 attempts:3 totalReward:40
+[14:03:39] info: itc[0] ПІСЛЯ МУТ. №8 МАЄМО: 333100 | АБО 40 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:39] info: itc[0] OP:10 time:2ms reward:0 attempts:3 totalReward:0
+[14:03:39] info: itc[0] ПІСЛЯ МУТ. №9 МАЄМО: 333100 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:39] info: itc[0] OP:11 time:101ms reward:0 attempts:3 totalReward:0
+[14:03:39] info: itc[0] ПІСЛЯ МУТ. №10 МАЄМО: 333100 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:40] info: itc[0] OP:12 time:493ms reward:0 attempts:3 totalReward:260
+[14:03:40] info: itc[0] ПІСЛЯ МУТ. №11 МАЄМО: 333100 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:40] info: itc[0] OP:9 time:6ms reward:0 attempts:4 totalReward:40
+[14:03:40] info: itc[0] ПІСЛЯ МУТ. №12 МАЄМО: 333100 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:40] info: itc[0] OP:10 time:0ms reward:0 attempts:4 totalReward:0
+[14:03:40] info: itc[0] ПІСЛЯ МУТ. №13 МАЄМО: 333100 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:40] info: itc[0] OP:11 time:130ms reward:0 attempts:4 totalReward:0
+[14:03:40] info: itc[0] ПІСЛЯ МУТ. №14 МАЄМО: 333100 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:41] info: itc[0] OP:12 time:570ms reward:650 attempts:4 totalReward:910
+[14:03:41] info: itc[0] ПІСЛЯ МУТ. №15 МАЄМО: 333750 | АБО 650 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:41] info: itc[0] OP:9 time:7ms reward:160 attempts:5 totalReward:200
+[14:03:41] info: itc[0] ПІСЛЯ МУТ. №16 МАЄМО: 333910 | АБО 160 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:41] info: itc[0] OP:10 time:0ms reward:0 attempts:5 totalReward:0
+[14:03:41] info: itc[0] ПІСЛЯ МУТ. №17 МАЄМО: 333910 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:41] info: itc[0] OP:11 time:136ms reward:0 attempts:5 totalReward:0
+[14:03:41] info: itc[0] ПІСЛЯ МУТ. №18 МАЄМО: 333910 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:41] info: itc[0] OP:12 time:403ms reward:30 attempts:5 totalReward:940
+[14:03:41] info: itc[0] ПІСЛЯ МУТ. №19 МАЄМО: 333940 | АБО 30 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:41] info: itc[0] OP:9 time:29ms reward:60 attempts:6 totalReward:260
+[14:03:41] info: itc[0] ПІСЛЯ МУТ. №20 МАЄМО: 334000 | АБО 60 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:41] info: itc[0] OP:10 time:1ms reward:0 attempts:6 totalReward:0
+[14:03:41] info: itc[0] ПІСЛЯ МУТ. №21 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:41] info: itc[0] OP:11 time:108ms reward:0 attempts:6 totalReward:0
+[14:03:41] info: itc[0] ПІСЛЯ МУТ. №22 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:42] info: itc[0] OP:12 time:451ms reward:0 attempts:6 totalReward:940
+[14:03:42] info: itc[0] ПІСЛЯ МУТ. №23 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:42] info: itc[0] OP:9 time:4ms reward:0 attempts:7 totalReward:260
+[14:03:42] info: itc[0] ПІСЛЯ МУТ. №24 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:42] info: itc[0] OP:10 time:1ms reward:0 attempts:7 totalReward:0
+[14:03:42] info: itc[0] ПІСЛЯ МУТ. №25 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:42] info: itc[0] OP:11 time:79ms reward:0 attempts:7 totalReward:0
+[14:03:42] info: itc[0] ПІСЛЯ МУТ. №26 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:42] info: itc[0] OP:12 time:515ms reward:0 attempts:7 totalReward:940
+[14:03:42] info: itc[0] ПІСЛЯ МУТ. №27 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:42] info: itc[0] OP:9 time:33ms reward:0 attempts:8 totalReward:260
+[14:03:42] info: itc[0] ПІСЛЯ МУТ. №28 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:42] info: itc[0] OP:10 time:1ms reward:0 attempts:8 totalReward:0
+[14:03:42] info: itc[0] ПІСЛЯ МУТ. №29 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:43] info: itc[0] OP:11 time:147ms reward:0 attempts:8 totalReward:0
+[14:03:43] info: itc[0] ПІСЛЯ МУТ. №30 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:43] info: itc[0] OP:12 time:544ms reward:0 attempts:8 totalReward:940
+[14:03:43] info: itc[0] ПІСЛЯ МУТ. №31 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:43] info: itc[0] OP:9 time:5ms reward:0 attempts:9 totalReward:260
+[14:03:43] info: itc[0] ПІСЛЯ МУТ. №32 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:43] info: itc[0] ILS: епізод 1: приймаємо втрату 334000 -> 334000 (perturb 2 серій), бюджет 20 іт.
+[14:03:43] info: itc[0] OP:10 time:4ms reward:0 attempts:9 totalReward:0
+[14:03:43] info: itc[0] ПІСЛЯ МУТ. №33 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:43] info: itc[0] ILS: базис досяг рівня best (334000) — продовжуємо звичайний пошук
+[14:03:43] info: itc[0] OP:11 time:142ms reward:0 attempts:9 totalReward:0
+[14:03:43] info: itc[0] ПІСЛЯ МУТ. №34 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:44] info: itc[0] OP:12 time:442ms reward:0 attempts:9 totalReward:940
+[14:03:44] info: itc[0] ПІСЛЯ МУТ. №35 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:44] info: itc[0] OP:9 time:6ms reward:0 attempts:10 totalReward:260
+[14:03:44] info: itc[0] ПІСЛЯ МУТ. №36 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:44] info: itc[0] OP:10 time:2ms reward:0 attempts:10 totalReward:0
+[14:03:44] info: itc[0] ПІСЛЯ МУТ. №37 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:44] info: itc[0] OP:11 time:126ms reward:0 attempts:10 totalReward:0
+[14:03:44] info: itc[0] ПІСЛЯ МУТ. №38 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:45] info: itc[0] OP:12 time:665ms reward:0 attempts:10 totalReward:940
+[14:03:45] info: itc[0] ПІСЛЯ МУТ. №39 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:45] info: itc[0] OP:9 time:4ms reward:0 attempts:11 totalReward:260
+[14:03:45] info: itc[0] ПІСЛЯ МУТ. №40 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:45] info: itc[0] OP:10 time:0ms reward:0 attempts:11 totalReward:0
+[14:03:45] info: itc[0] ПІСЛЯ МУТ. №41 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:45] info: itc[0] OP:11 time:166ms reward:0 attempts:11 totalReward:0
+[14:03:45] info: itc[0] ПІСЛЯ МУТ. №42 МАЄМО: 334000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:45] info: itc[0] OP:12 time:473ms reward:19050 attempts:11 totalReward:19990
+[14:03:45] info: itc[0] ПІСЛЯ МУТ. №43 МАЄМО: 353050 | АБО 19050 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:45] info: itc[0] OP:9 time:7ms reward:0 attempts:12 totalReward:260
+[14:03:45] info: itc[0] ПІСЛЯ МУТ. №44 МАЄМО: 353050 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:45] info: itc[0] OP:10 time:0ms reward:0 attempts:12 totalReward:0
+[14:03:45] info: itc[0] ПІСЛЯ МУТ. №45 МАЄМО: 353050 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:45] info: itc[0] OP:11 time:140ms reward:0 attempts:12 totalReward:0
+[14:03:45] info: itc[0] ПІСЛЯ МУТ. №46 МАЄМО: 353050 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:46] info: itc[0] OP:12 time:417ms reward:0 attempts:12 totalReward:19990
+[14:03:46] info: itc[0] ПІСЛЯ МУТ. №47 МАЄМО: 353050 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:46] info: itc[0] OP:9 time:27ms reward:0 attempts:13 totalReward:260
+[14:03:46] info: itc[0] ПІСЛЯ МУТ. №48 МАЄМО: 353050 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:46] info: itc[0] OP:10 time:0ms reward:0 attempts:13 totalReward:0
+[14:03:46] info: itc[0] ПІСЛЯ МУТ. №49 МАЄМО: 353050 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:46] info: itc[0] OP:11 time:74ms reward:0 attempts:13 totalReward:0
+[14:03:46] info: itc[0] ПІСЛЯ МУТ. №50 МАЄМО: 353050 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:46] info: itc[0] OP:12 time:528ms reward:18210 attempts:13 totalReward:38200
+[14:03:46] info: itc[0] ПІСЛЯ МУТ. №51 МАЄМО: 371260 | АБО 18210 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:46] info: itc[0] OP:9 time:4ms reward:0 attempts:14 totalReward:260
+[14:03:46] info: itc[0] ПІСЛЯ МУТ. №52 МАЄМО: 371260 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:46] info: itc[0] OP:10 time:1ms reward:0 attempts:14 totalReward:0
+[14:03:46] info: itc[0] ПІСЛЯ МУТ. №53 МАЄМО: 371260 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:47] info: itc[0] OP:11 time:177ms reward:0 attempts:14 totalReward:0
+[14:03:47] info: itc[0] ПІСЛЯ МУТ. №54 МАЄМО: 371260 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:47] info: itc[0] OP:12 time:612ms reward:0 attempts:14 totalReward:38200
+[14:03:47] info: itc[0] ПІСЛЯ МУТ. №55 МАЄМО: 371260 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:47] info: itc[0] OP:9 time:31ms reward:40 attempts:15 totalReward:300
+[14:03:47] info: itc[0] ПІСЛЯ МУТ. №56 МАЄМО: 371300 | АБО 40 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:47] info: itc[0] OP:10 time:7ms reward:0 attempts:15 totalReward:0
+[14:03:47] info: itc[0] ПІСЛЯ МУТ. №57 МАЄМО: 371300 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:47] info: itc[0] OP:11 time:94ms reward:0 attempts:15 totalReward:0
+[14:03:47] info: itc[0] ПІСЛЯ МУТ. №58 МАЄМО: 371300 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:48] info: itc[0] OP:12 time:535ms reward:0 attempts:15 totalReward:38200
+[14:03:48] info: itc[0] ПІСЛЯ МУТ. №59 МАЄМО: 371300 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:48] info: itc[0] OP:9 time:4ms reward:0 attempts:16 totalReward:300
+[14:03:48] info: itc[0] ПІСЛЯ МУТ. №60 МАЄМО: 371300 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:48] info: itc[0] OP:10 time:0ms reward:0 attempts:16 totalReward:0
+[14:03:48] info: itc[0] ПІСЛЯ МУТ. №61 МАЄМО: 371300 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:48] info: itc[0] OP:11 time:160ms reward:0 attempts:16 totalReward:0
+[14:03:48] info: itc[0] ПІСЛЯ МУТ. №62 МАЄМО: 371300 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:49] info: itc[0] OP:12 time:651ms reward:0 attempts:16 totalReward:38200
+[14:03:49] info: itc[0] ПІСЛЯ МУТ. №63 МАЄМО: 371300 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:49] info: itc[0] OP:9 time:2ms reward:0 attempts:17 totalReward:300
+[14:03:49] info: itc[0] ПІСЛЯ МУТ. №64 МАЄМО: 371300 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:49] info: itc[0] OP:10 time:27ms reward:0 attempts:17 totalReward:0
+[14:03:49] info: itc[0] ПІСЛЯ МУТ. №65 МАЄМО: 371300 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:49] info: itc[0] OP:11 time:98ms reward:0 attempts:17 totalReward:0
+[14:03:49] info: itc[0] ПІСЛЯ МУТ. №66 МАЄМО: 371300 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:49] info: itc[0] OP:12 time:450ms reward:560 attempts:17 totalReward:38760
+[14:03:49] info: itc[0] ПІСЛЯ МУТ. №67 МАЄМО: 371860 | АБО 560 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:49] info: itc[0] OP:9 time:6ms reward:0 attempts:18 totalReward:300
+[14:03:49] info: itc[0] ПІСЛЯ МУТ. №68 МАЄМО: 371860 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:49] info: itc[0] OP:10 time:1ms reward:0 attempts:18 totalReward:0
+[14:03:49] info: itc[0] ПІСЛЯ МУТ. №69 МАЄМО: 371860 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:49] info: itc[0] OP:11 time:68ms reward:0 attempts:18 totalReward:0
+[14:03:49] info: itc[0] ПІСЛЯ МУТ. №70 МАЄМО: 371860 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:50] info: itc[0] OP:12 time:593ms reward:0 attempts:18 totalReward:38760
+[14:03:50] info: itc[0] ПІСЛЯ МУТ. №71 МАЄМО: 371860 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:50] info: itc[0] OP:9 time:7ms reward:20000 attempts:19 totalReward:20300
+[14:03:50] info: itc[0] ПІСЛЯ МУТ. №72 МАЄМО: 391860 | АБО 20000 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:50] info: itc[0] OP:10 time:1ms reward:0 attempts:19 totalReward:0
+[14:03:50] info: itc[0] ПІСЛЯ МУТ. №73 МАЄМО: 391860 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:50] info: itc[0] OP:11 time:120ms reward:0 attempts:19 totalReward:0
+[14:03:50] info: itc[0] ПІСЛЯ МУТ. №74 МАЄМО: 391860 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:51] info: itc[0] OP:12 time:574ms reward:0 attempts:19 totalReward:38760
+[14:03:51] info: itc[0] ПІСЛЯ МУТ. №75 МАЄМО: 391860 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:51] info: itc[0] OP:9 time:4ms reward:0 attempts:20 totalReward:20300
+[14:03:51] info: itc[0] ПІСЛЯ МУТ. №76 МАЄМО: 391860 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:51] info: itc[0] OP:10 time:1ms reward:0 attempts:20 totalReward:0
+[14:03:51] info: itc[0] ПІСЛЯ МУТ. №77 МАЄМО: 391860 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:51] info: itc[0] OP:11 time:106ms reward:0 attempts:20 totalReward:0
+[14:03:51] info: itc[0] ПІСЛЯ МУТ. №78 МАЄМО: 391860 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:51] info: itc[0] OP:12 time:534ms reward:0 attempts:20 totalReward:38760
+[14:03:51] info: itc[0] ПІСЛЯ МУТ. №79 МАЄМО: 391860 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:51] info: itc[0] OP:9 time:28ms reward:100 attempts:21 totalReward:20400
+[14:03:51] info: itc[0] ПІСЛЯ МУТ. №80 МАЄМО: 391960 | АБО 100 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:51] info: itc[0] OP:10 time:13ms reward:0 attempts:21 totalReward:0
+[14:03:51] info: itc[0] ПІСЛЯ МУТ. №81 МАЄМО: 391960 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:52] info: itc[0] OP:11 time:178ms reward:0 attempts:21 totalReward:0
+[14:03:52] info: itc[0] ПІСЛЯ МУТ. №82 МАЄМО: 391960 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:52] info: itc[0] OP:12 time:456ms reward:520 attempts:21 totalReward:39280
+[14:03:52] info: itc[0] ПІСЛЯ МУТ. №83 МАЄМО: 392480 | АБО 520 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:52] info: itc[0] OP:9 time:2ms reward:0 attempts:22 totalReward:20400
+[14:03:52] info: itc[0] ПІСЛЯ МУТ. №84 МАЄМО: 392480 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:52] info: itc[0] OP:10 time:4ms reward:0 attempts:22 totalReward:0
+[14:03:52] info: itc[0] ПІСЛЯ МУТ. №85 МАЄМО: 392480 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:52] info: itc[0] OP:11 time:105ms reward:0 attempts:22 totalReward:0
+[14:03:52] info: itc[0] ПІСЛЯ МУТ. №86 МАЄМО: 392480 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:53] info: itc[0] OP:12 time:503ms reward:278030 attempts:22 totalReward:317310
+[14:03:53] info: itc[0] ПІСЛЯ МУТ. №87 МАЄМО: 670510 | АБО 278030 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:53] info: itc[0] OP:9 time:8ms reward:0 attempts:23 totalReward:20400
+[14:03:53] info: itc[0] ПІСЛЯ МУТ. №88 МАЄМО: 670510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:53] info: itc[0] OP:10 time:0ms reward:0 attempts:23 totalReward:0
+[14:03:53] info: itc[0] ПІСЛЯ МУТ. №89 МАЄМО: 670510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:53] info: itc[0] OP:11 time:123ms reward:0 attempts:23 totalReward:0
+[14:03:53] info: itc[0] ПІСЛЯ МУТ. №90 МАЄМО: 670510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:53] info: itc[0] OP:12 time:504ms reward:0 attempts:23 totalReward:317310
+[14:03:53] info: itc[0] ПІСЛЯ МУТ. №91 МАЄМО: 670510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:53] info: itc[0] OP:9 time:4ms reward:0 attempts:24 totalReward:20400
+[14:03:53] info: itc[0] ПІСЛЯ МУТ. №92 МАЄМО: 670510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:53] info: itc[0] OP:10 time:0ms reward:0 attempts:24 totalReward:0
+[14:03:53] info: itc[0] ПІСЛЯ МУТ. №93 МАЄМО: 670510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:54] info: itc[0] OP:11 time:180ms reward:0 attempts:24 totalReward:0
+[14:03:54] info: itc[0] ПІСЛЯ МУТ. №94 МАЄМО: 670510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:54] info: itc[0] OP:12 time:535ms reward:0 attempts:24 totalReward:317310
+[14:03:54] info: itc[0] ПІСЛЯ МУТ. №95 МАЄМО: 670510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:54] info: itc[0] OP:9 time:32ms reward:19740 attempts:25 totalReward:40140
+[14:03:54] info: itc[0] ПІСЛЯ МУТ. №96 МАЄМО: 690250 | АБО 19740 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:54] info: itc[0] OP:10 time:0ms reward:0 attempts:25 totalReward:0
+[14:03:54] info: itc[0] ПІСЛЯ МУТ. №97 МАЄМО: 690250 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:54] info: itc[0] OP:11 time:57ms reward:18130 attempts:25 totalReward:18130
+[14:03:54] info: itc[0] ПІСЛЯ МУТ. №98 МАЄМО: 708380 | АБО 18130 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:55] info: itc[0] OP:12 time:522ms reward:20 attempts:25 totalReward:317330
+[14:03:55] info: itc[0] ПІСЛЯ МУТ. №99 МАЄМО: 708400 | АБО 20 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:55] info: itc[0] OP:9 time:31ms reward:0 attempts:26 totalReward:40140
+[14:03:55] info: itc[0] ПІСЛЯ МУТ. №100 МАЄМО: 708400 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:55] info: itc[0] OP:10 time:0ms reward:0 attempts:26 totalReward:0
+[14:03:55] info: itc[0] ПІСЛЯ МУТ. №101 МАЄМО: 708400 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:55] info: itc[0] OP:11 time:96ms reward:0 attempts:26 totalReward:18130
+[14:03:55] info: itc[0] ПІСЛЯ МУТ. №102 МАЄМО: 708400 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:55] info: itc[0] OP:12 time:524ms reward:0 attempts:26 totalReward:317330
+[14:03:55] info: itc[0] ПІСЛЯ МУТ. №103 МАЄМО: 708400 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:55] info: itc[0] OP:9 time:3ms reward:0 attempts:27 totalReward:40140
+[14:03:55] info: itc[0] ПІСЛЯ МУТ. №104 МАЄМО: 708400 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:55] info: itc[0] OP:10 time:0ms reward:0 attempts:27 totalReward:0
+[14:03:55] info: itc[0] ПІСЛЯ МУТ. №105 МАЄМО: 708400 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:56] info: itc[0] OP:11 time:189ms reward:0 attempts:27 totalReward:18130
+[14:03:56] info: itc[0] ПІСЛЯ МУТ. №106 МАЄМО: 708400 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:56] info: itc[0] OP:12 time:531ms reward:0 attempts:27 totalReward:317330
+[14:03:56] info: itc[0] ПІСЛЯ МУТ. №107 МАЄМО: 708400 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:56] info: itc[0] OP:9 time:5ms reward:39700 attempts:28 totalReward:79840
+[14:03:56] info: itc[0] ПІСЛЯ МУТ. №108 МАЄМО: 748100 | АБО 39700 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:56] info: itc[0] OP:10 time:4ms reward:0 attempts:28 totalReward:0
+[14:03:56] info: itc[0] ПІСЛЯ МУТ. №109 МАЄМО: 748100 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:56] info: itc[0] OP:11 time:93ms reward:0 attempts:28 totalReward:18130
+[14:03:56] info: itc[0] ПІСЛЯ МУТ. №110 МАЄМО: 748100 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:57] info: itc[0] OP:12 time:634ms reward:580 attempts:28 totalReward:317910
+[14:03:57] info: itc[0] ПІСЛЯ МУТ. №111 МАЄМО: 748680 | АБО 580 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:57] info: itc[0] OP:9 time:6ms reward:0 attempts:29 totalReward:79840
+[14:03:57] info: itc[0] ПІСЛЯ МУТ. №112 МАЄМО: 748680 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:57] info: itc[0] OP:10 time:2ms reward:0 attempts:29 totalReward:0
+[14:03:57] info: itc[0] ПІСЛЯ МУТ. №113 МАЄМО: 748680 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:57] info: itc[0] OP:11 time:133ms reward:0 attempts:29 totalReward:18130
+[14:03:57] info: itc[0] ПІСЛЯ МУТ. №114 МАЄМО: 748680 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:58] info: itc[0] OP:12 time:531ms reward:0 attempts:29 totalReward:317910
+[14:03:58] info: itc[0] ПІСЛЯ МУТ. №115 МАЄМО: 748680 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:58] info: itc[0] OP:9 time:28ms reward:60 attempts:30 totalReward:79900
+[14:03:58] info: itc[0] ПІСЛЯ МУТ. №116 МАЄМО: 748740 | АБО 60 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:58] info: itc[0] OP:10 time:1ms reward:0 attempts:30 totalReward:0
+[14:03:58] info: itc[0] ПІСЛЯ МУТ. №117 МАЄМО: 748740 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:58] info: itc[0] OP:11 time:160ms reward:0 attempts:30 totalReward:18130
+[14:03:58] info: itc[0] ПІСЛЯ МУТ. №118 МАЄМО: 748740 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:58] info: itc[0] OP:12 time:517ms reward:0 attempts:30 totalReward:317910
+[14:03:58] info: itc[0] ПІСЛЯ МУТ. №119 МАЄМО: 748740 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:58] info: itc[0] OP:9 time:26ms reward:0 attempts:31 totalReward:79900
+[14:03:58] info: itc[0] ПІСЛЯ МУТ. №120 МАЄМО: 748740 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:58] info: itc[0] OP:10 time:1ms reward:0 attempts:31 totalReward:0
+[14:03:58] info: itc[0] ПІСЛЯ МУТ. №121 МАЄМО: 748740 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:59] info: itc[0] OP:11 time:118ms reward:0 attempts:31 totalReward:18130
+[14:03:59] info: itc[0] ПІСЛЯ МУТ. №122 МАЄМО: 748740 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:59] info: itc[0] OP:12 time:435ms reward:0 attempts:31 totalReward:317910
+[14:03:59] info: itc[0] ПІСЛЯ МУТ. №123 МАЄМО: 748740 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:59] info: itc[0] OP:9 time:2ms reward:0 attempts:32 totalReward:79900
+[14:03:59] info: itc[0] ПІСЛЯ МУТ. №124 МАЄМО: 748740 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:59] info: itc[0] OP:10 time:3ms reward:0 attempts:32 totalReward:0
+[14:03:59] info: itc[0] ПІСЛЯ МУТ. №125 МАЄМО: 748740 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:03:59] info: itc[0] OP:11 time:135ms reward:0 attempts:32 totalReward:18130
+[14:03:59] info: itc[0] ПІСЛЯ МУТ. №126 МАЄМО: 748740 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:00] info: itc[0] OP:12 time:524ms reward:0 attempts:32 totalReward:317910
+[14:04:00] info: itc[0] ПІСЛЯ МУТ. №127 МАЄМО: 748740 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:00] info: itc[0] OP:9 time:5ms reward:0 attempts:33 totalReward:79900
+[14:04:00] info: itc[0] ПІСЛЯ МУТ. №128 МАЄМО: 748740 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:00] info: itc[0] ILS: епізод 2: приймаємо втрату 748740 -> 748740 (perturb 2 серій), бюджет 20 іт.
+[14:04:00] info: itc[0] OP:10 time:4ms reward:0 attempts:33 totalReward:0
+[14:04:00] info: itc[0] ПІСЛЯ МУТ. №129 МАЄМО: 748740 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:00] info: itc[0] ILS: базис досяг рівня best (748740) — продовжуємо звичайний пошук
+[14:04:00] info: itc[0] OP:11 time:139ms reward:850 attempts:33 totalReward:18980
+[14:04:00] info: itc[0] ПІСЛЯ МУТ. №130 МАЄМО: 749590 | АБО 850 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:00] info: itc[0] OP:12 time:454ms reward:0 attempts:33 totalReward:317910
+[14:04:00] info: itc[0] ПІСЛЯ МУТ. №131 МАЄМО: 749590 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:00] info: itc[0] OP:9 time:10ms reward:0 attempts:34 totalReward:79900
+[14:04:00] info: itc[0] ПІСЛЯ МУТ. №132 МАЄМО: 749590 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:00] info: itc[0] OP:10 time:5ms reward:0 attempts:34 totalReward:0
+[14:04:00] info: itc[0] ПІСЛЯ МУТ. №133 МАЄМО: 749590 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:01] info: itc[0] OP:11 time:156ms reward:0 attempts:34 totalReward:18980
+[14:04:01] info: itc[0] ПІСЛЯ МУТ. №134 МАЄМО: 749590 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:01] info: itc[0] OP:12 time:629ms reward:0 attempts:34 totalReward:317910
+[14:04:01] info: itc[0] ПІСЛЯ МУТ. №135 МАЄМО: 749590 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:01] info: itc[0] OP:9 time:30ms reward:100 attempts:35 totalReward:80000
+[14:04:01] info: itc[0] ПІСЛЯ МУТ. №136 МАЄМО: 749690 | АБО 100 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:01] info: itc[0] OP:10 time:9ms reward:0 attempts:35 totalReward:0
+[14:04:01] info: itc[0] ПІСЛЯ МУТ. №137 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:01] info: itc[0] OP:11 time:156ms reward:0 attempts:35 totalReward:18980
+[14:04:01] info: itc[0] ПІСЛЯ МУТ. №138 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:02] info: itc[0] OP:12 time:587ms reward:0 attempts:35 totalReward:317910
+[14:04:02] info: itc[0] ПІСЛЯ МУТ. №139 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:02] info: itc[0] OP:9 time:2ms reward:0 attempts:36 totalReward:80000
+[14:04:02] info: itc[0] ПІСЛЯ МУТ. №140 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:02] info: itc[0] OP:10 time:1ms reward:0 attempts:36 totalReward:0
+[14:04:02] info: itc[0] ПІСЛЯ МУТ. №141 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:02] info: itc[0] OP:11 time:161ms reward:0 attempts:36 totalReward:18980
+[14:04:02] info: itc[0] ПІСЛЯ МУТ. №142 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:03] info: itc[0] OP:12 time:622ms reward:0 attempts:36 totalReward:317910
+[14:04:03] info: itc[0] ПІСЛЯ МУТ. №143 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:03] info: itc[0] OP:9 time:4ms reward:0 attempts:37 totalReward:80000
+[14:04:03] info: itc[0] ПІСЛЯ МУТ. №144 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:03] info: itc[0] OP:10 time:26ms reward:0 attempts:37 totalReward:0
+[14:04:03] info: itc[0] ПІСЛЯ МУТ. №145 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:03] info: itc[0] OP:11 time:176ms reward:0 attempts:37 totalReward:18980
+[14:04:03] info: itc[0] ПІСЛЯ МУТ. №146 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:03] info: itc[0] OP:12 time:542ms reward:0 attempts:37 totalReward:317910
+[14:04:03] info: itc[0] ПІСЛЯ МУТ. №147 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:04] info: itc[0] OP:9 time:7ms reward:0 attempts:38 totalReward:80000
+[14:04:04] info: itc[0] ПІСЛЯ МУТ. №148 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:04] info: itc[0] ILS: епізод 3: приймаємо втрату 749690 -> 749690 (perturb 2 серій), бюджет 20 іт.
+[14:04:04] info: itc[0] OP:10 time:0ms reward:0 attempts:38 totalReward:0
+[14:04:04] info: itc[0] ПІСЛЯ МУТ. №149 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:04] info: itc[0] ILS: базис досяг рівня best (749690) — продовжуємо звичайний пошук
+[14:04:04] info: itc[0] OP:11 time:106ms reward:0 attempts:38 totalReward:18980
+[14:04:04] info: itc[0] ПІСЛЯ МУТ. №150 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:04] info: itc[0] OP:12 time:499ms reward:0 attempts:38 totalReward:317910
+[14:04:04] info: itc[0] ПІСЛЯ МУТ. №151 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:04] info: itc[0] OP:9 time:36ms reward:0 attempts:39 totalReward:80000
+[14:04:04] info: itc[0] ПІСЛЯ МУТ. №152 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:04] info: itc[0] OP:10 time:1ms reward:0 attempts:39 totalReward:0
+[14:04:04] info: itc[0] ПІСЛЯ МУТ. №153 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:04] info: itc[0] OP:11 time:105ms reward:0 attempts:39 totalReward:18980
+[14:04:04] info: itc[0] ПІСЛЯ МУТ. №154 МАЄМО: 749690 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:05] info: itc[0] OP:12 time:432ms reward:60800 attempts:39 totalReward:378710
+[14:04:05] info: itc[0] ПІСЛЯ МУТ. №155 МАЄМО: 810490 | АБО 60800 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:05] info: itc[0] OP:9 time:4ms reward:0 attempts:40 totalReward:80000
+[14:04:05] info: itc[0] ПІСЛЯ МУТ. №156 МАЄМО: 810490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:05] info: itc[0] OP:10 time:84ms reward:0 attempts:40 totalReward:0
+[14:04:05] info: itc[0] ПІСЛЯ МУТ. №157 МАЄМО: 810490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:05] info: itc[0] OP:11 time:135ms reward:0 attempts:40 totalReward:18980
+[14:04:05] info: itc[0] ПІСЛЯ МУТ. №158 МАЄМО: 810490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:05] info: itc[0] OP:12 time:325ms reward:520 attempts:40 totalReward:379230
+[14:04:05] info: itc[0] ПІСЛЯ МУТ. №159 МАЄМО: 811010 | АБО 520 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:05] info: itc[0] OP:9 time:5ms reward:100 attempts:41 totalReward:80100
+[14:04:05] info: itc[0] ПІСЛЯ МУТ. №160 МАЄМО: 811110 | АБО 100 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:05] info: itc[0] OP:10 time:5ms reward:0 attempts:41 totalReward:0
+[14:04:05] info: itc[0] ПІСЛЯ МУТ. №161 МАЄМО: 811110 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:05] info: itc[0] OP:11 time:129ms reward:490 attempts:41 totalReward:19470
+[14:04:05] info: itc[0] ПІСЛЯ МУТ. №162 МАЄМО: 811600 | АБО 490 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:06] info: itc[0] OP:12 time:377ms reward:0 attempts:41 totalReward:379230
+[14:04:06] info: itc[0] ПІСЛЯ МУТ. №163 МАЄМО: 811600 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:06] info: itc[0] OP:9 time:11ms reward:100 attempts:42 totalReward:80200
+[14:04:06] info: itc[0] ПІСЛЯ МУТ. №164 МАЄМО: 811700 | АБО 100 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:06] info: itc[0] OP:10 time:0ms reward:0 attempts:42 totalReward:0
+[14:04:06] info: itc[0] ПІСЛЯ МУТ. №165 МАЄМО: 811700 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:06] info: itc[0] OP:11 time:137ms reward:0 attempts:42 totalReward:19470
+[14:04:06] info: itc[0] ПІСЛЯ МУТ. №166 МАЄМО: 811700 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:07] info: itc[0] OP:12 time:625ms reward:210 attempts:42 totalReward:379440
+[14:04:07] info: itc[0] ПІСЛЯ МУТ. №167 МАЄМО: 811910 | АБО 210 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:07] info: itc[0] OP:9 time:36ms reward:0 attempts:43 totalReward:80200
+[14:04:07] info: itc[0] ПІСЛЯ МУТ. №168 МАЄМО: 811910 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:07] info: itc[0] OP:10 time:0ms reward:0 attempts:43 totalReward:0
+[14:04:07] info: itc[0] ПІСЛЯ МУТ. №169 МАЄМО: 811910 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:07] info: itc[0] OP:11 time:79ms reward:0 attempts:43 totalReward:19470
+[14:04:07] info: itc[0] ПІСЛЯ МУТ. №170 МАЄМО: 811910 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:07] info: itc[0] OP:12 time:394ms reward:80 attempts:43 totalReward:379520
+[14:04:07] info: itc[0] ПІСЛЯ МУТ. №171 МАЄМО: 811990 | АБО 80 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:07] info: itc[0] OP:9 time:4ms reward:0 attempts:44 totalReward:80200
+[14:04:07] info: itc[0] ПІСЛЯ МУТ. №172 МАЄМО: 811990 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:07] info: itc[0] OP:10 time:2ms reward:0 attempts:44 totalReward:0
+[14:04:07] info: itc[0] ПІСЛЯ МУТ. №173 МАЄМО: 811990 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:07] info: itc[0] OP:11 time:135ms reward:0 attempts:44 totalReward:19470
+[14:04:07] info: itc[0] ПІСЛЯ МУТ. №174 МАЄМО: 811990 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:08] info: itc[0] OP:12 time:540ms reward:39500 attempts:44 totalReward:419020
+[14:04:08] info: itc[0] ПІСЛЯ МУТ. №175 МАЄМО: 851490 | АБО 39500 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:08] info: itc[0] OP:9 time:3ms reward:0 attempts:45 totalReward:80200
+[14:04:08] info: itc[0] ПІСЛЯ МУТ. №176 МАЄМО: 851490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:08] info: itc[0] OP:10 time:0ms reward:0 attempts:45 totalReward:0
+[14:04:08] info: itc[0] ПІСЛЯ МУТ. №177 МАЄМО: 851490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:08] info: itc[0] OP:11 time:223ms reward:0 attempts:45 totalReward:19470
+[14:04:08] info: itc[0] ПІСЛЯ МУТ. №178 МАЄМО: 851490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:09] info: itc[0] OP:12 time:663ms reward:0 attempts:45 totalReward:419020
+[14:04:09] info: itc[0] ПІСЛЯ МУТ. №179 МАЄМО: 851490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:09] info: itc[0] OP:9 time:3ms reward:0 attempts:46 totalReward:80200
+[14:04:09] info: itc[0] ПІСЛЯ МУТ. №180 МАЄМО: 851490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:09] info: itc[0] OP:10 time:1ms reward:0 attempts:46 totalReward:0
+[14:04:09] info: itc[0] ПІСЛЯ МУТ. №181 МАЄМО: 851490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:09] info: itc[0] OP:11 time:137ms reward:0 attempts:46 totalReward:19470
+[14:04:09] info: itc[0] ПІСЛЯ МУТ. №182 МАЄМО: 851490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:09] info: itc[0] OP:12 time:570ms reward:0 attempts:46 totalReward:419020
+[14:04:09] info: itc[0] ПІСЛЯ МУТ. №183 МАЄМО: 851490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:10] info: itc[0] OP:9 time:25ms reward:0 attempts:47 totalReward:80200
+[14:04:10] info: itc[0] ПІСЛЯ МУТ. №184 МАЄМО: 851490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:10] info: itc[0] OP:10 time:1ms reward:0 attempts:47 totalReward:0
+[14:04:10] info: itc[0] ПІСЛЯ МУТ. №185 МАЄМО: 851490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:10] info: itc[0] OP:11 time:117ms reward:0 attempts:47 totalReward:19470
+[14:04:10] info: itc[0] ПІСЛЯ МУТ. №186 МАЄМО: 851490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:10] info: itc[0] OP:12 time:481ms reward:0 attempts:47 totalReward:419020
+[14:04:10] info: itc[0] ПІСЛЯ МУТ. №187 МАЄМО: 851490 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:10] info: itc[0] ILS: епізод 4: приймаємо втрату 851490 -> 851330 (perturb 2 серій), бюджет 20 іт.
+[14:04:10] info: itc[0] OP:9 time:2ms reward:100 attempts:48 totalReward:80300
+[14:04:10] info: itc[0] ПІСЛЯ МУТ. №188 МАЄМО: 851430 | АБО -60 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:10] info: itc[0] OP:10 time:3ms reward:0 attempts:48 totalReward:0
+[14:04:10] info: itc[0] ПІСЛЯ МУТ. №189 МАЄМО: 851430 | АБО -60 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:10] info: itc[0] OP:11 time:138ms reward:0 attempts:48 totalReward:19470
+[14:04:10] info: itc[0] ПІСЛЯ МУТ. №190 МАЄМО: 851430 | АБО -60 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:11] info: itc[0] OP:12 time:653ms reward:0 attempts:48 totalReward:419020
+[14:04:11] info: itc[0] ПІСЛЯ МУТ. №191 МАЄМО: 851430 | АБО -60 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:11] info: itc[0] OP:9 time:3ms reward:0 attempts:49 totalReward:80300
+[14:04:11] info: itc[0] ПІСЛЯ МУТ. №192 МАЄМО: 851430 | АБО -60 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:11] info: itc[0] OP:10 time:0ms reward:0 attempts:49 totalReward:0
+[14:04:11] info: itc[0] ПІСЛЯ МУТ. №193 МАЄМО: 851430 | АБО -60 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:11] info: itc[0] OP:11 time:110ms reward:0 attempts:49 totalReward:19470
+[14:04:11] info: itc[0] ПІСЛЯ МУТ. №194 МАЄМО: 851430 | АБО -60 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:12] info: itc[0] OP:12 time:606ms reward:0 attempts:49 totalReward:419020
+[14:04:12] info: itc[0] ПІСЛЯ МУТ. №195 МАЄМО: 851430 | АБО -60 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:12] info: itc[0] OP:9 time:5ms reward:0 attempts:50 totalReward:80300
+[14:04:12] info: itc[0] ПІСЛЯ МУТ. №196 МАЄМО: 851430 | АБО -60 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:12] info: itc[0] OP:10 time:0ms reward:0 attempts:50 totalReward:0
+[14:04:12] info: itc[0] ПІСЛЯ МУТ. №197 МАЄМО: 851430 | АБО -60 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:12] info: itc[0] OP:11 time:71ms reward:19570 attempts:50 totalReward:39040
+[14:04:12] info: itc[0] ПІСЛЯ МУТ. №198 МАЄМО: 871000 | АБО 19510 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:12] info: itc[0] ILS: базис відновився вище best: 851330 -> 871000
+[14:04:12] info: itc[0] OP:12 time:444ms reward:0 attempts:50 totalReward:419020
+[14:04:12] info: itc[0] ПІСЛЯ МУТ. №199 МАЄМО: 871000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:12] info: itc[0] OP:9 time:12ms reward:0 attempts:51 totalReward:80300
+[14:04:12] info: itc[0] ПІСЛЯ МУТ. №200 МАЄМО: 871000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:12] info: itc[0] OP:10 time:4ms reward:0 attempts:51 totalReward:0
+[14:04:12] info: itc[0] ПІСЛЯ МУТ. №201 МАЄМО: 871000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:12] info: itc[0] OP:11 time:114ms reward:0 attempts:51 totalReward:39040
+[14:04:12] info: itc[0] ПІСЛЯ МУТ. №202 МАЄМО: 871000 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:13] info: itc[0] OP:12 time:426ms reward:70 attempts:51 totalReward:419090
+[14:04:13] info: itc[0] ПІСЛЯ МУТ. №203 МАЄМО: 871070 | АБО 70 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:13] info: itc[0] OP:9 time:5ms reward:0 attempts:52 totalReward:80300
+[14:04:13] info: itc[0] ПІСЛЯ МУТ. №204 МАЄМО: 871070 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:13] info: itc[0] OP:10 time:0ms reward:0 attempts:52 totalReward:0
+[14:04:13] info: itc[0] ПІСЛЯ МУТ. №205 МАЄМО: 871070 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:13] info: itc[0] OP:11 time:106ms reward:0 attempts:52 totalReward:39040
+[14:04:13] info: itc[0] ПІСЛЯ МУТ. №206 МАЄМО: 871070 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:14] info: itc[0] OP:12 time:648ms reward:0 attempts:52 totalReward:419090
+[14:04:14] info: itc[0] ПІСЛЯ МУТ. №207 МАЄМО: 871070 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:14] info: itc[0] OP:9 time:4ms reward:0 attempts:53 totalReward:80300
+[14:04:14] info: itc[0] ПІСЛЯ МУТ. №208 МАЄМО: 871070 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:14] info: itc[0] OP:10 time:25ms reward:0 attempts:53 totalReward:0
+[14:04:14] info: itc[0] ПІСЛЯ МУТ. №209 МАЄМО: 871070 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:14] info: itc[0] OP:11 time:83ms reward:0 attempts:53 totalReward:39040
+[14:04:14] info: itc[0] ПІСЛЯ МУТ. №210 МАЄМО: 871070 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:14] info: itc[0] OP:12 time:350ms reward:58170 attempts:53 totalReward:477260
+[14:04:14] info: itc[0] ПІСЛЯ МУТ. №211 МАЄМО: 929240 | АБО 58170 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:14] info: itc[0] OP:9 time:10ms reward:0 attempts:54 totalReward:80300
+[14:04:14] info: itc[0] ПІСЛЯ МУТ. №212 МАЄМО: 929240 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:14] info: itc[0] OP:10 time:3ms reward:0 attempts:54 totalReward:0
+[14:04:14] info: itc[0] ПІСЛЯ МУТ. №213 МАЄМО: 929240 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:14] info: itc[0] OP:11 time:224ms reward:0 attempts:54 totalReward:39040
+[14:04:14] info: itc[0] ПІСЛЯ МУТ. №214 МАЄМО: 929240 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:15] info: itc[0] OP:12 time:321ms reward:100 attempts:54 totalReward:477360
+[14:04:15] info: itc[0] ПІСЛЯ МУТ. №215 МАЄМО: 929340 | АБО 100 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:15] info: itc[0] OP:9 time:6ms reward:0 attempts:55 totalReward:80300
+[14:04:15] info: itc[0] ПІСЛЯ МУТ. №216 МАЄМО: 929340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:15] info: itc[0] OP:10 time:1ms reward:0 attempts:55 totalReward:0
+[14:04:15] info: itc[0] ПІСЛЯ МУТ. №217 МАЄМО: 929340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:15] info: itc[0] OP:11 time:96ms reward:0 attempts:55 totalReward:39040
+[14:04:15] info: itc[0] ПІСЛЯ МУТ. №218 МАЄМО: 929340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:15] info: itc[0] OP:12 time:641ms reward:0 attempts:55 totalReward:477360
+[14:04:15] info: itc[0] ПІСЛЯ МУТ. №219 МАЄМО: 929340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:15] info: itc[0] OP:9 time:8ms reward:0 attempts:56 totalReward:80300
+[14:04:15] info: itc[0] ПІСЛЯ МУТ. №220 МАЄМО: 929340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:15] info: itc[0] OP:10 time:25ms reward:0 attempts:56 totalReward:0
+[14:04:15] info: itc[0] ПІСЛЯ МУТ. №221 МАЄМО: 929340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:16] info: itc[0] OP:11 time:187ms reward:0 attempts:56 totalReward:39040
+[14:04:16] info: itc[0] ПІСЛЯ МУТ. №222 МАЄМО: 929340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:16] info: itc[0] OP:12 time:456ms reward:0 attempts:56 totalReward:477360
+[14:04:16] info: itc[0] ПІСЛЯ МУТ. №223 МАЄМО: 929340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:16] info: itc[0] OP:9 time:10ms reward:0 attempts:57 totalReward:80300
+[14:04:16] info: itc[0] ПІСЛЯ МУТ. №224 МАЄМО: 929340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:16] info: itc[0] OP:10 time:1ms reward:0 attempts:57 totalReward:0
+[14:04:16] info: itc[0] ПІСЛЯ МУТ. №225 МАЄМО: 929340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:16] info: itc[0] OP:11 time:82ms reward:0 attempts:57 totalReward:39040
+[14:04:16] info: itc[0] ПІСЛЯ МУТ. №226 МАЄМО: 929340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:17] info: itc[0] OP:12 time:484ms reward:0 attempts:57 totalReward:477360
+[14:04:17] info: itc[0] ПІСЛЯ МУТ. №227 МАЄМО: 929340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:17] info: itc[0] ILS: епізод 5: приймаємо втрату 929340 -> 929500 (perturb 2 серій), бюджет 20 іт.
+[14:04:17] info: itc[0] OP:9 time:4ms reward:0 attempts:58 totalReward:80300
+[14:04:17] info: itc[0] ПІСЛЯ МУТ. №228 МАЄМО: 929500 | АБО 160 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:17] info: itc[0] ILS: базис відновився вище best: 929500 -> 929500
+[14:04:17] info: itc[0] OP:10 time:0ms reward:0 attempts:58 totalReward:0
+[14:04:17] info: itc[0] ПІСЛЯ МУТ. №229 МАЄМО: 929500 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:17] info: itc[0] OP:11 time:135ms reward:17550 attempts:58 totalReward:56590
+[14:04:17] info: itc[0] ПІСЛЯ МУТ. №230 МАЄМО: 947050 | АБО 17550 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:17] info: itc[0] OP:12 time:462ms reward:0 attempts:58 totalReward:477360
+[14:04:17] info: itc[0] ПІСЛЯ МУТ. №231 МАЄМО: 947050 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:17] info: itc[0] OP:9 time:1ms reward:0 attempts:59 totalReward:80300
+[14:04:17] info: itc[0] ПІСЛЯ МУТ. №232 МАЄМО: 947050 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:17] info: itc[0] OP:10 time:1ms reward:0 attempts:59 totalReward:0
+[14:04:17] info: itc[0] ПІСЛЯ МУТ. №233 МАЄМО: 947050 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:17] info: itc[0] OP:11 time:154ms reward:320 attempts:59 totalReward:56910
+[14:04:17] info: itc[0] ПІСЛЯ МУТ. №234 МАЄМО: 947370 | АБО 320 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:18] info: itc[0] OP:12 time:446ms reward:0 attempts:59 totalReward:477360
+[14:04:18] info: itc[0] ПІСЛЯ МУТ. №235 МАЄМО: 947370 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:18] info: itc[0] OP:9 time:2ms reward:0 attempts:60 totalReward:80300
+[14:04:18] info: itc[0] ПІСЛЯ МУТ. №236 МАЄМО: 947370 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:18] info: itc[0] OP:10 time:32ms reward:0 attempts:60 totalReward:0
+[14:04:18] info: itc[0] ПІСЛЯ МУТ. №237 МАЄМО: 947370 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:18] info: itc[0] OP:11 time:100ms reward:0 attempts:60 totalReward:56910
+[14:04:18] info: itc[0] ПІСЛЯ МУТ. №238 МАЄМО: 947370 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:19] info: itc[0] OP:12 time:505ms reward:10 attempts:60 totalReward:477370
+[14:04:19] info: itc[0] ПІСЛЯ МУТ. №239 МАЄМО: 947380 | АБО 10 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:19] info: itc[0] OP:9 time:3ms reward:0 attempts:61 totalReward:80300
+[14:04:19] info: itc[0] ПІСЛЯ МУТ. №240 МАЄМО: 947380 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:19] info: itc[0] OP:10 time:1ms reward:0 attempts:61 totalReward:0
+[14:04:19] info: itc[0] ПІСЛЯ МУТ. №241 МАЄМО: 947380 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:19] info: itc[0] OP:11 time:74ms reward:30 attempts:61 totalReward:56940
+[14:04:19] info: itc[0] ПІСЛЯ МУТ. №242 МАЄМО: 947410 | АБО 30 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:19] info: itc[0] OP:12 time:635ms reward:0 attempts:61 totalReward:477370
+[14:04:19] info: itc[0] ПІСЛЯ МУТ. №243 МАЄМО: 947410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:19] info: itc[0] OP:9 time:2ms reward:0 attempts:62 totalReward:80300
+[14:04:19] info: itc[0] ПІСЛЯ МУТ. №244 МАЄМО: 947410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:19] info: itc[0] OP:10 time:0ms reward:0 attempts:62 totalReward:0
+[14:04:19] info: itc[0] ПІСЛЯ МУТ. №245 МАЄМО: 947410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:19] info: itc[0] OP:11 time:186ms reward:0 attempts:62 totalReward:56940
+[14:04:19] info: itc[0] ПІСЛЯ МУТ. №246 МАЄМО: 947410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:20] info: itc[0] OP:12 time:630ms reward:0 attempts:62 totalReward:477370
+[14:04:20] info: itc[0] ПІСЛЯ МУТ. №247 МАЄМО: 947410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:20] info: itc[0] OP:9 time:3ms reward:0 attempts:63 totalReward:80300
+[14:04:20] info: itc[0] ПІСЛЯ МУТ. №248 МАЄМО: 947410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:20] info: itc[0] OP:10 time:27ms reward:0 attempts:63 totalReward:0
+[14:04:20] info: itc[0] ПІСЛЯ МУТ. №249 МАЄМО: 947410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:20] info: itc[0] OP:11 time:154ms reward:0 attempts:63 totalReward:56940
+[14:04:20] info: itc[0] ПІСЛЯ МУТ. №250 МАЄМО: 947410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:21] info: itc[0] OP:12 time:416ms reward:100 attempts:63 totalReward:477470
+[14:04:21] info: itc[0] ПІСЛЯ МУТ. №251 МАЄМО: 947510 | АБО 100 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:21] info: itc[0] OP:9 time:17ms reward:0 attempts:64 totalReward:80300
+[14:04:21] info: itc[0] ПІСЛЯ МУТ. №252 МАЄМО: 947510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:21] info: itc[0] OP:10 time:2ms reward:0 attempts:64 totalReward:0
+[14:04:21] info: itc[0] ПІСЛЯ МУТ. №253 МАЄМО: 947510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:21] info: itc[0] OP:11 time:127ms reward:0 attempts:64 totalReward:56940
+[14:04:21] info: itc[0] ПІСЛЯ МУТ. №254 МАЄМО: 947510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:21] info: itc[0] OP:12 time:617ms reward:218970 attempts:64 totalReward:696440
+[14:04:21] info: itc[0] ПІСЛЯ МУТ. №255 МАЄМО: 1166480 | АБО 218970 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:21] info: itc[0] OP:9 time:15ms reward:30 attempts:65 totalReward:80330
+[14:04:21] info: itc[0] ПІСЛЯ МУТ. №256 МАЄМО: 1166510 | АБО 30 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:22] info: itc[0] OP:10 time:0ms reward:0 attempts:65 totalReward:0
+[14:04:22] info: itc[0] ПІСЛЯ МУТ. №257 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:22] info: itc[0] OP:11 time:156ms reward:0 attempts:65 totalReward:56940
+[14:04:22] info: itc[0] ПІСЛЯ МУТ. №258 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:22] info: itc[0] OP:12 time:612ms reward:0 attempts:65 totalReward:696440
+[14:04:22] info: itc[0] ПІСЛЯ МУТ. №259 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:22] info: itc[0] OP:9 time:22ms reward:0 attempts:66 totalReward:80330
+[14:04:22] info: itc[0] ПІСЛЯ МУТ. №260 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:22] info: itc[0] OP:10 time:3ms reward:0 attempts:66 totalReward:0
+[14:04:22] info: itc[0] ПІСЛЯ МУТ. №261 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:22] info: itc[0] OP:11 time:149ms reward:0 attempts:66 totalReward:56940
+[14:04:22] info: itc[0] ПІСЛЯ МУТ. №262 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:23] info: itc[0] OP:12 time:515ms reward:0 attempts:66 totalReward:696440
+[14:04:23] info: itc[0] ПІСЛЯ МУТ. №263 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:23] info: itc[0] OP:9 time:2ms reward:0 attempts:67 totalReward:80330
+[14:04:23] info: itc[0] ПІСЛЯ МУТ. №264 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:23] info: itc[0] OP:10 time:0ms reward:0 attempts:67 totalReward:0
+[14:04:23] info: itc[0] ПІСЛЯ МУТ. №265 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:23] info: itc[0] OP:11 time:137ms reward:0 attempts:67 totalReward:56940
+[14:04:23] info: itc[0] ПІСЛЯ МУТ. №266 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:24] info: itc[0] OP:12 time:505ms reward:0 attempts:67 totalReward:696440
+[14:04:24] info: itc[0] ПІСЛЯ МУТ. №267 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:24] info: itc[0] OP:9 time:33ms reward:0 attempts:68 totalReward:80330
+[14:04:24] info: itc[0] ПІСЛЯ МУТ. №268 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:24] info: itc[0] ILS: епізод 6: приймаємо втрату 1166510 -> 1166510 (perturb 2 серій), бюджет 20 іт.
+[14:04:24] info: itc[0] OP:10 time:9ms reward:0 attempts:68 totalReward:0
+[14:04:24] info: itc[0] ПІСЛЯ МУТ. №269 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:24] info: itc[0] ILS: базис досяг рівня best (1166510) — продовжуємо звичайний пошук
+[14:04:24] info: itc[0] OP:11 time:165ms reward:0 attempts:68 totalReward:56940
+[14:04:24] info: itc[0] ПІСЛЯ МУТ. №270 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:24] info: itc[0] OP:12 time:517ms reward:0 attempts:68 totalReward:696440
+[14:04:24] info: itc[0] ПІСЛЯ МУТ. №271 МАЄМО: 1166510 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:24] info: itc[0] OP:9 time:5ms reward:100 attempts:69 totalReward:80430
+[14:04:24] info: itc[0] ПІСЛЯ МУТ. №272 МАЄМО: 1166610 | АБО 100 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:24] info: itc[0] OP:10 time:0ms reward:0 attempts:69 totalReward:0
+[14:04:24] info: itc[0] ПІСЛЯ МУТ. №273 МАЄМО: 1166610 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:25] info: itc[0] OP:11 time:106ms reward:0 attempts:69 totalReward:56940
+[14:04:25] info: itc[0] ПІСЛЯ МУТ. №274 МАЄМО: 1166610 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:25] info: itc[0] OP:12 time:539ms reward:1240 attempts:69 totalReward:697680
+[14:04:25] info: itc[0] ПІСЛЯ МУТ. №275 МАЄМО: 1167850 | АБО 1240 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:25] info: itc[0] OP:9 time:7ms reward:0 attempts:70 totalReward:80430
+[14:04:25] info: itc[0] ПІСЛЯ МУТ. №276 МАЄМО: 1167850 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:25] info: itc[0] OP:10 time:1ms reward:0 attempts:70 totalReward:0
+[14:04:25] info: itc[0] ПІСЛЯ МУТ. №277 МАЄМО: 1167850 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:25] info: itc[0] OP:11 time:138ms reward:0 attempts:70 totalReward:56940
+[14:04:25] info: itc[0] ПІСЛЯ МУТ. №278 МАЄМО: 1167850 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:26] info: itc[0] OP:12 time:551ms reward:0 attempts:70 totalReward:697680
+[14:04:26] info: itc[0] ПІСЛЯ МУТ. №279 МАЄМО: 1167850 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:26] info: itc[0] OP:9 time:5ms reward:0 attempts:71 totalReward:80430
+[14:04:26] info: itc[0] ПІСЛЯ МУТ. №280 МАЄМО: 1167850 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:26] info: itc[0] OP:10 time:0ms reward:0 attempts:71 totalReward:0
+[14:04:26] info: itc[0] ПІСЛЯ МУТ. №281 МАЄМО: 1167850 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:26] info: itc[0] OP:11 time:178ms reward:0 attempts:71 totalReward:56940
+[14:04:26] info: itc[0] ПІСЛЯ МУТ. №282 МАЄМО: 1167850 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:26] info: itc[0] OP:12 time:516ms reward:20940 attempts:71 totalReward:718620
+[14:04:26] info: itc[0] ПІСЛЯ МУТ. №283 МАЄМО: 1188790 | АБО 20940 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:27] info: itc[0] OP:9 time:36ms reward:130 attempts:72 totalReward:80560
+[14:04:27] info: itc[0] ПІСЛЯ МУТ. №284 МАЄМО: 1188920 | АБО 130 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:27] info: itc[0] OP:10 time:1ms reward:0 attempts:72 totalReward:0
+[14:04:27] info: itc[0] ПІСЛЯ МУТ. №285 МАЄМО: 1188920 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:27] info: itc[0] OP:11 time:152ms reward:0 attempts:72 totalReward:56940
+[14:04:27] info: itc[0] ПІСЛЯ МУТ. №286 МАЄМО: 1188920 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:27] info: itc[0] OP:12 time:517ms reward:420 attempts:72 totalReward:719040
+[14:04:27] info: itc[0] ПІСЛЯ МУТ. №287 МАЄМО: 1189340 | АБО 420 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:27] info: itc[0] OP:9 time:4ms reward:0 attempts:73 totalReward:80560
+[14:04:27] info: itc[0] ПІСЛЯ МУТ. №288 МАЄМО: 1189340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:27] info: itc[0] OP:10 time:1ms reward:0 attempts:73 totalReward:0
+[14:04:27] info: itc[0] ПІСЛЯ МУТ. №289 МАЄМО: 1189340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:27] info: itc[0] OP:11 time:166ms reward:0 attempts:73 totalReward:56940
+[14:04:27] info: itc[0] ПІСЛЯ МУТ. №290 МАЄМО: 1189340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:28] info: itc[0] OP:12 time:592ms reward:0 attempts:73 totalReward:719040
+[14:04:28] info: itc[0] ПІСЛЯ МУТ. №291 МАЄМО: 1189340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:28] info: itc[0] OP:9 time:7ms reward:0 attempts:74 totalReward:80560
+[14:04:28] info: itc[0] ПІСЛЯ МУТ. №292 МАЄМО: 1189340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:28] info: itc[0] OP:10 time:1ms reward:0 attempts:74 totalReward:0
+[14:04:28] info: itc[0] ПІСЛЯ МУТ. №293 МАЄМО: 1189340 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:28] info: itc[0] OP:11 time:94ms reward:700 attempts:74 totalReward:57640
+[14:04:28] info: itc[0] ПІСЛЯ МУТ. №294 МАЄМО: 1190040 | АБО 700 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:29] info: itc[0] OP:12 time:630ms reward:0 attempts:74 totalReward:719040
+[14:04:29] info: itc[0] ПІСЛЯ МУТ. №295 МАЄМО: 1190040 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:29] info: itc[0] OP:9 time:1ms reward:0 attempts:75 totalReward:80560
+[14:04:29] info: itc[0] ПІСЛЯ МУТ. №296 МАЄМО: 1190040 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:29] info: itc[0] OP:10 time:1ms reward:0 attempts:75 totalReward:0
+[14:04:29] info: itc[0] ПІСЛЯ МУТ. №297 МАЄМО: 1190040 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:29] info: itc[0] OP:11 time:118ms reward:0 attempts:75 totalReward:57640
+[14:04:29] info: itc[0] ПІСЛЯ МУТ. №298 МАЄМО: 1190040 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:29] info: itc[0] OP:12 time:536ms reward:0 attempts:75 totalReward:719040
+[14:04:29] info: itc[0] ПІСЛЯ МУТ. №299 МАЄМО: 1190040 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:29] info: itc[0] OP:9 time:12ms reward:0 attempts:76 totalReward:80560
+[14:04:29] info: itc[0] ПІСЛЯ МУТ. №300 МАЄМО: 1190040 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:29] info: itc[0] OP:10 time:3ms reward:0 attempts:76 totalReward:0
+[14:04:29] info: itc[0] ПІСЛЯ МУТ. №301 МАЄМО: 1190040 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:30] info: itc[0] OP:11 time:185ms reward:0 attempts:76 totalReward:57640
+[14:04:30] info: itc[0] ПІСЛЯ МУТ. №302 МАЄМО: 1190040 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:30] info: itc[0] OP:12 time:554ms reward:0 attempts:76 totalReward:719040
+[14:04:30] info: itc[0] ПІСЛЯ МУТ. №303 МАЄМО: 1190040 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:30] info: itc[0] OP:9 time:4ms reward:0 attempts:77 totalReward:80560
+[14:04:30] info: itc[0] ПІСЛЯ МУТ. №304 МАЄМО: 1190040 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:30] info: itc[0] OP:10 time:1ms reward:0 attempts:77 totalReward:0
+[14:04:30] info: itc[0] ПІСЛЯ МУТ. №305 МАЄМО: 1190040 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:30] info: itc[0] OP:11 time:178ms reward:0 attempts:77 totalReward:57640
+[14:04:30] info: itc[0] ПІСЛЯ МУТ. №306 МАЄМО: 1190040 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:30] info: itc[0] ILS: епізод 7: приймаємо втрату 1190040 -> 1189910 (perturb 2 серій), бюджет 20 іт.
+[14:04:31] info: itc[0] OP:12 time:522ms reward:440 attempts:77 totalReward:719480
+[14:04:31] info: itc[0] ПІСЛЯ МУТ. №307 МАЄМО: 1190350 | АБО 310 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:31] info: itc[0] ILS: базис відновився вище best: 1189910 -> 1190350
+[14:04:31] info: itc[0] OP:9 time:8ms reward:40 attempts:78 totalReward:80600
+[14:04:31] info: itc[0] ПІСЛЯ МУТ. №308 МАЄМО: 1190390 | АБО 40 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:31] info: itc[0] OP:10 time:6ms reward:0 attempts:78 totalReward:0
+[14:04:31] info: itc[0] ПІСЛЯ МУТ. №309 МАЄМО: 1190390 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:31] info: itc[0] OP:11 time:186ms reward:0 attempts:78 totalReward:57640
+[14:04:31] info: itc[0] ПІСЛЯ МУТ. №310 МАЄМО: 1190390 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:32] info: itc[0] OP:12 time:518ms reward:20 attempts:78 totalReward:719500
+[14:04:32] info: itc[0] ПІСЛЯ МУТ. №311 МАЄМО: 1190410 | АБО 20 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:32] info: itc[0] OP:9 time:4ms reward:0 attempts:79 totalReward:80600
+[14:04:32] info: itc[0] ПІСЛЯ МУТ. №312 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:32] info: itc[0] OP:10 time:3ms reward:0 attempts:79 totalReward:0
+[14:04:32] info: itc[0] ПІСЛЯ МУТ. №313 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:32] info: itc[0] OP:11 time:244ms reward:0 attempts:79 totalReward:57640
+[14:04:32] info: itc[0] ПІСЛЯ МУТ. №314 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:33] info: itc[0] OP:12 time:787ms reward:0 attempts:79 totalReward:719500
+[14:04:33] info: itc[0] ПІСЛЯ МУТ. №315 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:33] info: itc[0] OP:9 time:7ms reward:0 attempts:80 totalReward:80600
+[14:04:33] info: itc[0] ПІСЛЯ МУТ. №316 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:33] info: itc[0] OP:10 time:1ms reward:0 attempts:80 totalReward:0
+[14:04:33] info: itc[0] ПІСЛЯ МУТ. №317 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:33] info: itc[0] OP:11 time:106ms reward:0 attempts:80 totalReward:57640
+[14:04:33] info: itc[0] ПІСЛЯ МУТ. №318 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:34] info: itc[0] OP:12 time:653ms reward:0 attempts:80 totalReward:719500
+[14:04:34] info: itc[0] ПІСЛЯ МУТ. №319 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:34] info: itc[0] OP:9 time:31ms reward:0 attempts:81 totalReward:80600
+[14:04:34] info: itc[0] ПІСЛЯ МУТ. №320 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:34] info: itc[0] OP:10 time:2ms reward:0 attempts:81 totalReward:0
+[14:04:34] info: itc[0] ПІСЛЯ МУТ. №321 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:34] info: itc[0] OP:11 time:159ms reward:0 attempts:81 totalReward:57640
+[14:04:34] info: itc[0] ПІСЛЯ МУТ. №322 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:34] info: itc[0] OP:12 time:533ms reward:0 attempts:81 totalReward:719500
+[14:04:34] info: itc[0] ПІСЛЯ МУТ. №323 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:34] info: itc[0] ILS: епізод 8: приймаємо втрату 1190410 -> 1190410 (perturb 2 серій), бюджет 20 іт.
+[14:04:34] info: itc[0] OP:9 time:35ms reward:0 attempts:82 totalReward:80600
+[14:04:34] info: itc[0] ПІСЛЯ МУТ. №324 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:34] info: itc[0] ILS: базис досяг рівня best (1190410) — продовжуємо звичайний пошук
+[14:04:34] info: itc[0] OP:10 time:0ms reward:0 attempts:82 totalReward:0
+[14:04:34] info: itc[0] ПІСЛЯ МУТ. №325 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:35] info: itc[0] OP:11 time:197ms reward:0 attempts:82 totalReward:57640
+[14:04:35] info: itc[0] ПІСЛЯ МУТ. №326 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:35] info: itc[0] OP:12 time:520ms reward:0 attempts:82 totalReward:719500
+[14:04:35] info: itc[0] ПІСЛЯ МУТ. №327 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:35] info: itc[0] OP:9 time:5ms reward:0 attempts:83 totalReward:80600
+[14:04:35] info: itc[0] ПІСЛЯ МУТ. №328 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:35] info: itc[0] OP:10 time:1ms reward:0 attempts:83 totalReward:0
+[14:04:35] info: itc[0] ПІСЛЯ МУТ. №329 МАЄМО: 1190410 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:35] info: itc[0] OP:11 time:32ms reward:40 attempts:83 totalReward:57680
+[14:04:35] info: itc[0] ПІСЛЯ МУТ. №330 МАЄМО: 1190450 | АБО 40 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:36] info: itc[0] OP:12 time:431ms reward:0 attempts:83 totalReward:719500
+[14:04:36] info: itc[0] ПІСЛЯ МУТ. №331 МАЄМО: 1190450 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:36] info: itc[0] OP:9 time:9ms reward:0 attempts:84 totalReward:80600
+[14:04:36] info: itc[0] ПІСЛЯ МУТ. №332 МАЄМО: 1190450 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:36] info: itc[0] OP:10 time:0ms reward:0 attempts:84 totalReward:0
+[14:04:36] info: itc[0] ПІСЛЯ МУТ. №333 МАЄМО: 1190450 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:36] info: itc[0] OP:11 time:188ms reward:0 attempts:84 totalReward:57680
+[14:04:36] info: itc[0] ПІСЛЯ МУТ. №334 МАЄМО: 1190450 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:36] info: itc[0] OP:12 time:564ms reward:0 attempts:84 totalReward:719500
+[14:04:36] info: itc[0] ПІСЛЯ МУТ. №335 МАЄМО: 1190450 | АБО 0 ВІД НАЙКРАЩОГО РЕЗУЛЬТАТУ
+[14:04:36] info: itc[0] FINISH-DIAG: bestEstimate=1190450 base=332800 complete=True assigned=10363/10363 ilsActive=False
+[14:04:36] info: itc[0] ДО АЛГОРИМУ: 332800 ПІСЛЯ АЛГОРИТМУ 1190450
+[14:04:36] info: itc[0] МИ ЗРОБИЛИ КРАЩЕ НА 857650, АБО У: 3.5770733173076925 РАЗ
+[14:04:36] info: itc[0] PROFILING ms: estimate=12617 forwardCheck=15 validate=42 unassign=32329 (dicts=29730 cls=287 mir=254 n=20757215) pattern=182 clone=5727 (root=0 groups=77 trackers=1649 domains=0 maps=786 deltas=15 indexes=1768 idxrb=0 rbCalls=185449263) | flat: diffChecks=0 diffMismatch=0 verifyRuns=0 verifyDrifts=0 pre: skip=0 tBusy=0 gBusy=0 shadowOk=0 shadowFail=0 staleRebuilds=0 idxRebuilds=0
+[14:04:36] info: itc[0] CHEAP-PROFILING: estimates=3296 scriptCalls=424766 fullRuns=1038 | ms: build=1672 cloneFor=1428 processDirty=6061 (consume=21 recompute=6040 script=5577) verify=4878 total=0
+[14:04:36] info: itc[0] БУЛО: 332800
+[14:04:36] info: itc[0] СТАЛО: 1190450
+wrote /Users/daniilmiroshnykov/code/dotnet/AcaTime.PaperA/evidence/results/acatime/ab-paired-60s/inst2-s3-2024-2025-sem2/run-itc4-s1/run-genetic-20261204-120436.json
+results=1 bestEst=1190450 runTime=63.5s
+STATS algo=genetic best=1190450 results=1 secs=64

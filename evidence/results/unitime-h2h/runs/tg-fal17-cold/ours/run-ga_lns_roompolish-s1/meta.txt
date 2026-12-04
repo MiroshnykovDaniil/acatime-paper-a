@@ -1,0 +1,3 @@
+rc=0 wall=65s ds=tg-fal17-cold seed=1 timeout=60
+xml=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/itc2019-benchmark/data/tg-fal17_reduced.xml meta=/Users/daniilmiroshnykov/code/dotnet/AcaTime.Common/itc2019-benchmark/out/tg-fal17/meta.json
+STATS algo=genetic best=994079 results=1 secs=61

@@ -1,0 +1,15 @@
+Copyright (c) 2026 Daniil Miroshnykov
+
+Data and result artifacts in data/ and results/ (datasets, logs, scores, reports):
+licensed under Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+
+Source code referenced by this package (the AcaTime.Common repository, commit
+6f56580) is distributed under the repository's
+own license; the scoring tools in code/scoring/ are verbatim copies of the official
+ITC 2019 / PATAT-2018 tools (see itc2019-benchmark/tools/README.md in the repository).
+
+The ITC 2019 competition-reduced datasets in data/itc2019/ are (c) Technical University
+of Denmark, DOI 10.11583/DTU.20014127, and are redistributed here for reproducibility.
+
+If you use this package, please cite Paper A (full citation in the paper's front matter).
